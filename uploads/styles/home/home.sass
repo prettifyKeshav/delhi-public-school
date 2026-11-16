@@ -1,0 +1,404 @@
+@import '../_var'
+
+.home-banner
+    margin-top: var(--headerheight) 
+    .flex-box
+        padding-top: 80px
+        justify-content: space-between
+        align-items: center
+        figcaption
+            height: fit-content
+            margin: 0 0 110px 50px
+            h2
+                color: #FCB615
+                font-weight: 600
+                font-size: 40px
+                line-height: 1
+                margin-top: 10px
+                margin-bottom: 20px
+            h1
+                max-width: 520px
+                color: $secondary
+                line-height: 1
+                font-weight: 800
+                font-size: 48px
+                margin-bottom: 70px
+            .btn-flex
+                display: flex
+                align-items: center
+                gap: 15px
+
+        figure
+            flex: 0 1 58%
+            line-height: 0
+            video
+                height: 100%
+                width: 100%
+                object-fit: contain
+
+.home-joy-section
+    padding: 50px 0
+    background: #F4F6ED
+    overflow: hidden
+    @include media(768)
+        padding: 60px 0 70px
+    .joy-swiper-wrapper
+        position: relative
+        width: 100%
+        padding: 50px 0 0 0
+        .swiper
+            overflow: hidden
+            padding: 4px 0
+    .joy-card
+        border-radius: 10px
+        overflow: hidden
+        position: relative
+        height: 300px
+        cursor: pointer
+        transition: transform 0.4s ease, box-shadow 0.4s ease
+        @include media(1200)
+            height: 340px
+        @include media(768)
+            height: 300px
+        @include media(540)
+            height: 270px
+        figure
+            position: relative
+            width: 100%
+            height: 100%
+            margin: 0
+            img
+                object-fit: cover
+                transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1)
+            &::after
+                content: ''
+                position: absolute
+                inset: 0
+                background: linear-gradient(180deg, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.55) 75%, rgba(0, 0, 0, 0.88) 100%)
+                pointer-events: none
+            h3
+                position: absolute
+                bottom: 0
+                left: 0
+                right: 0
+                padding: 0 20px 24px
+                color: #FFFFFF
+                font-size: 22px
+                font-weight: 600
+                text-align: center
+                letter-spacing: -0.2px
+                margin: 0
+                z-index: 2
+                @include media(768)
+                    font-size: 19px
+                    padding-bottom: 20px
+                @include media(540)
+                    font-size: 17px
+                    padding-bottom: 16px
+    .joy-static-grid
+        display: grid
+        grid-template-columns: repeat(3, 1fr)
+        gap: 28px
+        @include media(768)
+            grid-template-columns: repeat(2, 1fr)
+            gap: 20px
+        @include media(540)
+            grid-template-columns: 1fr
+    .joy-controls-bar
+        display: flex
+        align-items: center
+        justify-content: center
+        gap: 22px
+        margin-top: 45px
+        @include media(540)
+            margin-top: 30px
+            gap: 16px
+    .joy-arrow-btn
+        width: 40px
+        height: 40px
+        border-radius: 50%
+        border: 1px solid $secondary
+        background: transparent
+        color: $secondary
+        display: flex
+        align-items: center
+        justify-content: center
+        cursor: pointer
+        transition: all 0.3s ease
+        outline: none
+        flex-shrink: 0
+        svg
+            display: block
+            transition: stroke 0.3s ease
+        &:hover:not(.disabled)
+            background: $secondary
+            color: #FFFFFF
+            svg path
+                stroke: #FFFFFF
+        &.disabled, &:disabled
+            opacity: 0.3
+            cursor: not-allowed
+            &:hover
+                background: transparent
+                color: $secondary
+                svg path
+                    stroke: $secondary
+
+    .joy-progress-track
+        &.swiper-pagination, &.swiper-pagination-progressbar
+            position: relative !important
+            top: auto !important
+            bottom: auto !important
+            left: auto !important
+            right: auto !important
+            width: 276px !important
+            height: 2px !important
+            background: #D2DBC7 !important
+            border-radius: 4px
+            overflow: hidden
+            margin: 0 !important
+            display: block !important
+            flex-shrink: 0
+            z-index: 1
+            @include media(540)
+                width: 140px !important
+
+            .swiper-pagination-progressbar-fill
+                background: $secondary !important
+                height: 100% !important
+                border-radius: 4px
+
+.why-dps-spr-sec
+    position: relative
+    background: white
+    height: calc( 100vh - var(--headerheight)  )
+    overflow: hidden
+    .video-wrapper .swiper-slide 
+        opacity: 0
+        transition: opacity 900ms ease-in-out
+    .video-wrapper .swiper-slide-active 
+        opacity: 1
+    .video-wrapper
+        height: 100%
+        width: 100%
+        position: relative
+        &::before
+            content: ""
+            position: absolute
+            inset: 0
+            background: linear-gradient(360deg, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0) 80%)
+            width: 100%
+            height: 100%
+            z-index: 2
+        video
+            width: 100%
+            height: 100%
+            object-fit: cover
+    .why-dps-slider-wrapper
+        position: absolute
+        bottom: 35%
+        left: 50%
+        transform: translateX(-50%)
+        width: 100%
+        max-width: 70%
+        margin: auto
+        z-index: 3
+        .primary-btn
+            width: fit-content
+            position: absolute
+            left: 50%
+            bottom: -36%
+            transform: translateX(-50%)
+            z-index: 2
+
+    .why-dps-slide
+        position: relative
+        width: 100%
+        // height: 640px
+        height: fit-content
+        display: flex
+        align-items: center
+        justify-content: center
+        text-align: center
+        @include media(1200)
+            height: 580px
+        @include media(991)
+            height: 520px
+        @include media(768)
+            height: 480px
+        @include media(540)
+            height: 440px
+    .why-dps-content
+        position: relative
+        z-index: 2
+        max-width: 820px
+        padding: 0 40px
+        display: flex
+        flex-direction: column
+        align-items: center
+        text-align: center
+        @include media(768)
+            padding: 0 20px
+
+    .why-dps-subtitle
+        color: #FFFFFF
+        line-height: 1.2
+        margin-bottom: 8px
+        font-weight: 700
+        font-size: 28px
+        @include media(991)
+            font-size: 26px
+        @include media(768)
+            font-size: 20px
+        @include media(540)
+            font-size: 17px
+
+    .why-dps-title
+        color: #FFFFFF
+        margin-bottom: 20px
+        font-weight: 700
+        font-size: 100px
+        text-align: center
+        @include media(991)
+            font-size: 64px
+        @include media(768)
+            font-size: 44px
+            margin-bottom: 14px
+        @include media(540)
+            font-size: 34px
+
+    .why-dps-desc
+        color: $white
+        line-height: 1.6
+        max-width: 592px
+        margin: 0 auto 0px
+        font-weight: 500
+        font-size: 18px
+        @include media(768)
+            font-size: 15px
+            margin-bottom: 24px
+        @include media(540)
+            font-size: 14px
+
+    .why-dps-nav-btn
+        position: absolute
+        top: 50%
+        transform: translateY(-50%)
+        z-index: 10
+        width: 46px
+        height: 46px
+        border-radius: 50%
+        border: 1px solid rgba(255, 255, 255, 0.65)
+        background: rgba(255, 255, 255, 0.12)
+        backdrop-filter: blur(6px)
+        color: #FFFFFF
+        display: flex
+        align-items: center
+        justify-content: center
+        cursor: pointer
+        transition: all 0.3s ease
+        outline: none
+        @include media(768)
+            width: 42px
+            height: 42px
+        &.prev
+            left: 35px
+            @include media(768)
+                left: 15px
+        &.next
+            right: 35px
+            @include media(768)
+                right: 15px
+        &:hover
+            background: rgba(255, 255, 255, 0.95)
+            border-color: #FFFFFF
+            color: #23582A
+            transform: translateY(-50%) scale(1.06)
+
+    .why-dps-pagination
+        position: absolute
+        bottom: -140px !important
+        left: 0
+        right: 0
+        z-index: 10
+        display: flex
+        align-items: center
+        justify-content: center
+        gap: 6px
+        width: 100%
+        .swiper-pagination-bullet
+            width: 8px
+            height: 8px
+            border-radius: 50%
+            background: rgba(255, 255, 255, 0.45)
+            opacity: 1
+            margin: 0 3px
+            transition: all 0.5s ease
+            cursor: pointer
+            display: inline-block
+            position: relative
+
+            &.swiper-pagination-bullet-active
+                width: 30px
+                height: 30px
+                border: 1.5px solid rgba(255, 255, 255, 0.9)
+                background: transparent
+                display: flex
+                align-items: center
+                justify-content: center
+                &::after
+                    content: ''
+                    width: 8px
+                    height: 8px
+                    border-radius: 50%
+                    background: #FFFFFF
+
+
+.aarohan-pathway
+    padding: 50px 0
+    background: #FEFBEF
+    position: relative
+    &::before
+        content: ""
+        position: absolute
+        width: 100%
+        max-width: 1093px
+        min-height: 564px
+        bottom: 0
+        left: 50%
+        transform: translateX(-50%)
+        background: url(/assets/images/home/aroma-pathway-bg.png) no-repeat center center / cover
+        z-index: 0
+    .heading
+        max-width: 300px
+        margin: auto
+        h2
+            line-height: 1
+    figure
+        margin: 50px auto 0
+        width: 460px
+        line-height: 0
+        position: relative
+        z-index: 1
+        img
+            height: 100%
+            width: 100%
+            object-fit: contain
+
+.people-make-difference
+    padding: 50px 0 0 0 
+    .heading
+        h2
+            max-width: 538px
+            margin: 0 auto 10px
+            line-height: 1.1
+        p
+            max-width: 100%
+    figure
+        width: 585px
+        line-height: 0
+        margin: 30px auto 0
+        img
+            height: 100%
+            width: 100%
+            object-fit: contain
