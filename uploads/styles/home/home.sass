@@ -95,15 +95,6 @@
                 @include media(540)
                     font-size: 17px
                     padding-bottom: 16px
-    .joy-static-grid
-        display: grid
-        grid-template-columns: repeat(3, 1fr)
-        gap: 28px
-        @include media(768)
-            grid-template-columns: repeat(2, 1fr)
-            gap: 20px
-        @include media(540)
-            grid-template-columns: 1fr
     .joy-controls-bar
         display: flex
         align-items: center
@@ -386,19 +377,176 @@
             object-fit: contain
 
 .people-make-difference
-    padding: 50px 0 0 0 
+    padding: 70px 0 0 0 
     .heading
         h2
-            max-width: 538px
-            margin: 0 auto 10px
-            line-height: 1.1
+            max-width: 560px
+            margin: 0 auto 12px
+            line-height: 1.15
         p
             max-width: 100%
-    figure
-        width: 585px
+    figure.people-hero-image
+        width: 100%
+        max-width: 540px
         line-height: 0
-        margin: 30px auto 0
+        margin: 35px auto 0
         img
-            height: 100%
+            height: auto
             width: 100%
             object-fit: contain
+    .primary-btn
+        background: #163F1B
+        width: fit-content
+        position: absolute
+        left: 50%
+        bottom: -6%
+        transform: translate(-50%)
+        border: 1px solid #163F1B
+        &:hover
+            border: 1px solid #0d2910
+            background: #0d2910
+            
+    .pd-swiper-wrapper
+        background: #FCB615
+        position: relative
+        width: 100%
+        .swiper
+            width: 100%
+            position: relative
+        .swiper-slide
+            height: auto
+            &:not(:last-child) .pd-card
+                border-right: 1px solid rgba(22, 63, 27, 0.22)
+        .pd-card
+            text-align: center
+            padding: 60px 30px 90px 30px
+            height: 100%
+            display: flex
+            flex-direction: column
+            align-items: center
+            justify-content: flex-start
+            @include media(768)
+                padding: 40px 20px
+
+            figure
+                width: 52px
+                height: 52px
+                border-radius: 50%
+                border: 1.5px solid #163F1B
+                display: flex
+                align-items: center
+                justify-content: center
+                margin: 0 auto 20px
+                line-height: 0
+                flex-shrink: 0
+                svg
+                    display: block
+
+            h3
+                font-weight: 700
+                font-size: 20px
+                text-align: center
+                color: #163F1B
+                margin-bottom: 12px
+                text-align: center
+                @include media(991)
+                    font-size: 20px
+                @include media(768)
+                    font-size: 18px
+            p
+
+                font-weight: 500
+                font-size: 14px
+                color: #163F1BB2
+                text-align: center
+                margin: 0 auto
+                max-width: 290px
+                @include media(768)
+                    font-size: 14px
+        .pd-static-grid
+            display: grid
+            grid-template-columns: repeat(4, 1fr)
+            width: 100%
+            @include media(1200)
+                grid-template-columns: repeat(3, 1fr)
+            @include media(992)
+                grid-template-columns: repeat(2, 1fr)
+            @include media(540)
+                grid-template-columns: 1fr
+
+            .pd-card:not(:last-child)
+                border-right: 1px solid #163F1B33
+
+        .pd-nav-btn
+            position: absolute
+            top: 50%
+            transform: translateY(-50%)
+            z-index: 2
+            width: 44px
+            height: 44px
+            border-radius: 50%
+            background: #FFFFFF
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14)
+            border: none
+            display: flex
+            align-items: center
+            justify-content: center
+            cursor: pointer
+            transition: all 0.3s ease
+            outline: none
+            color: #163F1B
+            svg
+                display: block
+                transition: stroke 0.25s ease
+            &.prev
+                left: 20px
+                @include media(540)
+                    left: 10px
+            &.next
+                right: 20px
+                @include media(540)
+                    right: 10px
+            &:hover:not(.disabled)
+                background: #163F1B
+                color: #FFFFFF
+                svg path
+                    stroke: #FFFFFF
+            &.disabled, &:disabled
+                opacity: 0.35
+                cursor: not-allowed
+                &:hover
+                    background: #FFFFFF
+                    color: #163F1B
+                    svg path
+                        stroke: #163F1B
+
+.dps-bottom-sec
+    background: $white
+    position: relative
+    // &::before
+    //     content: ""
+    //     position: absolute
+    //     inset: 0
+    //     background: url("/assets/images/home/dps-vector.png")
+    .banner
+        .bg-img
+            width: 100%
+            height: auto
+            object-fit: cover
+            object-position: center
+            display: block
+            max-width: 100%
+            opacity: 0.1
+            mix-blend-mode: multiply
+        figure
+            width: 513px
+            height: 481px
+            line-height: 0
+            position: absolute
+            left: 50%
+            bottom: 0%
+            transform: translate(-50%)
+            img
+                height: 100%
+                width: 100%
+                object-fit: contain

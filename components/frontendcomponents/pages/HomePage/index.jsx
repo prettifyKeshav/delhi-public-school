@@ -6,6 +6,7 @@ import JoyOfBecoming from './JoyOfBecoming'
 import WhyDpsSpr from './WhyDpsSpr'
 import AarohanPathway from './AarohanPathway'
 import PeopleMakeDifference from './PeopleMakeDifference'
+import DpsBottomSec from './DpsBottomSec'
 
 const HomePage = () => {
     return (
@@ -18,7 +19,10 @@ const HomePage = () => {
                 <WhyDpsSpr />
             </Suspense>
             <AarohanPathway />
-            <PeopleMakeDifference />
+            <Suspense fallback={null}>
+                <PeopleMakeDifference />
+            </Suspense>
+            <DpsBottomSec />
         </>
     )
 }

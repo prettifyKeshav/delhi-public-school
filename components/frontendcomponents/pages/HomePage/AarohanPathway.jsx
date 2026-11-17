@@ -12,7 +12,7 @@ const AarohanPathway = () => {
                         </div>
 
                         <figure>
-                            <Image src="/assets/images/home/aroma-pathway.png" width={538} height={547} alt="ico" ></Image>
+                            <Image src="/assets/images/home/aroma-pathway1.png" width={910} height={925} alt="ico" ></Image>
                         </figure>
                     </div>
                 </div>

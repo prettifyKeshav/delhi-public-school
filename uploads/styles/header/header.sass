@@ -156,8 +156,6 @@ header
         opacity: 1
         visibility: visible
 
-
-
 footer
     position: relative
     overflow: hidden
@@ -168,13 +166,14 @@ footer
         left: 0
         width: 100%
         height: 100%
-        background: #F8ECE6
+        background: #436243
         z-index: -1
     .top-sec
-        background: $secondary
+        background: $white
         padding: 25px 0
         z-index: 1
         position: relative
+        border-top: 1px solid #A68A71A8
         .flex-box
             display: flex
             justify-content: space-between
@@ -185,244 +184,292 @@ footer
             @include media(540)
                 gap: 20px
                 flex-direction: column
-            h3
-                font-weight: 600
-                font-size: 24px
-                color: white
-                @include media(1024)
-                    text-align: center
-                @include media(540)
-                    max-width: 80%
-                    line-height: 1.4
+            .contact-items
+                display: flex
+                gap: 30px
+                .divider
+                    height: 50px
+                    background: #D0CFCF
+                    width: 1px
+                .contact-item
+                    display: flex
+                    gap: 20px
+                    .info
+                        display: flex
+                        flex-direction: column
+                        .label
+                            line-height: 1
+                            font-weight: 600
+                            color: #A68A71
+                            font-size: 18px
+                        .value
+                            color: #A68A71
+                            font-size: 16px
+                            font-weight: 400
+                    .icon
+                        line-height: 0
+                        height: fit-content
+                        svg
+                            color: #A68A71
             .btn-group
                 display: flex
                 align-items: center
                 gap: 20px
                 a
                     padding: 9px 18px
-
+    
     .bottom-sec
-        padding: 50px 0 50px 0
-        @include media(540)
-            padding: 50px 0 0 0
+        padding: 45px 0 44px
+        position: relative
+        z-index: 1
+
         .grid-box
             display: grid
-            grid-template-columns: 0.3fr 1.7fr
+            grid-template-columns: 1.1fr 2.9fr
+            gap: 45px
             position: relative
             z-index: 1
-            @include media(1024)
-                grid-template-columns: repeat(1,1fr)
-            @include media(991)
-                grid-template-columns: repeat(2, 1fr)
-                grid-gap: 40px
-            @include media(768)
-                grid-template-columns: repeat(1, 1fr)
-            @include media(540)
-                gap: 10px
+
             .grid-box-item:nth-child(1)
-                .logo-wrapper
-                    width: 140px
-                    display: inline-block
-                    @include media(540)
-                        width: 100px
-                        margin: 0 auto 30px
-                // figure
-                //     width: 108px
-                //     height: 107px
-                //     @include media(1024)
-                //         width: 300px
-                //         margin: 0 auto 30px
-                //     @include media(768)
-                //         margin: auto
-                //         height: auto
-                //         width: 100px
-                //     @include media(540)
-                //         width: 60px
-                //         margin: 0 auto 30px
-                //     img
-                //         width: 100%
-                //         height: 100%
-                //         object-fit: contain
-                //     @include media(768)
-                //         text-align: center
-                        
+                figure
+                    width: 220px
+                    max-width: 100%
+                    margin: 0 0 45px
+
+                    img
+                        display: block
+                        width: 100%
+                        height: auto
+                        object-fit: contain
+
+                .col-md
+                    h6
+                        color: #fff
+                        font-size: 19px
+                        font-weight: 500
+                        line-height: 1.3
+                        margin-bottom: 18px
+
+                    form
+                        display: flex
+                        flex-direction: column
+                        align-items: flex-start
+                        max-width: 253px
+
+                        input
+                            width: 100%
+                            padding: 10px 0 13px
+                            border: 0
+                            border-bottom: 1px solid #fff
+                            border-radius: 0
+                            outline: none
+                            background: transparent
+                            color: #fff
+                            font-size: 14px
+
+                            &::placeholder
+                                color: #ffffffa6
+                                opacity: 1
+
+                            &:focus
+                                border-color: #ff   
+                        button
+                            margin-top: 20px
 
             .grid-box-item:nth-child(2)
                 display: grid
-                grid-template-columns: 0.8fr 1fr 1fr 1fr
-                @include media(1024)
-                    gap: 20px
-                    justify-content: space-around
-                @include media(768)
-                    display: grid
-                    grid-template-columns: 0.7fr 0.7fr 1fr
-                    gap: 40px 20px
-                @include media(540)
-                    display: grid
-                    grid-template-columns: repeat(2,1fr)
-                    margin-bottom: 20px
-                    gap: 20px 20px
-                .bt1
-                    @include media(540)
-                .bt2
-                    @include media(540)
-                        max-width: 100%
-                        h6
-                            white-space: nowrap
-                .bt3,.bt4
-                    @include media(540)
-                        grid-column: span 2
+                grid-template-columns: 0.9fr 1fr 1.2fr
+                gap: 35px
+                align-items: start
                 .col-md
-                    @include media(540)
-                        width: 100%
+                    width: 100%
+                    min-width: 0
                     h6
+                        color: #fff
+                        font-size: 18px
                         font-weight: 600
-                        font-size: 16px
-                        color: $secondary
-                        margin-bottom: 15px
-                        @include media(540)
-                            font-size: 16px
-                            line-height: 1.2
-                            margin-bottom: 10px
+                        line-height: 1.3
+                        margin-bottom: 20px
                     ul
+                        display: flex
+                        flex-direction: column
+                        gap: 11px
+                        margin: 0
+                        padding: 0
+                        list-style: none
                         li
-                            transition: 0.5s ease
-                            margin-bottom: 10px
-                            @include media(540)
-                                margin-bottom: 5px
+                            margin: 0
+                            padding: 0
+                            font-size: unset
+                            font-weight: unset
+                            line-height: 0
                             a
+                                color: #ffffffc9
+                                font-size: 14px
+                                line-height: 1.4
                                 font-weight: 500
-                                font-size: 16px
-                                line-height: 16px
-                                color: $text
-                                position: relative
-                                transition: 0.5s ease
-                                @include media(540)
-                                    font-size: 14px
-                                    line-height: 1.2
+                                text-decoration: none
+                                transition: color 0.3s ease
                                 &:hover
-                                    color: $primary
+                                    color: #fff
+
+                    .contact-items
+                        display: flex
+                        flex-direction: column
+                        gap: 25px
+                        .contact-item
+                            display: flex
+                            align-items: flex-start
+                            gap: 16px
+                            height: fit-content
+                            .icon
+                                flex: 0 0 18px
+                                width: 20px
+                                height: 20px 
+                                line-height: 0
+                                svg
+                                    display: block
+                                    width: 100%
+                                    height: 100%
+                                    object-fit: contain
+                                    color: #fff
+                                    stroke: currentColor
+                            .info
+                                display: flex
+                                flex-direction: column
+                                align-items: flex-start
+                                gap: 6px
+                                min-width: 0
+
+                                .label
+                                    color: #fff
+                                    font-size: 14px
+                                    font-weight: 600
+                                    line-height: 1.3
+
+                                .value
+                                    color: #ffffffc9
+                                    font-size: 14px
+                                    font-weight: 400
+                                    line-height: 1.5
+                                    overflow-wrap: anywhere
+                                    text-decoration: none
+                                    transition: color 0.3s ease
+
+                                    &:hover
+                                        color: #fff
 
                     .social-icons
                         display: flex
                         align-items: center
-                        gap: 10px
-                        @include media(1024)
-                            margin: 10px auto 30px
-                            width: fit-content
-                        @include media(540)
-                            margin: 0
+                        flex-wrap: wrap
+                        gap: 12px
+                        margin-top: 39px
+
                         a
                             display: inline-flex
-                            vertical-align: middle
                             align-items: center
                             justify-content: center
-                            height: 40px
-                            width: 40px
-                            border-radius: 50%
-                            line-height: 0
-                            overflow: hidden
-                            @include before($gradient-a)
-                            color: $black
+                            width: 44px
+                            height: 44px
+                            flex: 0 0 44px
                             padding: 10px
-                            border: 1px solid $secondary
-                            &:hover
-                                background: $secondary
+                            border: 1px solid #fff
+                            border-radius: 50%
+                            color: #fff
+                            line-height: 0
+                            transition: background 0.3s ease, color 0.3s ease
+
+                            svg
+                                width: 21px
+                                height: 21px
+                                fill: currentColor
+
+                            &:nth-child(3)
                                 svg
-                                    path
-                                        fill: $white
-                            &::before
-                                border-radius: 50%
-                                transform: scale(1.5)
-                                z-index: -1
-                                opacity: 0
-                                transition: .2s ease
-                            svg
-                                width: 24px
-                                height: 24px
-                                path
-                                    fill: $secondary
-                            &:first-child
-                        .youtube-ico
-                            svg
-                                width: 24px
-                                height: 24px
-                                path
-                                    fill: rgb(23, 50, 84)
-                                    d: path("M 23.5 6.507 a 2.8 2.8 0 0 0 -0.766 -1.27 a 3.05 3.05 0 0 0 -1.338 -0.742 C 19.518 4 11.994 4 11.994 4 a 77 77 0 0 0 -9.39 0.47 a 3.16 3.16 0 0 0 -1.338 0.76 c -0.37 0.356 -0.638 0.795 -0.778 1.276 A 29 29 0 0 0 0 12 c -0.012 1.841 0.151 3.68 0.488 5.494 c 0.137 0.479 0.404 0.916 0.775 1.269 s 0.833 0.608 1.341 0.743 c 1.903 0.494 9.39 0.494 9.39 0.494 a 77 77 0 0 0 9.402 -0.47 a 3.05 3.05 0 0 0 1.338 -0.742 a 2.8 2.8 0 0 0 0.765 -1.27 A 28.4 28.4 0 0 0 24 12.023 a 26.6 26.6 0 0 0 -0.5 -5.517 M 9.602 15.424 V 8.577 l 6.26 3.424 Z")
-                    .payment-method
-                        margin-top: 20px
-                        @include media(540)
-                            margin: 0
-                        img
-                            object-fit: contain
-                            width: 100%
+                                    fill: none
+                                    stroke: currentColor
+                                    stroke-width: 1.8
+
+                            &:hover
+                                background: #fff
+                                color: #436243
+
     .bottom-footer
-        border-top: 1px solid #C9C9C9
-        padding: 20px 40px
         display: flex
         justify-content: space-between
         align-items: center
-        line-height: 0
+        gap: 25px
+        padding: 40px 40px 40px
+        border-top: 1px solid #ffffff4d
         position: relative
         z-index: 1
-        @include media(540)
-            // padding-bottom: 90px
-            flex-direction: column-reverse
-            gap: 20px
-            padding: 20px 10px
+
         .flex-box
             display: flex
+            align-items: center
+            flex-wrap: wrap
             gap: 10px
-            align-items: baseline
-            @include media(540)
-                flex-direction: column
-                text-align: center
-                align-items: center
-                gap: 5px
+
             p
+                margin: 0
+                color: #ffffffa6
                 font-size: 14px
-                color: #666666B2
                 font-weight: 400
-                @include media(540)
-                    line-height: 1.1
+                line-height: 1.5
+
+            span
+                color: #ffffffa6
+                font-size: 14px
+                font-weight: 400
+                line-height: 1.5
+
             .prettify
-                display: flex
-                gap: 10px
+                display: inline-flex
                 align-items: center
+
                 figure
                     width: 57px
                     height: 21px
+                    margin: 0
+
                     img
+                        display: block
                         width: 100%
                         height: 100%
                         object-fit: contain
-                span
-                    display: block
-            span
-                font-weight: 400
-                color: #666666B2
-                font-size: 14px
-                @include media(540)
-                    display: none
+
         ul
             display: flex
-            justify-content: center
-            gap: 30px
+            align-items: center
+            flex-wrap: wrap
+            gap: 0
+            margin: 0
+            padding: 0
+            list-style: none
+
             li
+                display: flex
+                align-items: center
+
+                & + li::before
+                    content: ""
+                    width: 1px
+                    height: 16px
+                    margin: 0 15px
+                    background: #ffffff80
+
                 a
-                    font-weight: 500
-                    color: #9C9A9A
+                    color: #ffffffa6
                     font-size: 14px
-                    line-height: 24px
-                    transition: 0.5s ease
-                    @include media(540)
-                        color: var(--text)
-                        font-size: 16px
-                        font-weight: 500
-                        line-height: 16px
+                    font-weight: 400
+                    line-height: 1.5
+                    text-decoration: none
+                    white-space: nowrap
+                    transition: color 0.3s ease
+
                     &:hover
-                        color: $primary
+                        color: #fff
 
 .enquire-pop
     position: fixed

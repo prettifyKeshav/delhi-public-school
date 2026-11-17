@@ -68,84 +68,65 @@ const JoyOfBecoming = () => {
                 </div>
 
                 <div className="joy-swiper-wrapper">
-                    {mounted ? (
-                        <Swiper
-                            modules={[Navigation, Pagination]}
-                            pagination={{
-                                type: "progressbar",
-                                el: paginationRef.current,
-                            }}
-                            onBeforeInit={(swiper) => {
-                                if (paginationRef.current) {
-                                    swiper.params.pagination.el = paginationRef.current;
-                                }
-                            }}
-                            onSwiper={(swiper) => {
-                                setSwiperInstance(swiper);
-                                setIsBeginning(swiper.isBeginning);
-                                setIsEnd(swiper.isEnd);
-                                if (swiper.pagination && paginationRef.current) {
-                                    swiper.params.pagination.el = paginationRef.current;
-                                    swiper.pagination.destroy();
-                                    swiper.pagination.init();
-                                    swiper.pagination.update();
-                                }
-                            }}
-                            onSlideChange={handleSlideChange}
-                            slidesPerView={3}
-                            spaceBetween={20}
-                            speed={700}
-                            grabCursor={true}
-                            breakpoints={{
-                                0: {
-                                    slidesPerView: 1.15,
-                                    spaceBetween: 16,
-                                },
-                                640: {
-                                    slidesPerView: 2,
-                                    spaceBetween: 20,
-                                },
-                                1024: {
-                                    slidesPerView: 3,
-                                    spaceBetween: 28,
-                                },
-                            }}
-                        >
-                            {cardsData.map((item, idx) => (
-                                <SwiperSlide key={item.id}>
-                                    <div className="joy-card">
-                                        <figure>
-                                            <Image
-                                                src={item.image}
-                                                alt={item.title}
-                                                fill
-                                                sizes="(max-width: 640px) 90vw, (max-width: 1024px) 50vw, 33vw"
-                                                priority={idx < 3}
-                                            />
-                                            <h3>{item.title}</h3>
-                                        </figure>
-                                    </div>
-                                </SwiperSlide>
-                            ))}
-                        </Swiper>
-                    ) : (
-                        <div className="joy-static-grid">
-                            {cardsData.slice(0, 3).map((item) => (
-                                <div key={item.id} className="joy-card">
+                    <Swiper
+                        modules={[Navigation, Pagination]}
+                        pagination={{
+                            type: "progressbar",
+                            el: paginationRef.current,
+                        }}
+                        onBeforeInit={(swiper) => {
+                            if (paginationRef.current) {
+                                swiper.params.pagination.el = paginationRef.current;
+                            }
+                        }}
+                        onSwiper={(swiper) => {
+                            setSwiperInstance(swiper);
+                            setIsBeginning(swiper.isBeginning);
+                            setIsEnd(swiper.isEnd);
+                            if (swiper.pagination && paginationRef.current) {
+                                swiper.params.pagination.el = paginationRef.current;
+                                swiper.pagination.destroy();
+                                swiper.pagination.init();
+                                swiper.pagination.update();
+                            }
+                        }}
+                        onSlideChange={handleSlideChange}
+                        slidesPerView={3}
+                        spaceBetween={20}
+                        speed={700}
+                        grabCursor={true}
+                        breakpoints={{
+                            0: {
+                                slidesPerView: 1.15,
+                                spaceBetween: 16,
+                            },
+                            640: {
+                                slidesPerView: 2,
+                                spaceBetween: 20,
+                            },
+                            1024: {
+                                slidesPerView: 3,
+                                spaceBetween: 28,
+                            },
+                        }}
+                    >
+                        {cardsData.map((item, idx) => (
+                            <SwiperSlide key={item.id}>
+                                <div className="joy-card">
                                     <figure>
                                         <Image
                                             src={item.image}
                                             alt={item.title}
                                             fill
-                                            sizes="33vw"
-                                            priority
+                                            sizes="(max-width: 640px) 90vw, (max-width: 1024px) 50vw, 33vw"
+                                            priority={idx < 3}
                                         />
                                         <h3>{item.title}</h3>
                                     </figure>
                                 </div>
-                            ))}
-                        </div>
-                    )}
+                            </SwiperSlide>
+                        ))}
+                    </Swiper>
 
                     <div className="joy-controls-bar">
                         <button
