@@ -53,6 +53,7 @@ const Footer = () => {
                                     </div>
                                 </Link>
                             </div>
+                            
                             <CustomButton text="Admission Enquiry" urlLink="/admissions" className="primary-btn" />
 
                         </div>

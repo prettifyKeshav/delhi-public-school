@@ -1,11 +1,14 @@
 import React from 'react'
 import MainTemplate from '@/components/frontendcomponents/templates/MainTemplate'
+import LenisProvider from '@/components/frontendcomponents/providers/LenisProvider'
 
 const MainLayout = ({ children }) => {
     return (
-        <MainTemplate>
-            {children}
-        </MainTemplate>
+        <LenisProvider>
+            <MainTemplate>
+                {children}
+            </MainTemplate>
+        </LenisProvider>
     )
 }
 

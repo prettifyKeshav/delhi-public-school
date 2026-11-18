@@ -729,4 +729,34 @@
   width: 100%;
   -o-object-fit: contain;
      object-fit: contain;
+}
+
+.belonging-becoming-beyond-sec .bg-banner {
+  width: 100%;
+  height: 778px;
+  border: 1px solid red;
+  line-height: 0;
+}
+.belonging-becoming-beyond-sec .bg-banner img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  display: block;
+  max-width: 100%;
+}
+
+.learning-journey-sec {
+  background: var(--white);
+  padding: 50px 0;
+}
+.learning-journey-sec .heading h2 {
+  margin-bottom: 6px;
+}
+.learning-journey-sec .primary-btn {
+  width: -moz-fit-content;
+  width: fit-content;
+  margin: 40px auto 0;
 }/*# sourceMappingURL=home.css.map */
