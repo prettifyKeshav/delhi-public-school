@@ -20,8 +20,12 @@ const HomePage = () => {
             <Suspense fallback={null}>
                 <WhyDpsSpr />
             </Suspense>
-            <BelongingBecomingBeyond />
-            <LearningJourney />
+            <Suspense fallback={null}>
+                <BelongingBecomingBeyond />
+            </Suspense>
+            <Suspense fallback={null}>
+                <LearningJourney />
+            </Suspense>
             <AarohanPathway />
             <Suspense fallback={null}>
                 <PeopleMakeDifference />
