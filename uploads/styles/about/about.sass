@@ -1,0 +1,497 @@
+@import '../_var'
+
+.about-banner
+    margin-top: var(--headerheight) 
+    .flex-box
+        padding-top: 50px
+        justify-content: space-between
+        align-items: center
+        figcaption
+            height: fit-content
+            border: 1px solid $black
+            margin-bottom: 120px
+            h1
+                max-width: 520px
+                color: $secondary
+                line-height: 1
+                font-weight: 800
+                font-size: 48px
+                margin-bottom: 20px
+            p
+                max-width: 456px
+
+        figure
+            flex: 0 1 50%
+            line-height: 0
+            border: 1px solid $black
+            overflow: hidden
+            position: relative    
+            width: 555px
+            height: 555px
+            &::before
+                content: ""
+                position: absolute
+                width: 555px
+                height: 555px
+                margin: auto
+                background: #FFCA3E
+                border-radius: 50%
+                top: 60%
+                left: 50%
+                transform: translate(-50%, -50%)
+                z-index: 0
+        img
+            height: 100%
+            width: 100%
+            object-fit: contain
+            z-index: 2
+            position: relative
+            // .bg-yellow
+            //     width: 555px
+            //     height: 555px
+            //     margin: auto
+            //     background: #FFCA3E
+            //     border-radius: 50%
+
+.the-legacy-sec
+    padding: 50px 0 
+    position: relative
+    &::before
+        content: ""
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        background: url("/assets/images/about/patter-bg.png") no-repeat center center
+        background-size: cover
+        z-index: 0
+    .flex-box
+        display: flex
+        justify-content: center
+        align-items: center
+        gap: 120px
+        position: relative
+        z-index: 1
+        figcaption
+            width: fit-content
+            max-width: 490px
+            .heading
+                text-align: left
+                h2
+                    color: $secondary
+                    font-size: 48px
+                    font-weight: 700
+                    line-height: 1.1
+                    margin-bottom: 20px
+            p
+                max-width: 461px
+                font-size: 15px
+                line-height: 1.6
+                color: rgba(0, 0, 0, 0.7)
+                margin-bottom: 35px
+            .counters-box
+                display: flex
+                align-items: center
+                margin-bottom: 35px
+                @include media(540)
+                    gap: 10px
+                .counter-item
+                    display: flex
+                    flex-direction: column
+                    .count
+                        font-weight: 800
+                        font-size: 32px
+                        line-height: 1.1
+                        color: $secondary
+                        margin-bottom: 6px
+                        @include media(540)
+                            font-size: 26px
+                    .label
+                        font-weight: 500
+                        font-size: 14px
+                        line-height: 1.3
+                        color: rgba(0, 0, 0, 0.7)
+                        @include media(540)
+                            font-size: 12px
+                .divider
+                    width: 1px
+                    height: 52px
+                    background: #E5E7EB
+                    margin: 0 24px
+                    flex-shrink: 0
+                    @include media(540)
+                        margin: 0 6px
+            .btn
+                width: fit-content
+                margin-top: 0
+        figure
+            width: 495px
+            height: 548px
+            position: relative
+            @include media(1024)
+                height: fit-content
+                width: 385px
+            @include media(768)
+                width: 100%
+            img
+                height: 100%
+                width: 100%
+                object-fit: contain
+                display: block
+                @include media(540)
+                    object-fit: cover
+            .pointer
+                position: absolute
+                width: 32px
+                height: 32px
+                transform: translate(-50%, -50%)
+                cursor: pointer
+                display: flex
+                align-items: center
+                justify-content: center
+                z-index: 2
+                transition: transform 0.2s ease
+                &:hover, &.active
+                    z-index: 10
+                    .tooltip
+                        opacity: 1
+                        visibility: visible
+                        transform: translate(-50%, -4px)
+                    .ring
+                        border-color: #F25C21
+                        background: rgba(242, 92, 33, 0.08)
+                &.delhi
+                    .tooltip
+                        left: 20%
+                        transform: translate(-65%, -4px)
+                    &:hover, &.active
+                        .tooltip
+                            transform: translate(-65%, -4px)
+                &.jk
+                    .tooltip
+                        bottom: auto
+                        top: 100%
+                        margin-top: 6px
+                        margin-bottom: 0
+                        transform: translate(-50%, 4px)
+                    &:hover, &.active
+                        .tooltip
+                            transform: translate(-50%, 4px)
+                &.gujarat
+                    .tooltip
+                        left: 0
+                        transform: translate(0, -4px)
+                    &:hover, &.active
+                        .tooltip
+                            transform: translate(0, -4px)
+                &.wb
+                    .tooltip
+                        left: auto
+                        right: 0
+                        transform: translate(0, -4px)
+                    &:hover, &.active
+                        .tooltip
+                            transform: translate(0, -4px)
+
+                .dot
+                    width: 10px
+                    height: 10px
+                    background: #F25C21
+                    border-radius: 50%
+                    position: relative
+                    z-index: 2
+                    box-shadow: 0 0 4px rgba(242, 92, 33, 0.5)
+
+                .ring
+                    position: absolute
+                    inset: 0
+                    width: 100%
+                    height: 100%
+                    border: 1.5px solid rgba(242, 92, 33, 0.85)
+                    border-radius: 50%
+                    pointer-events: none
+                    transition: all 0.3s ease
+
+                @keyframes mapPulse
+                    0%
+                        transform: scale(1)
+                        opacity: 0.85
+                    100%
+                        transform: scale(1.6)
+                        opacity: 0
+
+                &::after
+                    content: ""
+                    position: absolute
+                    inset: 0
+                    width: 100%
+                    height: 100%
+                    border: 1px solid rgba(242, 92, 33, 0.6)
+                    border-radius: 50%
+                    pointer-events: none
+                    animation: mapPulse 2.4s infinite ease-out
+
+                .tooltip
+                    position: absolute
+                    bottom: 100%
+                    left: 50%
+                    transform: translate(-50%, 0)
+                    margin-bottom: 6px
+                    background: #ffffff
+                    color: #1a1a1a
+                    padding: 6px 14px
+                    border-radius: 6px
+                    white-space: nowrap
+                    opacity: 0
+                    visibility: hidden
+                    pointer-events: none
+                    transition: all 0.25s ease
+                    font-weight: 600
+                    font-size: 14px
+                    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12)
+
+.our-story-sec
+    padding: 70px 0 0 0
+    background: #436243
+    position: relative
+    overflow: hidden
+    &::before
+        content: ""
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        background: url("/assets/images/about/patter-bg.png") no-repeat center center
+        background-size: cover
+        z-index: 0
+        
+    .flex-box
+        display: flex
+        align-items: center
+        justify-content: space-between
+        gap: 60px
+        position: relative
+        z-index: 1
+        @include media(1024)
+            gap: 40px
+        @include media(768)
+            flex-direction: column
+            text-align: center
+            gap: 45px
+            padding-bottom: 50px
+        .content-col
+            max-width: 480px
+            transform: translateX(12%)
+            @include media(768)
+                max-width: 100%
+            .heading
+                text-align: left
+                h2
+                    color: $white
+            p
+                font-size: 16px
+                margin-bottom: 35px
+                color: #FFFFFFCC
+                max-width: 465px
+            .counters-box
+                display: flex
+                align-items: center
+                margin-bottom: 35px
+                @include media(768)
+                    justify-content: center
+                @include media(540)
+                    gap: 15px
+                .counter-item
+                    display: flex
+                    flex-direction: column
+                    .count
+                        font-size: 24px
+                        font-weight: 800
+                        color: $white
+                        line-height: 1.1
+                        margin-bottom: 6px
+                        @include media(540)
+                            font-size: 28px
+                    .label
+                        font-size: 16px
+                        font-weight: 400
+                        color: #FFFFFFB2
+                        @include media(540)
+                            font-size: 12px
+                .divider
+                    width: 1px
+                    height: 52px
+                    background: rgba(255, 255, 255, 0.3)
+                    margin: 0 35px
+                    flex-shrink: 0
+                    @include media(540)
+                        margin: 0 10px
+            .btn
+                width: fit-content
+                @include media(768)
+                    margin: 0 auto
+        .image-col
+            width: 586px
+            max-width: 50%
+            line-height: 0
+            display: flex
+            align-items: flex-end
+            justify-content: flex-end
+            @include media(1024)
+                width: 480px
+            @include media(768)
+                width: 100%
+                max-width: 500px
+                justify-content: center
+            img
+                width: 100%
+                height: auto
+                max-height: 536px
+                object-fit: contain
+                display: block
+
+.vision-mission-values
+    position: relative
+    padding: 70px 0 100px
+    min-height: 100vh
+    display: flex
+    align-items: center
+    justify-content: center
+    overflow: hidden
+    &::before
+        content: ""
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        background: linear-gradient(180deg, #FFFFFF 0%, #F5ECE3 60%, #E6D9CF 100%)
+        z-index: 0
+    &::after
+        content: ""
+        position: absolute
+        bottom: 0
+        left: 0
+        right: 0
+        width: 100%
+        height: 420px
+        background: url("/assets/images/about/our-radar.png") no-repeat bottom center
+        opacity: 0.85
+        background-size: 100% auto
+        z-index: 1
+        pointer-events: none
+        @include media(991)
+            background-size: cover
+            height: 280px
+            opacity: 0.6
+    .container
+        position: relative
+        z-index: 2
+        width: 100%
+    .heading
+        text-align: center
+        margin-bottom: 50px
+        @include media(767)
+            margin-bottom: 30px
+        h2
+            color: #2B6E33
+
+    .radar-cards-wrapper
+        display: flex
+        justify-content: center
+        align-items: center
+        gap: 32px
+        perspective: 1200px
+        margin: 0 auto
+        max-width: 1180px
+        @include media(1200)
+            gap: 20px
+        @include media(991)
+            flex-direction: column
+            gap: 30px
+            align-items: center
+
+    .radar-card
+        flex: 0 1 350px
+        width: 100%
+        max-width: 340px
+        min-height: 420px
+        border-radius: 15px
+        padding: 48px 32px 40px
+        display: flex
+        flex-direction: column
+        align-items: center
+        text-align: center
+        transform-style: preserve-3d
+        box-shadow: 0px 3.8px 11.4px 0px #00000059
+        @include media(991)
+            flex: 0 1 auto
+            width: 100%
+            max-width: 440px
+            min-height: auto
+            padding: 40px 28px
+            transform: none !important
+
+        .card-icon
+            height: 85px
+            display: flex
+            align-items: center
+            justify-content: center
+            margin-bottom: 24px
+            img
+                max-height: 80px
+                width: auto
+                object-fit: contain
+        h3
+            color: $white
+            font-size: 36px
+            font-weight: 800
+            line-height: 1.2
+            margin-bottom: 20px
+            letter-spacing: -0.01em
+            
+        .card-desc
+            color: rgba(255, 255, 255, 0.92)
+            font-size: 12px
+            font-weight: 500
+            margin: 0
+            font-weight: 400
+        &.vision-card
+            background-color: #6259a6
+            transform: perspective(1000px) rotateY(16deg)
+        &.mission-card
+            width: 340px
+            background-color: #F25C21
+            transform: perspective(1000px) rotateY(0deg)
+        &.values-card
+            background-color: #4563ae
+            transform: perspective(1000px) rotateY(-16deg)
+            .values-grid
+                display: grid
+                grid-template-columns: repeat(2, 1fr)
+                gap: 10px 22px
+                width: 100%
+                max-width: 270px
+                margin: 4px auto 0
+                text-align: left
+            .value-item
+                display: flex
+                align-items: center
+                gap: 8px
+                color: $white
+                font-size: 12px
+                font-weight: 500
+                line-height: 1.3
+                white-space: nowrap
+                .tick
+                    display: inline-flex
+                    align-items: center
+                    justify-content: center
+                    flex-shrink: 0
+                    width: 14px
+                    height: 14px
+                    svg
+                        width: 13px
+                        height: 10px
+                        display: block
+
+    
