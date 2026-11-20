@@ -1,11 +1,37 @@
 
 
-import React from 'react'
+"use client"
+import React, { useEffect, useState, useRef } from 'react'
+import gsap from 'gsap'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
+
+if (typeof window !== "undefined") {
+    gsap.registerPlugin(ScrollTrigger);
+}
 
 const VisionMissionValues = () => {
+    const [getOpen, isGetOpen] = useState(false)
+    const sectionRef = useRef(null)
+
+    useEffect(() => {
+        if (!sectionRef.current) return
+
+        const ctx = gsap.context(() => {
+            ScrollTrigger.create({
+                trigger: sectionRef.current,
+                start: "top 75%",
+                onEnter: () => isGetOpen(true),
+                onLeaveBack: () => isGetOpen(false),
+            })
+        }, sectionRef)
+
+        return () => ctx.revert()
+    }, [])
+
     return (
-        <section className="vision-mission-values-sec">
+        <section ref={sectionRef}>
             <div className="vision-mission-values">
+                <div className={`gate-animation ${getOpen ? "gate-open" : ""}`}></div>
                 <div className="container">
                     <div className="heading text-center">
                         <h2>Our Radar</h2>
@@ -59,7 +85,7 @@ const VisionMissionValues = () => {
                                 <div className="value-item">
                                     <span className="tick">
                                         <svg width="13" height="10" viewBox="0 0 13 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M1 5.2L4.6 8.8L11.8 1.2" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                                            <path d="M1 5.2L4.6 8.8L11.8 1.2" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                                         </svg>
                                     </span>
                                     <span>Integrity</span>
@@ -67,7 +93,7 @@ const VisionMissionValues = () => {
                                 <div className="value-item">
                                     <span className="tick">
                                         <svg width="13" height="10" viewBox="0 0 13 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M1 5.2L4.6 8.8L11.8 1.2" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                                            <path d="M1 5.2L4.6 8.8L11.8 1.2" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                                         </svg>
                                     </span>
                                     <span>Respect</span>
@@ -75,7 +101,7 @@ const VisionMissionValues = () => {
                                 <div className="value-item">
                                     <span className="tick">
                                         <svg width="13" height="10" viewBox="0 0 13 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M1 5.2L4.6 8.8L11.8 1.2" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                                            <path d="M1 5.2L4.6 8.8L11.8 1.2" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                                         </svg>
                                     </span>
                                     <span>Responsibility</span>
@@ -83,7 +109,7 @@ const VisionMissionValues = () => {
                                 <div className="value-item">
                                     <span className="tick">
                                         <svg width="13" height="10" viewBox="0 0 13 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M1 5.2L4.6 8.8L11.8 1.2" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                                            <path d="M1 5.2L4.6 8.8L11.8 1.2" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                                         </svg>
                                     </span>
                                     <span>Excellence</span>
@@ -91,7 +117,7 @@ const VisionMissionValues = () => {
                                 <div className="value-item">
                                     <span className="tick">
                                         <svg width="13" height="10" viewBox="0 0 13 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M1 5.2L4.6 8.8L11.8 1.2" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                                            <path d="M1 5.2L4.6 8.8L11.8 1.2" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                                         </svg>
                                     </span>
                                     <span>Compassion</span>
@@ -99,7 +125,7 @@ const VisionMissionValues = () => {
                                 <div className="value-item">
                                     <span className="tick">
                                         <svg width="13" height="10" viewBox="0 0 13 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M1 5.2L4.6 8.8L11.8 1.2" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                                            <path d="M1 5.2L4.6 8.8L11.8 1.2" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                                         </svg>
                                     </span>
                                     <span>Courage</span>
@@ -107,7 +133,7 @@ const VisionMissionValues = () => {
                                 <div className="value-item">
                                     <span className="tick">
                                         <svg width="13" height="10" viewBox="0 0 13 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M1 5.2L4.6 8.8L11.8 1.2" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                                            <path d="M1 5.2L4.6 8.8L11.8 1.2" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                                         </svg>
                                     </span>
                                     <span>Collaboration</span>
@@ -115,7 +141,7 @@ const VisionMissionValues = () => {
                                 <div className="value-item">
                                     <span className="tick">
                                         <svg width="13" height="10" viewBox="0 0 13 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M1 5.2L4.6 8.8L11.8 1.2" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                                            <path d="M1 5.2L4.6 8.8L11.8 1.2" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                                         </svg>
                                     </span>
                                     <span>Curiosity</span>

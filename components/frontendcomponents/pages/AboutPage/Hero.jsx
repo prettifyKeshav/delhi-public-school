@@ -1,7 +1,17 @@
-import React from 'react'
+'use client'
+
+import React, { useState, useEffect } from 'react'
 import Image from 'next/image'
 
 const Hero = () => {
+    const [isActive, setIsActive] = useState(false)
+    useEffect(() => {
+        const timer = setTimeout(() => {
+            setIsActive(true)
+        }, 700)
+        return () => clearTimeout(timer)
+    }, [])
+
     return (
         <>
             <section>
@@ -18,7 +28,14 @@ const Hero = () => {
                             </figcaption>
                             <figure>
                                 <div className="bg-yellow"></div>
-                                <Image src="/assets/images/about/about-banner.png" width={632} height={492} alt="ico" ></Image>
+                                <Image
+                                    src="/assets/images/about/about-banner.png"
+                                    className={isActive ? 'active-up' : ''}
+                                    width={632}
+                                    height={492}
+                                    alt="ico"
+                                    priority
+                                />
                             </figure>
                         </div>
                     </div>

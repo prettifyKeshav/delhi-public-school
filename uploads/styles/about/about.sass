@@ -8,7 +8,6 @@
         align-items: center
         figcaption
             height: fit-content
-            border: 1px solid $black
             margin-bottom: 120px
             h1
                 max-width: 520px
@@ -19,15 +18,13 @@
                 margin-bottom: 20px
             p
                 max-width: 456px
-
         figure
-            flex: 0 1 50%
+            flex: 0 1 58%
             line-height: 0
-            border: 1px solid $black
             overflow: hidden
             position: relative    
             width: 555px
-            height: 555px
+            height: fit-content
             &::before
                 content: ""
                 position: absolute
@@ -46,13 +43,11 @@
             object-fit: contain
             z-index: 2
             position: relative
-            // .bg-yellow
-            //     width: 555px
-            //     height: 555px
-            //     margin: auto
-            //     background: #FFCA3E
-            //     border-radius: 50%
-
+            transform: translateY(100%)
+            transition: 1s ease 
+            &.active-up
+                transform: translateY(0%)
+                
 .the-legacy-sec
     padding: 50px 0 
     position: relative
@@ -383,6 +378,33 @@
             background-size: cover
             height: 280px
             opacity: 0.6
+
+    .gate-animation
+        position: absolute
+        inset: 0
+        z-index: 3
+        pointer-events: none
+        &::before
+            content: ""
+            position: absolute
+            background: #E6D9CF
+            width: 50%
+            height: 100%
+            left: 0
+            transition: 3s ease
+        &::after
+            content: ""
+            position: absolute
+            background: #E6D9CF
+            width: 50%
+            height: 100%
+            right: 0
+            transition: 3s ease
+        &.gate-open
+            &::before
+                transform: translateX(-100%)
+            &::after
+                transform: translateX(100%)
     .container
         position: relative
         z-index: 2
@@ -450,11 +472,11 @@
             letter-spacing: -0.01em
             
         .card-desc
-            color: rgba(255, 255, 255, 0.92)
+            color: #FFFFFFB2
             font-size: 12px
-            font-weight: 500
             margin: 0
             font-weight: 400
+            opacity: 0.9
         &.vision-card
             background-color: #6259a6
             transform: perspective(1000px) rotateY(16deg)
@@ -494,4 +516,697 @@
                         height: 10px
                         display: block
 
+.approach-learning-sec
+    padding: 50px 0 
+    background: $white
+
+// .school-experience-sec
+//     padding: 50px 0 
+//     background: #E6D9CF
+//     .heading
+//         margin-bottom: 50px
+//         h2
+//             max-width: 546px
+//             margin: 0 auto 20px
+//     .bookpage-flip-wrapper
+//         position: relative
+//         width: 905px
+//         height: 492px
+//         margin: auto
+//         border-radius: 10px
+//         overflow: hidden
+//         &::before
+//             content: ""
+//             position: absolute
+//             inset: 0
+//             width: 100%
+//             height: 100%
+//             background: linear-gradient(90deg, #A68A71 41.04%, #40352C 50.08%, #A68A71 59.13%)
+            
+
+.school-experience-sec
+    padding: 50px 0 
+    background: #E6D9CF
+    .heading
+        margin-bottom: 50px
+        h2
+            max-width: 546px
+            margin: 0 auto 20px
+
+    .bookpage-flip-wrapper
+        position: relative
+        width: 100%
+        max-width: 914px
+        margin: 0 auto
+        padding: 8px 14px 12px
+        border-radius: 12px
+        background: linear-gradient(90deg, #A68A71 41.04%, #40352C 50.08%, #A68A71 59.13%)
+        // box-shadow: 0 25px 60px rgba(50, 35, 20, 0.28), 0 10px 25px rgba(0, 0, 0, 0.12), inset 0 1px 2px rgba(255, 255, 255, 0.2)
+
+    .book-spine-head
+        position: absolute
+        top: -6px
+        left: 50%
+        transform: translateX(-50%)
+        width: 52px
+        height: 18px
+        border-radius: 50% 50% 0 0 / 100% 100% 0 0
+        background: linear-gradient(180deg, #3A2E24 0%, #5C4A3C 45%, #7E6552 100%)
+        box-shadow: 0 -3px 8px rgba(0, 0, 0, 0.35), inset 0 1px 2px rgba(255, 255, 255, 0.15)
+        z-index: 1
+        display: none
+
+    .book-top-page-line
+        position: relative
+        width: 100%
+        height: 10px
+        margin-bottom: 0
+        border-radius: 2px 2px 0 0
+        background: linear-gradient(90deg, #c7c3be 0%, #c7c3be 36%, #aaa7a2 43%, #7d7a78 50%, #aaa7a2 57%, #c7c3be 64%, #c7c3be 100%)
+        border-top: 1px solid rgba(255, 255, 255, 0.45)
+        border-bottom: 1px solid rgba(40, 30, 20, 0.25)
+        box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.4), inset 0 -1px 2px rgba(0, 0, 0, 0.12)
+        z-index: 4
+        overflow: hidden
+
+        &::before
+            content: ""
+            position: absolute
+            inset: 0
+            background: repeating-linear-gradient(to bottom, transparent 0px, transparent 1px, rgba(0, 0, 0, 0.05) 1px, rgba(0, 0, 0, 0.05) 2px)
+            pointer-events: none
+            opacity: 0.5
+
+        &::after
+            content: ""
+            position: absolute
+            top: 0
+            bottom: 0
+            left: 50%
+            transform: translateX(-50%)
+            width: 32px
+            background: radial-gradient(ellipse at center, rgba(30, 20, 10, 0.45) 0%, rgba(30, 20, 10, 0) 75%)
+            pointer-events: none
+
+    // .book-spine-shadow
+    //     position: absolute
+    //     top: 10px
+    //     bottom: 12px
+    //     left: 50%
+    //     transform: translateX(-50%)
+    //     width: 32px
+    //     z-index: 6
+    //     pointer-events: none
+    //     background: linear-gradient(90deg, rgba(30, 20, 12, 0.24) 0%, rgba(15, 10, 5, 0.42) 50%, rgba(30, 20, 12, 0.24) 100%)
+    //     mix-blend-mode: multiply
+
+    .book-stage
+        position: relative
+        width: 100%
+        aspect-ratio: 884 / 476
+        overflow: hidden
+        border-radius: 0 0 3px 3px
+        background: #F8F4EE
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15)
+        cursor: grab
+        .school-flip-book,
+        .stf__parent,
+        .stf__wrapper
+            width: 100% !important
+            height: 100% !important
+
+    .book-static-spread
+        display: flex
+        width: 100%
+        height: 100%
+
+        .book-page
+            width: 50%
+            height: 100%
+            flex-shrink: 0
+
+    .book-page
+        position: relative
+        width: 100%
+        height: 100%
+        overflow: hidden
+        background: #F8F4EE
+        box-sizing: border-box
+        user-select: none
+
+    .book-text-page
+        background: radial-gradient(ellipse at 30% 35%, #FFFFFF 0%, #F8F4EE 65%, #ECE4D8 100%)
+
+    .book-page-inner
+        position: relative
+        display: flex
+        flex-direction: column
+        width: 100%
+        height: 100%
+        padding: 26px 30px 0
+        overflow: hidden
+        box-sizing: border-box
+
+    .book-page-number
+        position: absolute
+        top: 24px
+        left: 28px
+        z-index: 3
+        font-size: 15px
+        font-weight: 600
+        line-height: 1
+        color: #193F20
+        letter-spacing: 0.5px
+
+    .book-page-content
+        position: relative
+        z-index: 3
+        margin: 38px auto 0
+        text-align: center
+        max-width: 340px
+        h3
+            margin: 0 0 10px
+            font-size: clamp(22px, 2.5vw, 36px)
+            line-height: 1.15
+            color: #163F1B
+            letter-spacing: -0.3px
+            font-weight: 700
+            text-align: center
+        p
+            margin: 0 auto
+            font-size: clamp(14px, 1.6vw, 24px)
+            font-weight: 400
+            line-height: 1.2
+            color: #163F1B
+            max-width: 270px
+    .book-page-illustration
+        position: absolute
+        bottom: 0
+        left: 0
+        right: 0
+        display: flex
+        justify-content: center
+        align-items: flex-end
+        pointer-events: none
+        padding: 0 16px
+        z-index: 2
+
+        img
+            width: 100%
+            max-width: 380px
+            height: auto
+            max-height: 220px
+            object-fit: contain
+            object-position: bottom center
+            display: block
+            opacity: 0.9
+
+    .book-image-page
+        background: #2A362C
+
+    .book-page-image
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        object-fit: cover
+        display: block
+
+    .page-gutter-shadow
+        position: absolute
+        top: 0
+        bottom: 0
+        pointer-events: none
+        z-index: 4
+
+        &.left
+            right: 0
+            width: 50px
+            background: linear-gradient(270deg, rgba(30, 20, 10, 0.25) 0%, rgba(30, 20, 10, 0.08) 45%, rgba(0, 0, 0, 0) 100%)
+
+        &.right
+            left: 0
+            width: 50px
+            background: linear-gradient(90deg, rgba(30, 20, 10, 0.32) 0%, rgba(30, 20, 10, 0.12) 45%, rgba(0, 0, 0, 0) 100%)
+
+    .book-controls
+        display: flex
+        align-items: center
+        justify-content: center
+        margin-top: 24px
+        display: none
+    .book-navigation
+        display: inline-flex
+        align-items: center
+        gap: 16px
+        padding: 6px 16px
+        border-radius: 30px
+        background: rgba(255, 255, 255, 0.8)
+        backdrop-filter: blur(8px)
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06)
+
+    .book-nav-btn
+        display: grid
+        place-items: center
+        width: 36px
+        height: 36px
+        padding: 0
+        border: 1px solid rgba(43, 110, 51, 0.2)
+        border-radius: 50%
+        background: #FFFFFF
+        cursor: pointer
+        transition: all 0.25s ease
+
+        &:hover:not(:disabled)
+            background: #2B6E33
+            border-color: #2B6E33
+
+            svg path
+                stroke: #FFFFFF
+
+        &:disabled
+            opacity: 0.35
+            cursor: not-allowed
+
+    .book-counter
+        font-size: 15px
+        font-weight: 600
+        color: #193F20
+        min-width: 48px
+        text-align: center
+
+@media (max-width: 767px)
+    .school-experience-sec
+        padding: 40px 0 50px
+
+        .heading
+            margin-bottom: 25px
+
+        .bookpage-flip-wrapper
+            padding: 5px 8px 8px
+            border-radius: 8px
+
+        .book-top-page-line
+            height: 5px
+
+        .book-stage
+            aspect-ratio: 884 / 476
+
+        .book-page-inner
+            padding: 14px 14px 0
+
+        .book-page-number
+            top: 12px
+            left: 14px
+            font-size: 11px
+
+        .book-page-content
+            margin-top: 14px
+            max-width: 100%
+
+            h3
+                margin-bottom: 4px
+                font-size: clamp(14px, 3.2vw, 20px)
+
+            p
+                font-size: clamp(10px, 2.4vw, 14px)
+
+        .book-page-illustration
+            padding: 0 8px
+
+            img
+                max-height: 110px
+
+        .page-gutter-shadow
+            &.left, &.right
+                width: 25px
+
+        .book-controls
+            margin-top: 16px
+
+        .book-navigation
+            gap: 12px
+            padding: 4px 12px
+
+        .book-nav-btn
+            width: 30px
+            height: 30px
+
+            svg
+                width: 16px
+                height: 16px
+
+        .book-counter
+            font-size: 13px
+
+
+
+.journey-becomes
+    position: relative
+    padding: 80px 0
+    overflow: hidden
+    &::before
+        content: ""
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        background: url("/assets/images/about/journey-bg.png") repeat-y center center
+        opacity: 0.03
+        background-size: 100% auto
+        z-index: 0
+        pointer-events: none
+    .container
+        position: relative
+        z-index: 1
+    .heading
+        padding-bottom: 60px
+        p
+            font-weight: 400
+            font-size: 16px
+            max-width: 722px
+            strong
+                font-weight: 600
+                font-size: 20px
+                color: $black
+                text-align: center
+    .grid-box
+        display: grid
+        grid-template-columns: repeat(3, 1fr)
+        border: 20px solid #E0D8C6
+        @include media(991)
+            grid-template-columns: repeat(2, 1fr)
+            border: 15px solid #E0D8C6
+        @include media(640)
+            grid-template-columns: 1fr
+            border: 10px solid #E0D8C6
+
+        .col:nth-child(odd)
+            background: #F8F4E7
+            h3
+                color: $black
+            p
+                color: rgba(0, 0, 0, 0.72)
+                strong
+                    color: $black
+        .col:nth-child(even)
+            background: #A68A71
+            h3
+                color: $white
+            p
+                color: rgba(255, 255, 255, 0.88)
+                strong
+                    color: $white
+
+        .col
+            padding: 30px
+            height: 358px
+            position: relative
+            overflow: hidden
+            cursor: pointer
+            transition: background 0.3s ease
+
+            .title
+                position: absolute
+                top: 50%
+                left: 50%
+                transform: translate(-50%, -50%)
+                width: max-content
+                max-width: calc(100% - 60px)
+                text-align: center
+                transition: top 1s cubic-bezier(0.22, 1, 0.36, 1), left 1s cubic-bezier(0.22, 1, 0.36, 1), transform 1s cubic-bezier(0.22, 1, 0.36, 1), text-align 1s ease
+                z-index: 2
+                pointer-events: none
+                h3
+                    font-size: 20px
+                    font-weight: 600
+                    line-height: 1.3
+                    margin: 0
+                    letter-spacing: -0.01em
+
+            .caption
+                position: absolute
+                top: 92px
+                left: 30px
+                right: 30px
+                bottom: 30px
+                opacity: 0
+                visibility: hidden
+                transform: translateY(35px)
+                transition: opacity 1s cubic-bezier(0.22, 1, 0.36, 1), transform 1s cubic-bezier(0.22, 1, 0.36, 1), visibility 1s
+                z-index: 1
+                pointer-events: none
+                display: flex
+                flex-direction: column
+                justify-content: flex-start
+                p
+                    font-size: 14px
+                    font-weight: 500
+                    line-height: 1.55
+                    margin-bottom: 10px
+                    &:last-child
+                        margin-bottom: 0
+                    strong
+                        font-weight: 600                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
+
+            &:hover
+                .title
+                    top: 30px
+                    left: 30px
+                    transform: translate(0, 0)
+                    text-align: left
+                .caption
+                    opacity: 1
+                    visibility: visible
+                    transform: translateY(0)
+                    pointer-events: auto
+
+.create-consume-sec
+    padding: 50px 0 0 0
+    background: #F2F5E7
+    .heading
+        margin-bottom: 70px
+        h2
+            color: #2b6e33
+            max-width: 400px
+            margin: auto
+            line-height: 1
+    .flex-box
+        display: flex
+        justify-content: center
+        gap: 90px
+        figure
+            line-height: 0
+        figcaption
+            width: fit-content
+            ul
+                li
+                    max-width: 418px
+                    margin-bottom: 20px
+                    font-weight: 500
+                    position: relative
+                    padding-left: 30px
+                    &::before
+                        content: ""
+                        position: absolute
+                        background: url("/assets/images/home/belonging-sec/checked.svg") no-repeat center center
+                        background-size: 100% auto
+                        top: 0%
+                        left: 0%
+                        transform: translateY(0%)
+                        width: 24px
+                        height: 24px
+
+.why-choose-sec
+    padding: 70px 0
+    position: relative
+    overflow: hidden
+    background: #FFFFFF
+
+    .bg-curves
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        pointer-events: none
+        z-index: 0
+        svg
+            width: 100%
+            height: 100%
+            display: block
+
+    .container
+        position: relative
+        z-index: 1
+
+    .heading
+        text-align: center
+        margin-bottom: 50px
+        @include media(767)
+            margin-bottom: 30px
+        h2
+            color: #2B6E33
+            margin: 0
+            @include media(767)
+                font-size: 32px
+
+    .swiper-wrapper-parent
+        position: relative
+        width: 100%
+        .cards-grid-placeholder
+            display: grid
+            grid-template-columns: repeat(2, 1fr)
+            gap: 30px
+            @include media(767)
+                grid-template-columns: 1fr
+                gap: 16px
+        .swiper
+            overflow: visible
+            @include media(767)
+                overflow: hidden
+
+        .why-choose-card
+            position: relative
+            height: 413px
+            border-radius: 20px
+            overflow: hidden
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1)
+            cursor: pointer
+            @include media(991)
+                height: 360px
+            @include media(576)
+                height: 300px
+
+            .card-img
+                width: 100%
+                height: 100%
+                position: relative
+                img
+                    width: 100%
+                    height: 100%
+                    object-fit: cover
+                    display: block
+                    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1)
+
+            &:hover .card-img img
+                transform: scale(1.05)
+
+            .card-overlay
+                position: absolute
+                inset: 0
+                background: linear-gradient(180deg, rgba(0, 0, 0, 0) 35%, rgba(0, 0, 0, 0.35) 65%, rgba(0, 0, 0, 0.85) 100%)
+                pointer-events: none
+                z-index: 1
+
+            .card-badge
+                position: absolute
+                top: 24px
+                left: 24px
+                background: #084003CC
+                color: $white
+                font-size: 11px
+                font-weight: 700
+                letter-spacing: 0.08em
+                text-transform: uppercase
+                padding: 7px 16px
+                border-radius: 100px
+                z-index: 2
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25)
+
+
+                font-weight: 700
+                font-size: 9.75px
+                line-height: 13px
+                letter-spacing: 1.56px
+                text-transform: uppercase
+
+                @include media(576)
+                    top: 18px
+                    left: 18px
+                    font-size: 10px
+                    padding: 5px 12px
+
+            .card-title
+                position: absolute
+                bottom: 28px
+                left: 28px
+                right: 28px
+                z-index: 2
+                margin: 0
+                color: $white
+                line-height: 1.2
+                text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3)
+                font-weight: 600
+                font-size: 34px
+                @include media(991)
+                    font-size: 26px
+                    bottom: 22px
+                    left: 22px
+                    right: 22px
+                @include media(576)
+                    font-size: 20px
+                    bottom: 18px
+                    left: 18px
+                    right: 18px
+
+        .why-choose-nav-wrapper
+            display: flex
+            align-items: center
+            justify-content: center
+            gap: 16px
+            margin-top: 40px
+            position: relative
+            z-index: 2
+
+        .why-choose-nav-btn
+            background: transparent
+            border: none
+            outline: none
+            cursor: pointer
+            padding: 4px
+            display: inline-flex
+            align-items: center
+            justify-content: center
+            color: #2B6E33
+            transition: transform 0.25s ease, opacity 0.25s ease
+            svg
+                display: block
+                width: 28px
+                height: 28px
+                path
+                    stroke: #2B6E33
+                    stroke-width: 2.5
+            &:hover
+                transform: scale(1.15)
+            &.swiper-button-disabled, &[disabled]
+                opacity: 0.3
+                cursor: not-allowed
+                &:hover
+                    transform: none
+
+        .why-choose-pagination
+            position: static !important
+            width: auto !important
+            display: inline-flex !important
+            align-items: center
+            justify-content: center
+            gap: 6px
+
+            .swiper-pagination-bullet
+                width: 7px
+                height: 7px
+                border-radius: 50%
+                background: #D9D9D9
+                opacity: 1
+                margin: 0 !important
+                transition: width 0.35s ease, height 0.35s ease, border-radius 0.35s ease, background-color 0.35s ease
+                cursor: pointer
+                display: inline-block
+                vertical-align: middle
+
+                &.swiper-pagination-bullet-active
+                    width: 24px
+                    height: 7px
+                    border-radius: 10px
+                    background: #2B6E33
     
