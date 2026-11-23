@@ -53,7 +53,7 @@ const Footer = () => {
                                     </div>
                                 </Link>
                             </div>
-                            
+
                             <CustomButton text="Admission Enquiry" urlLink="/admissions" className="primary-btn" />
 
                         </div>
@@ -61,6 +61,20 @@ const Footer = () => {
                 </div>
 
                 <div className="bottom-sec">
+
+                    <div className="video-container">
+                        <video
+                            width="320"
+                            height="240"
+                            poster="/assets/video/poster/home-banner.png"
+                            autoPlay
+                            muted
+                            loop
+                            playsInline
+                        >
+                            <source src="/assets/video/footer-video.mp4" type="video/mp4" />
+                        </video>
+                    </div>
                     <div className="container">
                         <div className="grid-box">
                             <div className="grid-box-item">

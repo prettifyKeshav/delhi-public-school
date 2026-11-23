@@ -1,0 +1,435 @@
+@keyframes shine {
+  from {
+    opacity: 0;
+    left: 0%;
+  }
+  50% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    left: 100%;
+  }
+}
+.curriculum-pedagogy-banner {
+  margin-top: var(--headerheight);
+  height: calc(100vh - var(--headerheight));
+  position: relative;
+  overflow: hidden;
+  background: #E8F3FC;
+}
+.curriculum-pedagogy-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("/assets/images/curriculum-pedagogy/listing-banner.jpg") no-repeat center center;
+  background-size: cover;
+  opacity: 20%;
+  height: 100%;
+  width: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+.curriculum-pedagogy-banner .heading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 2;
+  pointer-events: none;
+  max-width: 400px;
+}
+.curriculum-pedagogy-banner .heading h1 {
+  color: #2B6E33;
+  font-weight: 800;
+  line-height: 1;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+.curriculum-pedagogy-banner .dimension-group {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  pointer-events: auto;
+  transition: filter 0.3s ease;
+}
+.curriculum-pedagogy-banner .dimension-name-wrap {
+  position: absolute;
+  pointer-events: none;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.curriculum-pedagogy-banner .dimension-name {
+  display: inline-block;
+  font-size: clamp(24px, 1.8vw, 24px);
+  font-weight: 700;
+  color: #111111;
+  letter-spacing: -0.2px;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+.curriculum-pedagogy-banner .hand-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  line-height: 0;
+}
+.curriculum-pedagogy-banner .hand-item img {
+  -o-object-fit: contain;
+     object-fit: contain;
+  pointer-events: none;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  display: block;
+}
+.curriculum-pedagogy-banner .dimension-top {
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0;
+}
+.curriculum-pedagogy-banner .dimension-top .hand-item {
+  width: clamp(65px, 7vw, 100px);
+  height: clamp(115px, 12vw, 175px);
+}
+.curriculum-pedagogy-banner .dimension-top .hand-item img {
+  width: 100%;
+  height: 100%;
+  transform: rotate(180deg);
+}
+.curriculum-pedagogy-banner .dimension-top .top-name-wrap {
+  left: 50%;
+  bottom: clamp(32px, 3.8vw, 52px);
+  transform: translateX(-50%);
+}
+.curriculum-pedagogy-banner .dimension-bottom {
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 0;
+}
+.curriculum-pedagogy-banner .dimension-bottom .hand-item {
+  width: clamp(65px, 7vw, 100px);
+  height: clamp(115px, 12vw, 175px);
+}
+.curriculum-pedagogy-banner .dimension-bottom .hand-item img {
+  width: 100%;
+  height: 100%;
+}
+.curriculum-pedagogy-banner .dimension-bottom .bottom-name-wrap {
+  left: 50%;
+  top: clamp(32px, 3.8vw, 52px);
+  transform: translateX(-50%);
+}
+.curriculum-pedagogy-banner .dimension-right {
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 0;
+}
+.curriculum-pedagogy-banner .dimension-right .hand-item {
+  width: clamp(115px, 12vw, 175px);
+  height: clamp(65px, 7vw, 100px);
+}
+.curriculum-pedagogy-banner .dimension-right .hand-item img {
+  width: clamp(65px, 7vw, 100px);
+  height: clamp(115px, 12vw, 175px);
+  transform: rotate(-90deg);
+  transform-origin: center center;
+}
+.curriculum-pedagogy-banner .dimension-right .right-name-wrap {
+  top: 50%;
+  left: clamp(28px, 3.5vw, 48px);
+  transform: translateY(-50%) rotate(180deg);
+  writing-mode: vertical-rl;
+}
+.curriculum-pedagogy-banner .dimension-left {
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0;
+}
+.curriculum-pedagogy-banner .dimension-left .hand-item {
+  width: clamp(115px, 12vw, 175px);
+  height: clamp(65px, 7vw, 100px);
+}
+.curriculum-pedagogy-banner .dimension-left .hand-item img {
+  width: clamp(65px, 7vw, 100px);
+  height: clamp(115px, 12vw, 175px);
+  transform: rotate(90deg);
+  transform-origin: center center;
+}
+.curriculum-pedagogy-banner .dimension-left .left-name-wrap {
+  top: 50%;
+  right: clamp(28px, 3.5vw, 48px);
+  transform: translateY(-50%) rotate(180deg);
+  writing-mode: vertical-rl;
+}
+
+@media (max-width: 991px) {
+  .curriculum-pedagogy-banner {
+    min-height: 540px;
+  }
+  .curriculum-pedagogy-banner .banner-center-heading h1 {
+    font-size: clamp(28px, 4vw, 42px);
+  }
+}
+@media (max-width: 767px) {
+  .curriculum-pedagogy-banner {
+    min-height: 480px;
+  }
+  .curriculum-pedagogy-banner .banner-center-heading h1 {
+    font-size: clamp(24px, 5.5vw, 34px);
+  }
+  .curriculum-pedagogy-banner .dimension-top .hand-item,
+  .curriculum-pedagogy-banner .dimension-bottom .hand-item {
+    width: clamp(48px, 12vw, 68px);
+    height: clamp(80px, 18vw, 115px);
+  }
+  .curriculum-pedagogy-banner .dimension-top .top-name-wrap {
+    bottom: clamp(20px, 3.5vh, 32px);
+  }
+  .curriculum-pedagogy-banner .dimension-bottom .bottom-name-wrap {
+    top: clamp(20px, 3.5vh, 32px);
+  }
+  .curriculum-pedagogy-banner .dimension-left .hand-item,
+  .curriculum-pedagogy-banner .dimension-right .hand-item {
+    width: clamp(80px, 18vw, 115px);
+    height: clamp(48px, 12vw, 68px);
+  }
+  .curriculum-pedagogy-banner .dimension-left .hand-item img,
+  .curriculum-pedagogy-banner .dimension-right .hand-item img {
+    width: clamp(48px, 12vw, 68px);
+    height: clamp(80px, 18vw, 115px);
+  }
+  .curriculum-pedagogy-banner .dimension-left .left-name-wrap {
+    right: clamp(18px, 3.5vw, 28px);
+  }
+  .curriculum-pedagogy-banner .dimension-right .right-name-wrap {
+    left: clamp(18px, 3.5vw, 28px);
+  }
+}
+.curriculum-listing-container {
+  position: relative;
+  width: 100%;
+}
+
+.listing-wrapper {
+  padding: 60px 0;
+  position: sticky;
+  top: var(--headerheight);
+  height: calc(100vh - var(--headerheight));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.listing-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: url("/assets/vector/pattern.png") no-repeat center center;
+  background-size: cover;
+  z-index: 0;
+}
+.listing-wrapper.listing-item-1 {
+  background-color: #436243;
+}
+.listing-wrapper.listing-item-1 .flex-box figure {
+  width: 387px;
+  height: 318px;
+}
+.listing-wrapper.listing-item-1 .flex-box figure::before,
+.listing-wrapper.listing-item-1 .flex-box figure .img-box {
+  -webkit-mask-image: url("/assets/images/curriculum-pedagogy/vector/1.png");
+  mask-image: url("/assets/images/curriculum-pedagogy/vector/1.png");
+}
+.listing-wrapper.listing-item-2 {
+  background-color: #7D73B0;
+}
+.listing-wrapper.listing-item-2 .flex-box figure {
+  width: 316px;
+  height: 355px;
+}
+.listing-wrapper.listing-item-2 .flex-box figure::before,
+.listing-wrapper.listing-item-2 .flex-box figure .img-box {
+  -webkit-mask-image: url("/assets/images/curriculum-pedagogy/vector/2.png");
+  mask-image: url("/assets/images/curriculum-pedagogy/vector/2.png");
+}
+.listing-wrapper.listing-item-3 {
+  background-color: #F27948;
+}
+.listing-wrapper.listing-item-3 .flex-box figure {
+  width: 359px;
+  height: 359px;
+}
+.listing-wrapper.listing-item-3 .flex-box figure::before,
+.listing-wrapper.listing-item-3 .flex-box figure .img-box {
+  -webkit-mask-image: url("/assets/images/curriculum-pedagogy/vector/3.png");
+  mask-image: url("/assets/images/curriculum-pedagogy/vector/3.png");
+}
+.listing-wrapper.listing-item-4 {
+  background-color: #FBC13F;
+}
+.listing-wrapper.listing-item-4 .flex-box figure {
+  width: 312px;
+  height: 339px;
+}
+.listing-wrapper.listing-item-4 .flex-box figure::before,
+.listing-wrapper.listing-item-4 .flex-box figure .img-box {
+  -webkit-mask-image: url("/assets/images/curriculum-pedagogy/vector/4.png");
+  mask-image: url("/assets/images/curriculum-pedagogy/vector/4.png");
+}
+.listing-wrapper.listing-item-4 .flex-box figcaption .heading {
+  text-align: left;
+}
+.listing-wrapper.listing-item-4 .flex-box figcaption .heading h2 {
+  color: #163F1B;
+}
+.listing-wrapper.listing-item-4 .flex-box figcaption .heading p {
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--white);
+  margin-bottom: 40px;
+  color: rgba(0, 0, 0, 0.8);
+}
+.listing-wrapper.listing-item-4 .flex-box .slider-box .slide-content h3 {
+  color: var(--black);
+}
+.listing-wrapper.listing-item-4 .bottom-title h3 {
+  color: rgba(22, 63, 27, 0.0509803922);
+}
+.listing-wrapper:nth-child(odd) .flex-box {
+  flex-direction: row;
+}
+.listing-wrapper:nth-child(even) .flex-box {
+  flex-direction: row-reverse;
+}
+.listing-wrapper .bottom-title {
+  text-align: center;
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.listing-wrapper .bottom-title h3 {
+  font-weight: 800;
+  font-size: 160px;
+  color: rgba(255, 255, 255, 0.1019607843);
+  line-height: 0.7;
+}
+.listing-wrapper .flex-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 120px;
+  position: relative;
+  z-index: 1;
+}
+.listing-wrapper .flex-box .slider-box {
+  position: relative;
+  max-width: 440px;
+  width: 100%;
+  overflow: hidden;
+}
+.listing-wrapper .flex-box .slider-box .listing-swiper,
+.listing-wrapper .flex-box .slider-box .swiper {
+  width: 100%;
+  overflow: visible;
+}
+.listing-wrapper .flex-box .slider-box .slide-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.listing-wrapper .flex-box .slider-box .slide-content h3 {
+  margin-top: 20px;
+  margin-bottom: 0;
+  text-align: center;
+  color: var(--white);
+  font-size: clamp(16px, 1.8vw, 20px);
+  font-weight: 500;
+  letter-spacing: -0.2px;
+}
+.listing-wrapper .flex-box figure {
+  position: relative;
+  margin: 0 auto;
+}
+.listing-wrapper .flex-box figure::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--white);
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  transform: translate(-10px, 10px);
+  z-index: 1;
+  pointer-events: none;
+}
+.listing-wrapper .flex-box figure .img-box {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  overflow: hidden;
+  z-index: 2;
+}
+.listing-wrapper .flex-box figure .img-box img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+}
+.listing-wrapper .flex-box figcaption .heading {
+  text-align: left;
+}
+.listing-wrapper .flex-box figcaption .heading h2 {
+  color: var(--white);
+}
+.listing-wrapper .flex-box figcaption .heading p {
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--white);
+  margin-bottom: 40px;
+  color: rgba(255, 255, 255, 0.8);
+}
+.listing-wrapper .flex-box .btn-flex {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}/*# sourceMappingURL=curriculum-pedagogy.css.map */

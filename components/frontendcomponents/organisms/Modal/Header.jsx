@@ -3,23 +3,53 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import "@/uploads/styles/header/header.css";
-import CustomButton from '@/components/frontendcomponents/atoms/CustomButton'
+import CustomButton from '@/components/frontendcomponents/atoms/CustomButton';
 
-const Header = () => {
-    const [isFixed, setIsFixed] = useState(false);
+const ALWAYS_FIXED_ROUTES = [
+    "/curriculum-pedagogy",
+    "/aarohan",
+    "/ekagra",
+    "/kriti",
+    "/parakram",
+];
+
+const Header = ({ forceFixed, className = "" }) => {
+    const pathname = usePathname();
+    const [isScrolled, setIsScrolled] = useState(false);
+
+    const normalizedPath = pathname ? (pathname.replace(/\/$/, "") || "/") : "";
+
+    const isAlwaysFixed = Boolean(
+        normalizedPath && (
+            ALWAYS_FIXED_ROUTES.includes(normalizedPath) ||
+            normalizedPath.startsWith("/curriculum-pedagogy")
+        )
+    );
+
     useEffect(() => {
         const handleScroll = () => {
-            setIsFixed(window.scrollY > 50);
+            setIsScrolled(window.scrollY > 50);
         };
-        window.addEventListener("scroll", handleScroll);
+
+        handleScroll();
+        window.addEventListener("scroll", handleScroll, { passive: true });
         return () => {
             window.removeEventListener("scroll", handleScroll);
         };
-    }, []);
+    }, [pathname]);
+
+    const isHeaderFixed = forceFixed !== undefined ? forceFixed : (isAlwaysFixed || isScrolled);
+
+    const headerClassName = [
+        isHeaderFixed ? "header-fixed" : "",
+        className
+    ].filter(Boolean).join(" ");
+
     return (
         <>
-            <header className={`${isFixed ? "header-fixed" : ""}`} >
+            <header className={headerClassName}>
                 <div className="container-fluid header-wrapper">
                     <div className="colA">
                         <Link href="/" className="logo-link" aria-label="Delhi Public School Home">

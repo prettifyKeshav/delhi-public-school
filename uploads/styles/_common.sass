@@ -18,7 +18,7 @@ html
 :root
     --headerpadding: 35px
     // --headerheight: 108px
-    --headerheight: 89px
+    --headerheight: 94px
     --headerfixed: 65px
     --footerstrip: 66px
     --breadcrumbheight: 44px
@@ -430,6 +430,12 @@ button
     transition: 0.4s ease
     position: relative
     z-index: 1
+    &.white-border-btn
+        border: 1px solid $white
+        color: $white
+        &:hover
+            background: $white
+            color: $black
     &.white-btn
         background: $white
         border: 1px solid $white

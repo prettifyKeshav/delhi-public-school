@@ -318,7 +318,7 @@ html {
 
 :root {
   --headerpadding: 35px;
-  --headerheight: 89px;
+  --headerheight: 94px;
   --headerfixed: 65px;
   --footerstrip: 66px;
   --breadcrumbheight: 44px;
@@ -955,6 +955,14 @@ button {
   transition: 0.4s ease;
   position: relative;
   z-index: 1;
+}
+.btn.white-border-btn {
+  border: 1px solid var(--white);
+  color: var(--white);
+}
+.btn.white-border-btn:hover {
+  background: var(--white);
+  color: var(--black);
 }
 .btn.white-btn {
   background: var(--white);
@@ -2707,6 +2715,7 @@ header .header-wrapper .header-actions .hamburger-btn.active span:nth-child(3) {
 footer {
   position: relative;
   overflow: hidden;
+  z-index: 1;
 }
 footer::before {
   content: "";
@@ -2790,6 +2799,30 @@ footer .bottom-sec {
   padding: 45px 0 44px;
   position: relative;
   z-index: 1;
+}
+footer .bottom-sec .video-container {
+  width: 333px;
+  height: 428px;
+  -webkit-mask-image: url("/assets/vector/f-vector.png");
+  mask-image: url("/assets/vector/f-vector.png");
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  position: absolute;
+  top: 65%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 12%;
+}
+footer .bottom-sec .video-container video {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  mix-blend-mode: luminosity;
 }
 footer .bottom-sec .grid-box {
   display: grid;

@@ -1,0 +1,60 @@
+@import '../_var'
+
+.common-hero-section
+    position: relative
+    width: 100%
+    margin-top: var(--headerheight)
+    height: calc(100vh - var(--headerheight))
+    // min-height: 520px
+    display: flex
+    align-items: center
+    overflow: hidden
+    .container-fluid
+        margin: 0
+    .common-hero-bg
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        z-index: 0
+        pointer-events: none
+        overflow: hidden
+        video,
+        img,
+        .common-hero-bg-media
+            width: 100%
+            height: 100%
+            object-fit: cover
+            display: block
+    .common-hero-overlay
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        z-index: 1
+        pointer-events: none
+        background: linear-gradient(90deg, rgba(0, 0, 0, 0.7) 11.76%, rgba(0, 0, 0, 0) 48.24%)
+
+    .common-hero-content
+        position: relative
+        z-index: 2
+        width: 100%
+        max-width: 580px
+        text-align: left
+        h1
+            color: $white
+            font-weight: 800
+            line-height: 1.12
+            letter-spacing: -0.5px
+            margin-bottom: 10px
+        p
+            color: rgba(255, 255, 255, 0.92)
+            font-weight: 400
+            line-height: 1.6
+            margin: 0
+            max-width: 401px
+
+        .common-hero-btn
+            margin-top: clamp(24px, 3.5vh, 36px)
+            display: flex
+            align-items: center

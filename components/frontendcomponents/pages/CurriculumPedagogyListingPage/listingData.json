@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "title": "Aarohan",
+    "description": "Aarohan is not a race towards a destination. It is a carefully nurtured journey in which every learner is encouraged to discover who they are, what they can do, what they care about—and where they can go from here.",
+    "bottomTitle": "LEARN",
+    "slides": [
+      {
+        "title": "Sangati | Nursery",
+        "imgSrc": {
+          "src": "/assets/images/curriculum-pedagogy/swiper-slide/colA1.jpg",
+          "width": 388,
+          "height": 319
+        }
+      },
+      {
+        "title": "Prarambh | KG",
+        "imgSrc": {
+          "src": "/assets/images/curriculum-pedagogy/swiper-slide/colA2.jpg",
+          "width": 388,
+          "height": 319
+        }
+      },
+      {
+        "title": "Udaan | Prep",
+        "imgSrc": {
+          "src": "/assets/images/curriculum-pedagogy/swiper-slide/colA3.jpg",
+          "width": 388,
+          "height": 319
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Read More",
+        "href": "/curriculum-pedagogy/aarohan",
+        "className": "btn primary-btn"
+      },
+      {
+        "label": "View Gallery",
+        "href": "/sdsdf",
+        "className": "btn white-border-btn"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Ekagra",
+    "description": "Technology has a place in learning, but children first need the ability to direct their own attention, imagination, judgement and voice. Ekagra nurtures these capacities, helping children focus deeply, think with purpose and develop the foundations for meaningful learning.",
+    "bottomTitle": "FOCUS",
+    "slides": [
+      {
+        "title": "Bodhi | Primary",
+        "imgSrc": {
+          "src": "/assets/images/curriculum-pedagogy/swiper-slide/colB1.jpg",
+          "width": 359,
+          "height": 359
+        }
+      },
+      {
+        "title": "Sadhana | Middle",
+        "imgSrc": {
+          "src": "/assets/images/curriculum-pedagogy/swiper-slide/colB2.jpg",
+          "width": 359,
+          "height": 359
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Read More",
+        "href": "/curriculum-pedagogy/ekagra",
+        "className": "btn primary-btn"
+      },
+      {
+        "label": "View Gallery",
+        "href": "/sdsdf",
+        "className": "btn white-border-btn"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Kriti",
+    "description": "Create More Than You Consume. At DPS SPR, children are given the freedom to experiment, make mistakes and try again. We see failure not as a setback, but as an essential part of creativity, learning and discovering what is possible.",
+    "bottomTitle": "CREATE",
+    "slides": [
+      {
+        "title": "Srijan | Creative Arts",
+        "imgSrc": {
+          "src": "/assets/images/curriculum-pedagogy/swiper-slide/colC1.jpg",
+          "width": 298,
+          "height": 343
+        }
+      },
+      {
+        "title": "Prayog | Innovation",
+        "imgSrc": {
+          "src": "/assets/images/curriculum-pedagogy/swiper-slide/colC2.jpg",
+          "width": 298,
+          "height": 343
+        }
+      },
+      {
+        "title": "Abhivyakti | Performing Arts",
+        "imgSrc": {
+          "src": "/assets/images/curriculum-pedagogy/swiper-slide/colC3.jpg",
+          "width": 298,
+          "height": 343
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Read More",
+        "href": "/curriculum-pedagogy/kriti",
+        "className": "btn primary-btn"
+      },
+      {
+        "label": "View Gallery",
+        "href": "/sdsdf",
+        "className": "btn white-border-btn"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Parakram",
+    "description": "Parakram builds more than physical strength. Through regular practice, coaching and competition, children develop discipline, resilience, teamwork and confidence. They learn to challenge themselves, recover from setbacks and grow through every experience—on and beyond the field.",
+    "bottomTitle": "ACT",
+    "slides": [
+      {
+        "title": "Khel | Sports Arena",
+        "imgSrc": {
+          "src": "/assets/images/curriculum-pedagogy/swiper-slide/colD1.jpg",
+          "width": 303,
+          "height": 329
+        }
+      },
+      {
+        "title": "Sahasa | Leadership & Resilience",
+        "imgSrc": {
+          "src": "/assets/images/curriculum-pedagogy/swiper-slide/colD2.jpg",
+          "width": 302,
+          "height": 329
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Read More",
+        "href": "/curriculum-pedagogy/parakram",
+        "className": "btn primary-btn"
+      },
+      {
+        "label": "View Gallery",
+        "href": "/sdsdf",
+        "className": "btn white-border-btn"
+      }
+    ]
+  }
+]
