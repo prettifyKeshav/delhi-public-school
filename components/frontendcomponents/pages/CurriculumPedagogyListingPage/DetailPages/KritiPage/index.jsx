@@ -1,5 +1,8 @@
 import React from 'react';
 import CommenHero from '@/components/frontendcomponents/molecules/CommenHero';
+import "@/uploads/styles/curriculum-pedagogy/curriculum-pedagogy.css";
+import CreateConsume from './CreateConsume';
+import SpaceFail from './SpaceFail';
 
 const KritiPage = () => {
     return (
@@ -10,6 +13,8 @@ const KritiPage = () => {
                 bgVideo="/assets/video/kriti-banner.mp4"
                 videoPoster="/assets/video/postar/kriti-banner-poster.jpg"
             />
+            <CreateConsume />
+            <SpaceFail />
         </main>
     );
 };

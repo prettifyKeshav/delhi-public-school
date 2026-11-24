@@ -23,32 +23,32 @@ const JoyOfBecoming = () => {
         {
             id: 1,
             title: "Innovation Challenges",
-            image: "/assets/images/home/1.avif",
+            image: "/assets/images/home/1.png",
         },
         {
             id: 2,
             title: "Passion Projects",
-            image: "/assets/images/home/2.avif",
+            image: "/assets/images/home/2.png",
         },
         {
             id: 3,
             title: "Student Enterprises",
-            image: "/assets/images/home/3.avif",
+            image: "/assets/images/home/3.png",
         },
         {
             id: 4,
             title: "Robotics & STEM Labs",
-            image: "/assets/images/home/1.avif",
+            image: "/assets/images/home/1.png",
         },
         {
             id: 5,
             title: "Creative Arts Studios",
-            image: "/assets/images/home/2.avif",
+            image: "/assets/images/home/2.png",
         },
         {
             id: 6,
             title: "Leadership & MUN",
-            image: "/assets/images/home/3.avif",
+            image: "/assets/images/home/3.png",
         },
     ];
 

@@ -15,7 +15,7 @@ const LenisProvider = ({ children }) => {
 
     useEffect(() => {
         const lenis = new Lenis({
-            duration: 2.5,
+            duration: 1,
             smoothWheel: true,
             syncTouch: false,
             anchors: true,

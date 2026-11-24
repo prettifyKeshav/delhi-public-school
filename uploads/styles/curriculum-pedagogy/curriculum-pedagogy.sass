@@ -321,7 +321,6 @@
         figure
             position: relative
             margin: 0 auto
-
             &::before
                 content: ""
                 position: absolute
@@ -373,3 +372,579 @@
             gap: 15px
         
         
+// ============================= Detail Sass =============================
+.aarohan-secA
+    padding: 60px 0 0 0
+    .heading
+        max-width: 623px
+        margin: 0 auto 50px 
+        h2
+            line-height: 1
+        p
+            max-width: 571px
+    figure
+        line-height: 0
+        margin: auto
+        img
+            height: 100%
+            width: 100%
+            object-fit: contain
+
+.aarohan-journey
+    background: #A68A71
+    background: radial-gradient(ellipse at 50% 50%, #B49C87 0%, #A68A71 65%, #9C826C 100%)
+    padding: 80px 0 100px
+    position: relative
+    overflow: hidden
+    @include media(768)
+        padding: 50px 0 60px
+
+    .journey-wrapper
+        position: relative
+        max-width: 860px
+        margin: 0 auto
+
+    .journey-line-track
+        position: absolute
+        top: 0
+        bottom: 0
+        left: 50%
+        transform: translateX(-50%)
+        width: 240px
+        height: 100%
+        pointer-events: none
+        z-index: 1
+        @include media(768)
+            width: 180px
+        @include media(540)
+            display: none
+        .wavy-svg
+            width: 100%
+            height: 100%
+            display: block
+
+    .journey-list
+        position: relative
+        z-index: 2
+        display: flex
+        flex-direction: column
+        gap: 36px
+        @include media(768)
+            gap: 24px
+
+    .journey-item
+        display: flex
+        align-items: center
+        justify-content: center
+        position: relative
+
+        .col-side
+            flex: 1
+            max-width: 340px
+            display: flex
+            @include media(768)
+                max-width: 280px
+            @include media(540)
+                max-width: 100%
+
+        .col-media
+            justify-content: center
+
+        .col-marker
+            width: 80px
+            display: flex
+            justify-content: center
+            align-items: center
+            position: relative
+            flex-shrink: 0
+            @include media(768)
+                width: 60px
+            @include media(540)
+                width: 40px
+
+            .timeline-dot
+                width: 14px
+                height: 14px
+                background: $white
+                border-radius: 50%
+                box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.25)
+                display: block
+                z-index: 3
+                @include media(768)
+                    width: 11px
+                    height: 11px
+                    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2)
+
+        .col-content
+            flex-direction: column
+            justify-content: center
+            text-align: left
+
+        &.odd
+            flex-direction: row
+            .col-content
+                padding-left: 20px
+                @include media(540)
+                    padding-left: 10px
+
+        &.even
+            flex-direction: row-reverse
+            .col-content
+                padding-right: 20px
+                @include media(540)
+                    padding-right: 10px
+
+        .circle-avatar
+            width: 220px
+            height: 220px
+            border-radius: 50%
+            background: #CCBCAD
+            overflow: hidden
+            display: flex
+            align-items: center
+            justify-content: center
+            position: relative
+            line-height: 0
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08)
+            @include media(768)
+                width: 160px
+                height: 160px
+            @include media(540)
+                width: 120px
+                height: 120px
+            img
+                width: 100%
+                height: 100%
+                object-fit: contain
+                padding-top: 25px
+        figcaption
+            h3
+                font-weight: 700
+                font-size: 22px
+                color: $white
+                margin-bottom: 8px
+                line-height: 1.25
+                letter-spacing: -0.2px
+                @include media(768)
+                    font-size: 18px
+                @include media(540)
+                    font-size: 16px
+            p
+                font-weight: 400
+                font-size: 15px
+                line-height: 1.55
+                color: rgba(255, 255, 255, 0.85)
+                max-width: 320px
+                @include media(768)
+                    font-size: 13px
+                    line-height: 1.45
+                @include media(540)
+                    font-size: 12px
+
+
+.aarohan-secC
+    padding: 60px 0 0 0
+    .heading
+        max-width: 773px
+        margin: 0 auto 50px 
+        h2
+            line-height: 1
+    .flex-box
+        display: flex
+        justify-content: center
+        align-items: center
+    figure
+        line-height: 0
+        width: 728px
+        height: 481px
+        img
+            height: 100%
+            width: 100%
+            object-fit: contain
+    figcaption
+        width: fit-content
+        border: 5px solid #E19F10
+        padding: 50px 
+        border-radius: 50px
+        position: relative
+        box-shadow: 9px 6px 0px 0px #F3BC44
+        background: white
+        &::before
+            content: ""
+            border-bottom: 30px solid #e19f10
+            border-left: 30px solid #0000
+            border-right: 30px solid #0000
+            width: 0
+            height: 0
+            position: absolute
+            top: 30%
+            left: -7px
+            transform: translate(-50%) rotate(-90deg)
+            z-index: -1
+        h3
+            font-weight: 500
+            font-size: 20px
+            max-width: 368px
+            line-height: 1.3
+            margin-bottom: 10px
+        p
+            max-width: 368px
+
+// ============================= Ekagra Sass =============================
+.ekagra-secA
+    position: relative
+    padding: 100px 0
+    overflow: hidden
+    &::before
+        content: ""
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        background: url("/assets/images/curriculum-pedagogy/details-pages/ekagra/secA-bg.png") repeat-y center center
+        opacity: 0.08
+        background-size: 100% auto
+        z-index: 0
+        pointer-events: none
+    .container
+        position: relative
+        z-index: 1
+    .heading
+        padding-bottom: 60px
+        p
+            font-weight: 400
+            font-size: 16px
+            max-width: 722px
+            strong
+                font-weight: 600
+                font-size: 20px
+                color: $black
+                text-align: center
+    .flex-box
+        display: flex
+        justify-content: center
+        align-items: center
+        gap: 110px
+        &:not(:last-child)
+            margin-bottom: 120px
+        &:nth-child(even)
+            flex-direction: row-reverse
+            figure
+                transform: rotate(10deg)
+                &::before
+                    top: -12%
+                    right: unset
+                    left: -12%
+                    width: 160px
+                    height: 148px
+                    transform: rotate(-90deg)
+        figcaption
+            width: fit-content
+            h3
+                font-weight: 800
+                font-size: 48px
+                color: #2B6E33
+                line-height: 1
+                margin-bottom: 15px
+                max-width: 438px
+            p
+                max-width: 430px
+
+        figure
+            width: 401px
+            height: 308px
+            border-radius: 10px
+            padding: 12px
+            background: white
+            border: 0.88px solid #DEDEDE
+            box-shadow: 0px 6.18px 25.62px 0px #64646F33
+            position: relative
+            z-index: 1
+            transform: rotate(-10deg)
+            &::before
+                content: ""
+                position: absolute
+                top: -12%
+                right: -12%
+                width: 160px
+                height: 148px
+                background: url("/assets/images/curriculum-pedagogy/details-pages/ekagra/yellow-tap.png") no-repeat top center
+                background-size: contain
+            img
+                height: 100%
+                width: 100%
+                object-fit: cover
+                
+.ekagra-secB
+    position: relative
+    padding: 160px 20px
+    overflow: hidden
+    background: #F2F5E7
+    .stripes
+        position: absolute
+        top: 50%
+        left: 50%
+        width: 200%
+        height: 200%
+        background: repeating-radial-gradient(
+            circle at center,
+            #EBEFE1 0px,
+            #EBEFE1 50px,
+            #F2F5E7 50px,
+            #F2F5E7 100px
+        )
+        transform: translate(-50%, -50%)
+        transform-origin: center center
+        animation: zoom-stripes 7s linear infinite
+        will-change: transform
+        z-index: 0
+
+    @keyframes zoom-stripes
+        0%
+            transform: translate(-50%, -50%) scale(1)
+
+        100%
+            transform: translate(-50%, -50%) scale(1.8)
+    
+
+    .heading
+        position: relative
+        z-index: 1
+        p
+            font-weight: 500
+            max-width: 630px
+            line-height: 1.2
+            font-size: 36px
+
+.ekagra-secC
+    position: relative
+    padding: 70px 0
+    overflow: hidden
+    &::before
+        content: ""
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        background: url("/assets/images/curriculum-pedagogy/details-pages/ekagra/secC-bg.png") no-repeat bottom center
+        opacity: 0.08
+        background-size: 100% auto
+        z-index: 0
+        pointer-events: none
+    .joy-swiper-wrapper
+        position: relative
+        width: 100%
+        padding: 50px 0 0 0
+        .swiper
+            overflow: hidden
+            padding: 4px 0
+            .swiper-slide
+                opacity: 40%
+                transition: 0.5s ease
+                &.swiper-slide-active
+                    opacity: 1
+    .joy-card
+        border-radius: 10px
+        overflow: hidden
+        position: relative
+        transition: transform 0.4s ease, box-shadow 0.4s ease
+        background: #F5F5F5
+        border-radius: 10px
+        padding: 70px 0 
+        figure
+            width: 60px
+            height: 60px
+            border: 1px solid #F25C21
+            margin: 0 auto 20px
+            border-radius: 50%
+            display: flex
+            justify-content: center
+            align-items: center
+            padding: 14px
+            img
+                height: 100%
+                width: 100%
+                object-fit: contain
+        h3
+            font-weight: 600
+            font-size: 20px
+            line-height: 20px
+            margin-bottom: 10px
+            text-align: center
+        p
+            text-align: center
+            max-width: 316px
+            margin: auto
+
+    .joy-controls-bar
+        display: flex
+        align-items: center
+        justify-content: center
+        gap: 22px
+        margin-top: 45px
+        @include media(540)
+            margin-top: 30px
+            gap: 16px
+    .joy-arrow-btn
+        width: 40px
+        height: 40px
+        border-radius: 50%
+        border: 1px solid $secondary
+        background: transparent
+        color: $secondary
+        display: flex
+        align-items: center
+        justify-content: center
+        cursor: pointer
+        transition: all 0.3s ease
+        outline: none
+        flex-shrink: 0
+        svg
+            display: block
+            transition: stroke 0.3s ease
+        &:hover:not(.disabled)
+            background: $secondary
+            color: #FFFFFF
+            svg path
+                stroke: #FFFFFF
+        &.disabled, &:disabled
+            opacity: 0.3
+            cursor: not-allowed
+            &:hover
+                background: transparent
+                color: $secondary
+                svg path
+                    stroke: $secondary
+
+    .joy-progress-track
+        &.swiper-pagination, &.swiper-pagination-progressbar
+            position: relative !important
+            top: auto !important
+            bottom: auto !important
+            left: auto !important
+            right: auto !important
+            width: 276px !important
+            height: 2px !important
+            background: #D2DBC7 !important
+            border-radius: 4px
+            overflow: hidden
+            margin: 0 !important
+            display: block !important
+            flex-shrink: 0
+            z-index: 1
+            @include media(540)
+                width: 140px !important
+
+            .swiper-pagination-progressbar-fill
+                background: $secondary !important
+                height: 100% !important
+                border-radius: 4px
+
+
+
+
+
+
+// ============================= Kriti Sass =============================
+
+.create-consume-sec
+    padding: 50px 0 0 0
+    position: relative
+    &::before
+        content: ""
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        background: url("/assets/images/about/patter-bg.png") no-repeat center center
+        background-size: cover
+        z-index: 0
+    .flex-box
+        display: flex
+        align-items: center
+        justify-content: center
+        gap: 150px
+        figure
+            line-height: 0
+            width: 411px
+
+        figcaption
+            .heading
+                text-align: left
+                h2
+                    max-width: 450px
+                    line-height: 1
+                    margin-bottom: 15px
+                p
+                    max-width: 450px
+
+.space-fail
+    padding: 70px 0 
+    .heading
+        text-align: center
+        margin-bottom: 50px
+        h2
+            color: #2B6E33
+
+    .flex-box
+        display: flex
+        align-items: center
+        justify-content: center
+        gap: 90px
+        @include media(1024)
+            gap: 50px
+        @include media(900)
+            flex-direction: column
+            gap: 40px
+
+        figure
+            margin: 0
+            flex-shrink: 0
+            max-width: 420px
+            img
+                width: 100%
+                height: auto
+                display: block
+
+        figcaption
+            flex: 1
+            max-width: 500px
+            border: 2px solid #A68A71
+            height: 400px
+            .accordian-wrapper
+                border: none
+                padding-left: 40px
+                &.open
+                    .title
+                        h4
+                            color: black    
+                .title
+                    h4
+                        font-weight: 700
+                        color: #00000066
+                        font-size: 20px
+                p
+                    font-weight: 500
+                    color: #000000B2
+                    font-size: 16px
+                    max-width: 355px
+                    line-height: 1.3
+                    margin-top: 10px
+
+
+
+// ============================= Parakram Sass =============================
+
+.strength-action-sec 
+    padding: 50px 0 
+    position: relative
+    &::before
+        content: ""
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        background: url("/assets/images/about/patter-bg.png") no-repeat center center
+        background-size: cover
+        z-index: 0
+

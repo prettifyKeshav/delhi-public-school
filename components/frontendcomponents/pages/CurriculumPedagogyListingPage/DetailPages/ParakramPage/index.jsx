@@ -1,5 +1,6 @@
 import React from 'react';
 import CommenHero from '@/components/frontendcomponents/molecules/CommenHero';
+import "@/uploads/styles/curriculum-pedagogy/curriculum-pedagogy.css";
 
 const ParakramPage = () => {
     return (

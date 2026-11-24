@@ -1,5 +1,5 @@
 import React from 'react'
-import ParakramPage from '@/components/frontendcomponents/pages/ParakramPage'
+import ParakramPage from '@/components/frontendcomponents/pages/CurriculumPedagogyListingPage/DetailPages/ParakramPage'
 
 const page = () => {
     return (
