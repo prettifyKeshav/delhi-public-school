@@ -1,0 +1,167 @@
+@keyframes shine {
+  from {
+    opacity: 0;
+    left: 0%;
+  }
+  50% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    left: 100%;
+  }
+}
+.fee-structure {
+  margin-top: var(--headerheight);
+}
+.fee-structure .container {
+  border-left: 1px solid #F18021;
+  padding: 50px 0 80px 0;
+  max-width: 1180px;
+}
+.fee-structure .container .heading {
+  margin-bottom: 70px;
+}
+.fee-structure .container .heading h2 {
+  margin-bottom: 5px;
+}
+.fee-structure .container .table-wrapper {
+  padding-left: 40px;
+}
+.fee-structure .container .table-wrapper .head {
+  position: relative;
+}
+.fee-structure .container .table-wrapper .head::before {
+  content: "";
+  position: absolute;
+  left: -4.3%;
+  top: 4px;
+  height: 16px;
+  width: 16px;
+  background: #F18021;
+  border-radius: 50%;
+  z-index: 1;
+}
+.fee-structure .container .table-wrapper .head h4 {
+  font-weight: 700;
+  font-size: 20px;
+  color: #2B6E33;
+  margin-bottom: 10px;
+}
+.fee-structure .container .table-wrapper .head h4 span {
+  color: #626862;
+  font-weight: 500;
+  font-size: 16px;
+}
+.fee-structure .container .table-wrapper:not(:last-child) {
+  margin-bottom: 48px;
+}
+.fee-structure .container .fee-table-box {
+  border: 1px solid #E5E7EB;
+  border-radius: 10px;
+  overflow: hidden;
+  overflow-x: auto;
+  background: #ffffff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+.fee-structure .container .fee-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.fee-structure .container .fee-table th, .fee-structure .container .fee-table td {
+  padding: 16px 24px;
+  font-size: 14px;
+}
+@media only screen and (max-width: 768px) {
+  .fee-structure .container .fee-table th, .fee-structure .container .fee-table td {
+    padding: 12px 14px;
+    font-size: 13px;
+  }
+}
+.fee-structure .container .fee-table thead tr {
+  background: #7D73B0;
+}
+.fee-structure .container .fee-table thead th {
+  color: #ffffff;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.fee-structure .container .fee-table tbody tr {
+  background: #ffffff;
+  border-top: 1px solid #ECEEF0;
+}
+.fee-structure .container .fee-table tbody tr:nth-child(even) {
+  background: #F7F8FA;
+}
+.fee-structure .container .fee-table tbody td {
+  color: #444444;
+  vertical-align: middle;
+}
+.fee-structure .container .fee-table tbody td strong {
+  color: #303730;
+  font-weight: 600;
+  display: block;
+}
+.fee-structure .container .fee-table tbody td small {
+  display: block;
+  color: #626862;
+  font-size: 14px;
+  margin-top: 2px;
+}
+.fee-structure .container .fee-table tbody td.amount {
+  color: #163F1B;
+  font-weight: 700;
+  font-size: 16px;
+  white-space: nowrap;
+}
+.fee-structure .container .sub-head {
+  margin-bottom: 12px;
+}
+.fee-structure .container .sub-head h5 {
+  color: #F25C21;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0 0 2px;
+}
+.fee-structure .container .sub-head span {
+  color: #626862;
+  font-size: 13px;
+  display: block;
+}
+.fee-structure .container .optional-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.45fr;
+  gap: 28px;
+  margin-bottom: 32px;
+  align-items: stretch;
+}
+@media only screen and (max-width: 991px) {
+  .fee-structure .container .optional-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.fee-structure .container .optional-grid .optional-col {
+  display: flex;
+  flex-direction: column;
+}
+.fee-structure .container .optional-grid .optional-col .sub-head {
+  min-height: 40px;
+}
+@media only screen and (max-width: 991px) {
+  .fee-structure .container .optional-grid .optional-col .sub-head {
+    min-height: auto;
+  }
+}
+.fee-structure .container .optional-grid .optional-col .fee-table-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.fee-structure .container .optional-grid .optional-col .fee-table {
+  flex: 1;
+  height: 100%;
+}
+.fee-structure .container .transport-block {
+  margin-top: 10px;
+}/*# sourceMappingURL=fee-structure.css.map */

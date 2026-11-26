@@ -964,14 +964,24 @@ button {
   background: var(--white);
   color: var(--black);
 }
+.btn.black-border-btn {
+  border: 1px solid var(--black);
+  color: var(--black);
+}
+.btn.black-border-btn:hover {
+  background: var(--white);
+  border: 1px solid var(--white);
+}
 .btn.white-btn {
   background: var(--white);
   border: 1px solid var(--white);
-  color: var(--secondary);
+  color: var(--black);
+}
+.btn.white-btn svg path {
+  fill: black;
 }
 .btn.white-btn:hover {
-  background: transparent;
-  color: var(--white);
+  background: #f3f4f6;
 }
 .btn.primary-btn {
   background: var(--primary);

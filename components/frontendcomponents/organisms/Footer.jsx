@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import "@/uploads/styles/header/header.css";
-import CustomButton from "../../atoms/CustomButton";
+import CustomButton from "../atoms/CustomButton";
 
 const Footer = () => {
     return (

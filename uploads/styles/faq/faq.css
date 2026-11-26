@@ -1,0 +1,136 @@
+@keyframes shine {
+  from {
+    opacity: 0;
+    left: 0%;
+  }
+  50% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    left: 100%;
+  }
+}
+.faq-sec {
+  padding: 50px 0 0 0;
+  margin-top: var(--headerheight);
+  background: #F8D793;
+}
+.faq-sec .heading {
+  margin-bottom: 70px;
+}
+.faq-sec .heading h1 {
+  max-width: 535px;
+  margin: auto;
+  line-height: 1.1;
+  font-size: 48px;
+  font-weight: 800;
+  color: #2B6E33;
+}
+.faq-sec .flex-box {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+.faq-sec .flex-box figcaption {
+  flex: 1;
+}
+.faq-sec .flex-box figcaption .accordian-wrapper {
+  background: var(--white);
+  border-radius: 10px;
+  width: 100%;
+  margin-bottom: 20px;
+  cursor: pointer;
+  position: relative;
+  transition: 0.5s ease;
+}
+@media only screen and (max-width: 768px) {
+  .faq-sec .flex-box figcaption .accordian-wrapper {
+    margin-bottom: 10px;
+  }
+}
+.faq-sec .flex-box figcaption .accordian-wrapper:last-child {
+  margin-bottom: 60px;
+}
+.faq-sec .flex-box figcaption .accordian-wrapper::before {
+  content: "";
+  position: absolute;
+  top: 35px;
+  right: 24px;
+  width: 16px;
+  height: 2px;
+  border-radius: 2px;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+.faq-sec .flex-box figcaption .accordian-wrapper::after {
+  content: "";
+  position: absolute;
+  top: 35px;
+  right: 24px;
+  width: 16px;
+  height: 2px;
+  border-radius: 2px;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+  transform: rotate(90deg);
+  transition: 0.4s ease;
+}
+.faq-sec .flex-box figcaption .accordian-wrapper.open::before {
+  background: var(--black);
+}
+.faq-sec .flex-box figcaption .accordian-wrapper.open::after {
+  transform: rotate(0deg);
+  background: var(--black);
+}
+.faq-sec .flex-box figcaption .accordian-wrapper.open .title {
+  margin-bottom: 10px;
+}
+.faq-sec .flex-box figcaption .accordian-wrapper.open .title h4 {
+  color: var(--black);
+  padding: 24px 24px 10px 24px;
+}
+.faq-sec .flex-box figcaption .accordian-wrapper .title {
+  display: flex;
+  justify-content: space-between;
+  transition: 0.4s ease;
+  width: 100%;
+}
+.faq-sec .flex-box figcaption .accordian-wrapper .title h4 {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 24px;
+  color: rgba(0, 0, 0, 0.4);
+  padding: 24px;
+  transition: 0.4s ease;
+}
+@media only screen and (max-width: 540px) {
+  .faq-sec .flex-box figcaption .accordian-wrapper .title h4 {
+    max-width: 95%;
+  }
+}
+.faq-sec .flex-box figcaption .accordian-wrapper .description p {
+  padding: 0px 24px 24px 24px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.3;
+  max-width: 85%;
+}
+@media only screen and (max-width: 540px) {
+  .faq-sec .flex-box figcaption .accordian-wrapper .description p {
+    max-width: 100%;
+  }
+}
+.faq-sec .flex-box figure {
+  width: 445px;
+  height: 393px;
+  line-height: 0;
+  position: sticky;
+  top: calc(var(--headerheight) + 30px);
+}
+.faq-sec .flex-box figure img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}/*# sourceMappingURL=faq.css.map */

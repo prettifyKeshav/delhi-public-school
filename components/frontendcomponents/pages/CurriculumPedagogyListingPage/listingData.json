@@ -114,7 +114,7 @@
       {
         "label": "Read More",
         "href": "/curriculum-pedagogy/kriti",
-        "className": "btn primary-btn"
+        "className": "btn white-btn"
       },
       {
         "label": "View Gallery",
@@ -150,12 +150,12 @@
       {
         "label": "Read More",
         "href": "/curriculum-pedagogy/parakram",
-        "className": "btn primary-btn"
+        "className": "btn white-btn"
       },
       {
         "label": "View Gallery",
         "href": "/sdsdf",
-        "className": "btn white-border-btn"
+        "className": "btn black-border-btn"
       }
     ]
   }

@@ -1,0 +1,133 @@
+@import '../_var'
+
+.fee-structure
+    margin-top: var(--headerheight)
+    .container
+        border-left: 1px solid #F18021
+        padding: 50px 0 80px 0
+        max-width: 1180px
+        .heading
+            margin-bottom: 70px
+            h2
+                margin-bottom: 5px
+        .table-wrapper
+            padding-left: 40px
+            .head
+                position: relative
+                &::before
+                    content: ""
+                    position: absolute
+                    left: -4.3%
+                    top: 4px
+                    height: 16px
+                    width: 16px
+                    background: #F18021
+                    border-radius: 50%
+                    z-index: 1
+                h4
+                    font-weight: 700
+                    font-size: 20px
+                    color: #2B6E33
+                    margin-bottom: 10px
+                    span
+                        color: #626862
+                        font-weight: 500
+                        font-size: 16px
+
+
+        .table-wrapper:not(:last-child)
+            margin-bottom: 48px
+
+        .fee-table-box
+            border: 1px solid #E5E7EB
+            border-radius: 10px
+            overflow: hidden
+            overflow-x: auto
+            background: #ffffff
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04)
+
+        .fee-table
+            width: 100%
+            border-collapse: collapse
+            text-align: left
+
+            th, td
+                padding: 16px 24px
+                font-size: 14px
+                @include media(768)
+                    padding: 12px 14px
+                    font-size: 13px
+
+            thead
+                tr
+                    background: #7D73B0
+                th
+                    color: #ffffff
+                    font-weight: 600
+                    white-space: nowrap
+
+            tbody
+                tr
+                    background: #ffffff
+                    border-top: 1px solid #ECEEF0
+                    &:nth-child(even)
+                        background: #F7F8FA
+                td
+                    color: #444444
+                    vertical-align: middle
+                    strong
+                        color: #303730
+                        font-weight: 600
+                        display: block
+                    small
+                        display: block
+                        color: #626862
+                        font-size: 14px
+                        margin-top: 2px
+                    &.amount
+                        color: #163F1B
+                        font-weight: 700
+                        font-size: 16px
+                        white-space: nowrap
+
+        .sub-head
+            margin-bottom: 12px
+            h5
+                color: #F25C21
+                font-size: 15px
+                font-weight: 700
+                margin: 0 0 2px
+            span
+                color: #626862
+                font-size: 13px
+                display: block
+
+        .optional-grid
+            display: grid
+            grid-template-columns: 1fr 1.45fr
+            gap: 28px
+            margin-bottom: 32px
+            align-items: stretch
+            @include media(991)
+                grid-template-columns: 1fr
+
+            .optional-col
+                display: flex
+                flex-direction: column
+
+                .sub-head
+                    min-height: 40px
+                    @include media(991)
+                        min-height: auto
+
+                .fee-table-box
+                    flex: 1
+                    display: flex
+                    flex-direction: column
+
+                .fee-table
+                    flex: 1
+                    height: 100%
+
+        .transport-block
+            margin-top: 10px

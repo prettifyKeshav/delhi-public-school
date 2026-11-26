@@ -13,6 +13,19 @@ const ALWAYS_FIXED_ROUTES = [
     "/ekagra",
     "/kriti",
     "/parakram",
+    "/admission-form",
+    "/faq",
+    "/admission-process",
+    "/fee-structure",
+    "/leadership",
+    "/child-safety",
+    "/leadership",
+    "/leadership",
+    "/leadership",
+    "/leadership",
+
+
+
 ];
 
 const Header = ({ forceFixed, className = "" }) => {

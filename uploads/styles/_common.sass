@@ -436,13 +436,21 @@ button
         &:hover
             background: $white
             color: $black
+    &.black-border-btn
+        border: 1px solid $black
+        color: $black
+        &:hover
+            background: $white
+            border: 1px solid $white
     &.white-btn
         background: $white
         border: 1px solid $white
-        color: $secondary
+        color: $black
+        svg
+            path
+                fill: black
         &:hover
-            background: transparent
-            color: $white
+            background: #f3f4f6
     &.primary-btn
         background: $primary
         border: 1px solid $primary

@@ -2,10 +2,8 @@
 
 import React, { useEffect, useState } from 'react'
 import Image from 'next/image'
-import CustomButton from '../../atoms/CustomButton';
 
 const FormSec = () => {
-
 
     useEffect(() => {
         const inputBoxes = document.querySelectorAll(".form-control");

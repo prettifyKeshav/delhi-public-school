@@ -3,6 +3,8 @@ import CommenHero from '@/components/frontendcomponents/molecules/CommenHero';
 import "@/uploads/styles/curriculum-pedagogy/curriculum-pedagogy.css";
 import CreateConsume from './CreateConsume';
 import SpaceFail from './SpaceFail';
+import WhyCreativityMatters from './WhyCreativityMatters';
+import OpportunitiesExplore from './OpportunitiesExplore';
 
 const KritiPage = () => {
     return (
@@ -14,7 +16,10 @@ const KritiPage = () => {
                 videoPoster="/assets/video/postar/kriti-banner-poster.jpg"
             />
             <CreateConsume />
+            <OpportunitiesExplore />
+            <WhyCreativityMatters />
             <SpaceFail />
+
         </main>
     );
 };

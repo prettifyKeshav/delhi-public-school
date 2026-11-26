@@ -239,6 +239,11 @@
                 .img-box
                     -webkit-mask-image: url('/assets/images/curriculum-pedagogy/vector/3.png')
                     mask-image: url('/assets/images/curriculum-pedagogy/vector/3.png')
+            figcaption
+                .heading
+                    .btn-flex
+                        
+
     &.listing-item-4
         background-color: #FBC13F
         .flex-box
@@ -401,7 +406,7 @@
 
     .journey-wrapper
         position: relative
-        max-width: 860px
+        max-width: 920px
         margin: 0 auto
 
     .journey-line-track
@@ -410,12 +415,12 @@
         bottom: 0
         left: 50%
         transform: translateX(-50%)
-        width: 240px
+        width: 190px
         height: 100%
         pointer-events: none
         z-index: 1
         @include media(768)
-            width: 180px
+            width: 140px
         @include media(540)
             display: none
         .wavy-svg
@@ -428,15 +433,16 @@
         z-index: 2
         display: flex
         flex-direction: column
-        gap: 36px
-        @include media(768)
-            gap: 24px
+        gap: 0
 
     .journey-item
         display: flex
         align-items: center
         justify-content: center
         position: relative
+        padding: 26px 0
+        @include media(768)
+            padding: 18px 0
 
         .col-side
             flex: 1
@@ -451,29 +457,24 @@
             justify-content: center
 
         .col-marker
-            width: 80px
+            width: 190px
             display: flex
             justify-content: center
             align-items: center
             position: relative
             flex-shrink: 0
             @include media(768)
-                width: 60px
+                width: 140px
             @include media(540)
                 width: 40px
 
             .timeline-dot
-                width: 14px
-                height: 14px
+                width: 26px
+                height: 26px
                 background: $white
                 border-radius: 50%
-                box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.25)
                 display: block
                 z-index: 3
-                @include media(768)
-                    width: 11px
-                    height: 11px
-                    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2)
 
         .col-content
             flex-direction: column
@@ -482,15 +483,27 @@
 
         &.odd
             flex-direction: row
+            .col-marker .timeline-dot
+                transform: translateX(72px)
+                @include media(768)
+                    transform: translateX(52px)
+                @include media(540)
+                    transform: translateX(0)
             .col-content
-                padding-left: 20px
+                padding-left: 16px
                 @include media(540)
                     padding-left: 10px
 
         &.even
             flex-direction: row-reverse
+            .col-marker .timeline-dot
+                transform: translateX(-72px)
+                @include media(768)
+                    transform: translateX(-52px)
+                @include media(540)
+                    transform: translateX(0)
             .col-content
-                padding-right: 20px
+                padding-right: 16px
                 @include media(540)
                     padding-right: 10px
 
@@ -909,16 +922,62 @@
         figcaption
             flex: 1
             max-width: 500px
-            border: 2px solid #A68A71
+            border-left: 2px solid #A68A71
             height: 400px
+            padding: 40px 0 
             .accordian-wrapper
                 border: none
-                padding-left: 40px
+                padding-left: 60px
+                position: relative
+                &:not(:last-child)
+                    margin-bottom: 30px
+                &::before
+                    content: ""
+                    position: absolute
+                    top: 12px
+                    left: -9px
+                    width: 16px
+                    height: 2px
+                    border-radius: 2px
+                    background: #A68A71
+                    z-index: 1
+                &::after
+                    content: ""
+                    position: absolute
+                    top: 12px
+                    left: -9px
+                    width: 16px
+                    height: 2px
+                    border-radius: 2px
+                    background: #A68A71
+                    z-index: 1
+                    transform: rotate(90deg)
+                    transition: 0.4s ease
                 &.open
+                    &::before
+                        background: $white
+                    &::after
+                        transform: rotate(0deg)
+                        background: $white
                     .title
+                        &::before
+                            background: #A68A71
                         h4
                             color: black    
                 .title
+                    position: relative
+                    cursor: pointer
+                    &::before
+                        background: white
+                        content: ""
+                        position: absolute
+                        border: 2px solid #A68A71
+                        border-radius: 50%
+                        top: -5px
+                        left: -18%
+                        width: 36px
+                        height: 36px
+                        transition: 0.4s ease
                     h4
                         font-weight: 700
                         color: #00000066
@@ -928,15 +987,344 @@
                     color: #000000B2
                     font-size: 16px
                     max-width: 355px
-                    line-height: 1.3
+                    line-height: 1.4
                     margin-top: 10px
 
 
+.creativity-matters-sec
+    position: relative
+    background: #FAF4E9
+    overflow: hidden
+    padding: 90px 0 0
+    min-height: 620px
+    display: flex
+    align-items: stretch
+    @include media(991)
+        min-height: auto
+        padding: 70px 0 0
+
+    .bg-orange
+        position: absolute
+        top: 0
+        left: 0
+        width: 72%
+        height: 94%
+        pointer-events: none
+        z-index: 0
+        @include media(991)
+            width: 100%
+            height: 68%
+        img
+            width: 100%
+            height: 100%
+            object-fit: fill
+            display: block
+
+    .container
+        position: relative
+        z-index: 2
+        display: flex
+        flex-direction: column
+        justify-content: center
+
+    .flex-box
+        display: flex
+        align-items: flex-end
+        justify-content: space-between
+        gap: 40px
+        height: 100%
+        @include media(991)
+            flex-direction: column
+            align-items: center
+            gap: 30px
+
+    .content-col
+        flex: 1
+        max-width: 540px
+        padding-bottom: 230px
+        align-self: center
+        @include media(991)
+            padding-bottom: 20px
+            max-width: 100%
+        .heading
+            margin-bottom: 16px
+            max-width: 360px
+            text-align: left
+            h2
+                color: $white
+                font-size: clamp(32px, 3.6vw, 48px)
+                font-weight: 700
+                line-height: 1
+                margin: 0
+        .desc-row
+            display: flex
+            align-items: flex-start
+            gap: 24px
+            @include media(540)
+                flex-direction: column
+                gap: 14px
+            .bulb-icon
+                flex-shrink: 0
+                width: 67px
+                height: 76px
+                img
+                    width: 100%
+                    height: 100%
+                    object-fit: contain
+            p
+                color: $white
+                font-size: clamp(16px, 1.45vw, 20px)
+                font-weight: 500
+                font-size: 24px
+                line-height: 1.4
+                margin: 0
+                max-width: 422px
+                margin-top: 30px
+
+
+    .visual-col
+        position: absolute
+        bottom: 0
+        left: calc(72% + 22px)
+        display: flex
+        flex-direction: column
+        align-items: flex-end
+        padding-top: 90px
+        z-index: 2
+        @include media(991)
+            position: relative
+            bottom: auto
+            left: auto
+            padding-top: 60px
+
+        .sun-icon
+            position: absolute
+            top: -12%
+            left: 10px
+            width: 177px
+            height: 177px
+            pointer-events: none
+            @include media(540)
+                width: 90px
+                height: 90px
+                left: 0
+            img
+                width: 100%
+                height: 100%
+                object-fit: contain
+
+        .dot-vector
+            position: absolute
+            top: 26px
+            right: -46px
+            width: 52px
+            height: 52px
+            pointer-events: none
+            @include media(540)
+                right: -28px
+                transform: scale(0.75)
+            &::before,
+            &::after
+                content: ""
+                position: absolute
+                background: #ED5C27
+                width: 10px
+                height: 36px
+                border-radius: 50% 50% 50% 50% / 70% 70% 30% 30%
+            &::before
+                top: 0
+                left: 8px
+                transform: rotate(-145deg)
+            &::after
+                top: 18px
+                left: 22px
+                transform: rotate(-112deg)
+
+        .girl-ladder
+            margin: 0
+            line-height: 0
+            max-width: 400px
+            width: 272px
+            height: 504px
+            line-height: 0
+            @include media(768)
+                max-width: 320px
+            @include media(540)
+                max-width: 260px
+            img
+                width: 100%
+                height: auto
+                display: block
+
+.opportunities-explore
+    padding: 50px 0
+    position: relative
+    background: #E6D9CF
+    .heading
+        margin-bottom: 30px
+    .opportunities-swiper-wrapper
+        position: relative
+        .journey-swiper-controls
+            text-align: center
+            display: none
+            .journey-swiper-pagination
+                width: fit-content
+                margin: auto
+    .swiper-nav
+        width: 54% !important
+    .opportunities-prev,
+    .opportunities-next
+        position: absolute
+        top: 50%
+        transform: translateY(-50%)
+        z-index: 10
+        width: 40px
+        height: 40px
+        border-radius: 50%
+        background: $white
+        color: #222222
+        border: none
+        display: flex
+        align-items: center
+        justify-content: center
+        font-size: 24px
+        line-height: 1
+        cursor: pointer
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15)
+        transition: transform 0.2s ease
+        &:hover
+            transform: translateY(-50%) scale(1.06)
+
+    .opportunities-prev
+        left: 18%
+        @include media(991)
+            left: 10%
+        @include media(540)
+            left: 12px
+
+    .opportunities-next
+        right: 18%
+        @include media(991)
+            right: 10%
+        @include media(540)
+            right: 12px 
+    .opportunities-swiper
+        padding: 25px 0 35px
+        perspective: 1200px
+        @include media(540)
+            padding: 25px 0 5px
+        .swiper-wrapper
+            align-items: center
+        .swiper-slide
+            width: 580px
+            max-width: 85%
+            height: 380px
+            border-radius: 14px
+            overflow: hidden
+            transition: transform 0.5s ease
+            @include media(991)
+                width: 480px
+                height: 320px
+            @include media(768)
+                width: 420px
+                height: 280px
+            @include media(540)
+                width: 88%
+                height: 240px
+                border-radius: 10px
+            &.swiper-slide-active
+                figcaption
+                    opacity: 1
+                    pointer-events: auto
+            .swiper-slide-shadow-left,
+            .swiper-slide-shadow-right
+                border-radius: 14px
+                background-image: none !important
+                background-color: rgba(0, 0, 0, 0.45) !important
+        .swiper-slide-prev
+            transform: translate3d(37px, 0px, -160px) rotateX(0deg) rotateY(-37deg) scale(1) !important
+        .swiper-slide-next
+            transform: translate3d(-30px, 0px, -160px) rotateX(0deg) rotateY(35deg) scale(1) !important
+
+    .swiper-group
+        position: relative
+        .custom-pagination
+            position: absolute
+            width: 100%
+            top: 50% !important
+            @include media(540)
+                position: absolute
+                bottom: -14% !important
+                width: 100%
+                top: auto !important
+        .swiper-pagination
+            display: none
+            @include media(540)
+                display: block
+
+    .bottom
+        text-align: center
+        margin: 40px auto 30px
+        @include media(540)
+            margin: 20px auto 0px
+    .journey-Card
+        @include media(540)
+            height: 240px
+        figure
+            width: 100%
+            height: 100%
+            position: relative
+            border-radius: 14px
+            overflow: hidden
+            line-height: 0
+            aspect-ratio: 3 / 2
+            margin: 0
+            &::before
+                content: ""
+                position: absolute
+                inset: 0
+                width: 100%
+                height: 100%
+                background: linear-gradient(0deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 24.46%)
+                border-radius: 14px
+                overflow: hidden
+                z-index: 1
+                pointer-events: none
+            img
+                height: 100%
+                width: 100%
+                object-fit: cover
+                display: block
+            figcaption
+                position: absolute
+                width: 100%
+                z-index: 2
+                padding: 24px 30px
+                gap: 20px
+                opacity: 0
+                transition: opacity 0.4s ease
+                bottom: 0%
+                left: 0%
+                top: unset
+                right: unset
+                @include media(540)
+                    padding: 16px 20px
+                    gap: 14px
+                h3
+                    color: $white
+                    font-weight: 600
+                    font-size: 20px
+                    line-height: 1.3
+                    text-align: center
+                    @include media(540)
+                        font-size: 16px
+                        font-weight: normal
+                        line-height: 1.2
 
 // ============================= Parakram Sass =============================
 
-.strength-action-sec 
-    padding: 50px 0 
+.strength-action-sec
+    padding: 30px 0 20px 0  
     position: relative
     &::before
         content: ""
@@ -947,4 +1335,271 @@
         background: url("/assets/images/about/patter-bg.png") no-repeat center center
         background-size: cover
         z-index: 0
+    &::after
+        content: ""
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        background: url("/assets/images/about/patter-bg.png") no-repeat center center
+        background-size: cover
+        z-index: 0
+    .container
+        display: flex
+        justify-content: space-between
+        align-items: center
+        .heading
+            h2
+                white-space: nowrap
+        figure
+            flex: 1
+            width: 473px
+            height: 509px
+            img
+                height: 100%
+                width: 100%
+                object-fit: contain
+        figcaption
+            flex: 1
+            p
+                max-width: 338px
+                font-size: 16px
+                font-weight: 500
 
+
+.sporting-disciplines
+    padding: 50px 0 
+    background: #F2F5E7
+    position: relative
+    &::before
+        content: ""
+        position: absolute
+        left: 0
+        top: 0
+        height: 100%
+        width: 225px
+        background: url("/assets/images/curriculum-pedagogy/details-pages/parakarm/bg-pattern.png") repeat-y left center
+        background-size: contain
+    &::after
+        content: ""
+        position: absolute
+        right: 0
+        top: 0
+        transform: scale(-1)
+        height: 100%
+        width: 225px
+        background: url("/assets/images/curriculum-pedagogy/details-pages/parakarm/bg-pattern.png") repeat-y left center
+        background-size: contain
+    .heading
+        text-align: center
+        margin-bottom: 50px
+        @include media(768)
+            margin-bottom: 35px
+
+    .disciplines-slider-wrap
+        position: relative
+        max-width: 780px
+        margin: 0 auto
+        display: flex
+        align-items: center
+        justify-content: center
+
+    .cards-swiper
+        width: 380px
+        overflow: visible
+        @include media(540)
+            width: 280px
+
+        .cards-swiper-slide
+            display: flex
+            flex-direction: column
+            align-items: center
+            background: transparent
+            border-radius: 12px
+            overflow: visible
+
+            figure
+                width: 396px
+                height: 409px
+                margin: 0
+                border-radius: 12px
+                overflow: hidden
+                box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08)
+                @include media(540)
+                    width: 280px
+                    height: 280px
+                img
+                    width: 100%
+                    height: 100%
+                    object-fit: cover
+                    display: block
+
+            span
+                margin-top: 22px
+                font-size: 18px
+                font-weight: 700
+                color: #111111
+                text-align: center
+                opacity: 0
+                transition: opacity 0.25s ease
+
+            &.swiper-slide-active
+                span
+                    opacity: 1
+
+    .disciplines-prev,
+    .disciplines-next
+        position: absolute
+        top: calc(50% - 22px)
+        transform: translateY(-50%)
+        z-index: 10
+        width: 42px
+        height: 42px
+        border-radius: 50%
+        background: transparent
+        border: 1.5px solid #1E5C26
+        color: #1E5C26
+        display: flex
+        align-items: center
+        justify-content: center
+        font-size: 24px
+        line-height: 1
+        cursor: pointer
+        transition: all 0.2s ease
+        &:hover
+            background: #1E5C26
+            color: $white
+        &.swiper-button-disabled
+            opacity: 0.4
+            cursor: default
+
+    .disciplines-prev
+        left: 20px
+        @include media(540)
+            left: 4px
+
+    .disciplines-next
+        right: 20px
+        @include media(540)
+            right: 4px
+
+.identify-coach-sec
+    padding: 80px 0
+    overflow: hidden
+    background: $white
+    @include media(768)
+        padding: 50px 0
+
+    .heading
+        text-align: center
+        margin-bottom: 48px
+        h2
+            color: #1E5C26
+            font-size: clamp(30px, 3.4vw, 46px)
+            font-weight: 700
+            line-height: 1.15
+            margin: 0 auto
+
+    .curved-carousel-container
+        width: 100%
+        margin: 0 auto
+
+    .curved-carousel
+        position: relative
+        width: 100%
+
+    .curved-swiper
+        padding: 20px 0 120px
+        overflow: visible
+        @include media(768)
+            padding: 16px 0 80px
+
+        .swiper-slide
+            height: auto
+
+    .curved-card
+        border-radius: 16px
+        padding: 36px 26px 30px
+        min-height: 360px
+        display: flex
+        flex-direction: column
+        justify-content: space-between
+        align-items: center
+        text-align: center
+        color: $white
+        box-shadow: 0 14px 32px rgba(0, 0, 0, 0.14)
+        transform: translate3d(var(--arc-x, 0px), var(--arc-y, 0px), 0) rotate(var(--arc-rotate, 0deg)) scale(var(--arc-scale, 1))
+        transform-origin: center center
+        transition-property: transform
+        transition-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1)
+        will-change: transform
+        backface-visibility: hidden
+        @include media(768)
+            min-height: 300px
+            padding: 28px 20px 24px
+
+        .curved-card-content
+            h3
+                color: $white
+                font-size: clamp(18px, 1.6vw, 22px)
+                font-weight: 700
+                margin: 0 0 12px
+            p
+                color: rgba(255, 255, 255, 0.9)
+                font-size: clamp(13px, 1.1vw, 15px)
+                line-height: 1.5
+                margin: 0
+
+        .curved-card-icon
+            width: 96px
+            height: 96px
+            margin-top: 24px
+            color: rgba(255, 255, 255, 0.38)
+            svg
+                width: 100%
+                height: 100%
+                display: block
+
+    .curved-carousel-controls
+        display: flex
+        align-items: center
+        justify-content: center
+        gap: 18px
+        max-width: 340px
+        margin: -50px auto 0
+        position: relative
+        z-index: 10
+        padding: 0 20px
+
+        .curved-prev,
+        .curved-next
+            width: 38px
+            height: 38px
+            border-radius: 50%
+            border: 1.5px solid #999999
+            background: $white
+            color: #444444
+            font-size: 22px
+            line-height: 1
+            display: flex
+            align-items: center
+            justify-content: center
+            cursor: pointer
+            flex-shrink: 0
+            transition: all 0.2s ease
+            &:hover
+                border-color: #1E5C26
+                color: #1E5C26
+
+        .curved-progress-line
+            flex: 1
+            height: 2px
+            background: #E0E0E0
+            border-radius: 2px
+            overflow: hidden
+            position: relative
+            span
+                display: block
+                height: 100%
+                background: #1E5C26
+                transition: width 0.35s ease
