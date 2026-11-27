@@ -19,8 +19,8 @@ const ALWAYS_FIXED_ROUTES = [
     "/fee-structure",
     "/leadership",
     "/child-safety",
-    "/leadership",
-    "/leadership",
+    "/virtual-tour",
+    "/parent-community",
     "/leadership",
     "/leadership",
 

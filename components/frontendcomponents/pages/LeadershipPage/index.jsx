@@ -78,15 +78,12 @@ const LeadershipPage = () => {
                     breakpoints={{
                         0: {
                             slidesPerView: 1.4,
-                            spaceBetween: 10,
                         },
                         640: {
                             slidesPerView: 2.2,
-                            spaceBetween: 16,
                         },
                         992: {
                             slidesPerView: 3,
-                            spaceBetween: 24,
                         },
                     }}
                     className="leadership-swiper"

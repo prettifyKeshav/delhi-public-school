@@ -1,0 +1,375 @@
+@keyframes shine {
+  from {
+    opacity: 0;
+    left: 0%;
+  }
+  50% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    left: 100%;
+  }
+}
+.create-consume-sec {
+  padding: 50px 0;
+  position: relative;
+}
+.create-consume-sec::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: url("/assets/images/about/patter-bg.png") no-repeat center center;
+  background-size: cover;
+  z-index: -1;
+}
+.create-consume-sec .flex-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 150px;
+}
+.create-consume-sec .flex-box figure {
+  line-height: 0;
+  width: 470px;
+  height: 478px;
+}
+.create-consume-sec .flex-box figure img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.create-consume-sec .flex-box figcaption {
+  width: -moz-fit-content;
+  width: fit-content;
+}
+.create-consume-sec .flex-box figcaption .heading {
+  text-align: left;
+}
+.create-consume-sec .flex-box figcaption .heading h2 {
+  max-width: 481px;
+  line-height: 1;
+  margin-bottom: 15px;
+}
+.create-consume-sec .flex-box figcaption .heading p {
+  max-width: 480px;
+  margin: 0;
+}
+
+.service-detail-secE {
+  background: #436343;
+  padding: 70px 0;
+}
+@media only screen and (max-width: 768px) {
+  .service-detail-secE {
+    padding: 40px 0;
+  }
+}
+.service-detail-secE .heading {
+  margin-bottom: 50px;
+  display: flex;
+  justify-content: space-between;
+  text-align: left;
+}
+@media only screen and (max-width: 1024px) {
+  .service-detail-secE .heading {
+    gap: 80px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .service-detail-secE .heading {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .service-detail-secE .heading h2 {
+    font-size: 28px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .service-detail-secE .heading h2 {
+    font-size: 24px;
+    line-height: 1.3;
+  }
+}
+.service-detail-secE .heading .colA {
+  flex: 0 1 50%;
+  max-width: 400px;
+}
+.service-detail-secE .heading .colA h2 {
+  color: white;
+  margin-bottom: 20px;
+  text-align: left;
+}
+@media only screen and (max-width: 540px) {
+  .service-detail-secE .heading .colA .swiper-nav {
+    display: none;
+  }
+}
+.service-detail-secE .heading .colA .swiper-nav.simple button {
+  border: none;
+}
+.service-detail-secE .heading .colA .swiper-nav.simple button:hover {
+  background: none;
+}
+.service-detail-secE .heading .colA .swiper-nav.simple button svg {
+  width: calc(var(--btn) / 2.5);
+}
+.service-detail-secE .heading .colB {
+  flex: 0 1 50%;
+}
+.service-detail-secE .heading .colB p {
+  color: rgba(255, 255, 255, 0.6980392157);
+}
+.service-detail-secE .heading .colB p:not(:last-child) {
+  margin-bottom: 20px;
+}
+.service-detail-secE .heading .colB p a {
+  color: red;
+}
+.service-detail-secE .heading .swiper-nav {
+  width: -moz-fit-content;
+  width: fit-content;
+  gap: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.service-detail-secE .swiper {
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+.service-detail-secE .swiper .swiper-wrapper .swiper-slide {
+  padding: 36px 40px;
+  position: relative;
+}
+.service-detail-secE .swiper .swiper-wrapper .swiper-slide::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 120%;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.18);
+}
+.service-detail-secE .swiper .swiper-wrapper .swiper-slide span {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 500;
+  font-size: 20px;
+  color: white;
+  border: 1px solid white;
+  margin-bottom: 32px;
+}
+.service-detail-secE .swiper .swiper-wrapper .swiper-slide h3 {
+  font-weight: 700;
+  font-size: 20px;
+  color: white;
+  margin-bottom: 14px;
+  line-height: 1.3;
+}
+.service-detail-secE .swiper .swiper-wrapper .swiper-slide p {
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.6980392157);
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 0;
+}
+.service-detail-secE .partnership-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  max-width: 340px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.service-detail-secE .partnership-controls .partnership-nav-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  background: transparent;
+  color: #ffffff;
+  font-size: 22px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+.service-detail-secE .partnership-controls .partnership-nav-btn:hover:not(:disabled) {
+  background: #ffffff;
+  color: #436343;
+}
+.service-detail-secE .partnership-controls .partnership-nav-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.service-detail-secE .partnership-controls .partnership-progress-line {
+  flex: 1;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.service-detail-secE .partnership-controls .partnership-progress-line span {
+  display: block;
+  height: 100%;
+  background: #ffffff;
+  transition: width 0.35s ease;
+}
+.service-detail-secE .partnership-cta-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px 32px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+@media only screen and (max-width: 768px) {
+  .service-detail-secE .partnership-cta-box {
+    flex-direction: column;
+    text-align: center;
+    padding: 22px 20px;
+  }
+}
+.service-detail-secE .partnership-cta-box p {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0;
+}
+.service-detail-secE .partnership-cta-box .cta-pill-btn {
+  padding: 7px 18px;
+}
+.service-detail-secE .partnership-cta-box .cta-pill-btn span {
+  color: #163F1B;
+  font-size: 16px;
+}
+.service-detail-secE .partnership-cta-box .cta-pill-btn svg path {
+  fill: #163F1B;
+}
+
+.connection-possibility .container {
+  border-left: 1px solid #B8B8B8;
+  border-right: 1px solid #B8B8B8;
+  max-width: 1180px;
+  padding: 60px 0 0 0;
+}
+.connection-possibility .container .heading {
+  padding-bottom: 60px;
+}
+.connection-possibility .container .heading h2 {
+  max-width: 606px;
+  margin: 0 auto 16px;
+  line-height: 1;
+}
+.connection-possibility .container .heading p {
+  max-width: 644px;
+}
+.connection-possibility .container .flex-box {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  border-top: 1px solid #B8B8B8;
+  padding: 50px 0;
+}
+.connection-possibility .container .flex-box::before {
+  content: "";
+  position: absolute;
+  background: var(--primary);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  top: 50%;
+  left: 0%;
+  transform: translate(-50%);
+}
+.connection-possibility .container .flex-box figure {
+  width: 312px;
+  height: 312px;
+  line-height: 0;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.connection-possibility .container .flex-box figure img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.connection-possibility .container .flex-box figcaption {
+  width: -moz-fit-content;
+  width: fit-content;
+  text-align: left;
+  height: 100%;
+}
+.connection-possibility .container .flex-box figcaption h3 {
+  font-weight: 700;
+  font-size: 24px;
+  color: #2B6E33;
+}
+.connection-possibility .container .flex-box figcaption p {
+  max-width: 446px;
+}
+
+.education-reaches {
+  background: #FEFBEF;
+  padding: 50px;
+  position: relative;
+}
+.education-reaches::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: url("/assets/images/Parent-community/bg.png") no-repeat center center;
+  background-size: cover;
+  z-index: 1;
+}
+.education-reaches .flex-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  position: relative;
+  z-index: 2;
+}
+.education-reaches .flex-box figcaption {
+  width: -moz-fit-content;
+  width: fit-content;
+}
+.education-reaches .flex-box figcaption h2 {
+  width: 545px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  position: relative;
+}
+.education-reaches .flex-box figcaption h2::before {
+  content: "";
+  position: absolute;
+  top: -50;
+  left: -100;
+  width: 72px;
+  height: 59px;
+  background: url("/assets/images/Parent-community/qoma.png") no-repeat center center;
+  background-size: contain;
+}
+.education-reaches .flex-box figcaption p {
+  max-width: 545px;
+}/*# sourceMappingURL=parent-community.css.map */

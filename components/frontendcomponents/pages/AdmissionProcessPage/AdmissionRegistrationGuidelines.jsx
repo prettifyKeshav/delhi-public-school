@@ -17,7 +17,7 @@ const AdmissionRegistrationGuidelines = () => {
                                 </figure>
                             </div>
                             <div className="col2">
-                                <ul class="timeline-steps">
+                                <ul className="timeline-steps">
                                     <li>Visit the Apply Now Page at the top right corner and select the campus of your choice.</li>
                                     <li>To begin the process, please enter your phone number and verify your number through OTP and create your account.</li>
                                     <li>Fill out the EOI form with details for the child &amp; parents/guardian and submit it.</li>

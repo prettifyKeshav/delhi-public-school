@@ -1,0 +1,294 @@
+@import "../_var"
+
+.create-consume-sec
+    padding: 50px 0
+    position: relative
+    &::before
+        content: ""
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        background: url("/assets/images/about/patter-bg.png") no-repeat center center
+        background-size: cover
+        z-index: -1
+    .flex-box
+        display: flex
+        align-items: center
+        justify-content: center
+        gap: 150px
+        figure
+            line-height: 0
+            width: 470px
+            height: 478px
+            img
+                height: 100%
+                width: 100%
+                object-fit: contain
+        figcaption
+            width: fit-content
+            .heading
+                text-align: left
+                h2
+                    max-width: 481px
+                    line-height: 1
+                    margin-bottom: 15px
+                p
+                    max-width: 480px
+                    margin: 0
+
+.service-detail-secE
+    background: #436343
+    padding: 70px 0
+    @include media(768)
+        padding: 40px 0
+    .heading
+        margin-bottom: 50px
+        display: flex
+        justify-content: space-between
+        text-align: left
+        @include media(1024)
+            gap: 80px
+        @include media(540)
+            flex-direction: column
+            gap: 10px
+        h2
+            @include media(768)
+                font-size: 28px
+            @include media(540)
+                font-size: 24px
+                line-height: 1.3
+        .colA
+            flex: 0 1 50%
+            max-width: 400px
+            h2
+                color: white
+                margin-bottom: 20px
+                text-align: left
+            .swiper-nav
+                @include media(540)
+                    display: none
+                &.simple
+                    button
+                        border: none
+                        &:hover
+                            background: none
+                        svg
+                            width: calc(var(--btn) / 2.5)
+        .colB
+            flex: 0 1 50%
+            p
+                color: #FFFFFFB2
+                &:not(:last-child)
+                    margin-bottom: 20px
+                a
+                    color: red
+        .swiper-nav
+            width: fit-content
+            gap: 15px
+            display: flex
+            justify-content: center
+            align-items: center
+            
+    .swiper
+        border-top: 1px solid rgba(255, 255, 255, 0.18)
+        border-bottom: 1px solid rgba(255, 255, 255, 0.18)
+        .swiper-wrapper
+            .swiper-slide
+                padding: 36px 40px
+                position: relative
+                &::before
+                    content: ""
+                    position: absolute
+                    top: 0
+                    right: 0
+                    height: 120%
+                    width: 1px
+                    background: rgba(255, 255, 255, 0.18)
+                span
+                    width: 54px
+                    height: 54px
+                    border-radius: 50%
+                    display: flex
+                    justify-content: center
+                    align-items: center
+                    font-weight: 500
+                    font-size: 20px
+                    color: white
+                    border: 1px solid white
+                    margin-bottom: 32px
+                h3
+                    font-weight: 700
+                    font-size: 20px
+                    color: white
+                    margin-bottom: 14px
+                    line-height: 1.3
+                p
+                    font-weight: 500
+                    color: #FFFFFFB2
+                    font-size: 16px
+                    line-height: 1.4
+                    margin: 0
+
+    .partnership-controls
+        display: flex
+        align-items: center
+        justify-content: center
+        gap: 16px
+        max-width: 340px
+        margin: 40px auto
+        padding: 0 20px
+
+        .partnership-nav-btn
+            width: 38px
+            height: 38px
+            border-radius: 50%
+            border: 1px solid rgba(255, 255, 255, 0.65)
+            background: transparent
+            color: #ffffff
+            font-size: 22px
+            line-height: 1
+            display: flex
+            align-items: center
+            justify-content: center
+            cursor: pointer
+            flex-shrink: 0
+            transition: all 0.2s ease
+            &:hover:not(:disabled)
+                background: #ffffff
+                color: #436343
+            &:disabled
+                opacity: 0.4
+                cursor: not-allowed
+
+        .partnership-progress-line
+            flex: 1
+            height: 2px
+            background: rgba(255, 255, 255, 0.25)
+            border-radius: 2px
+            overflow: hidden
+            span
+                display: block
+                height: 100%
+                background: #ffffff
+                transition: width 0.35s ease
+
+    .partnership-cta-box
+        display: flex
+        align-items: center
+        justify-content: space-between
+        gap: 24px
+        padding: 22px 32px
+        background: #FFFFFF33
+        border-radius: 10px
+        @include media(768)
+            flex-direction: column
+            text-align: center
+            padding: 22px 20px
+
+        p
+            color: #ffffff
+            font-size: 15px
+            font-weight: 500
+            margin: 0
+
+        .cta-pill-btn
+            padding: 7px 18px
+            span
+                color: #163F1B
+                font-size: 16px
+            svg
+                path
+                    fill: #163F1B
+
+.connection-possibility
+    .container
+        border-left: 1px solid #B8B8B8
+        border-right: 1px solid #B8B8B8
+        max-width: 1180px
+        padding: 60px 0 0 0
+        .heading
+            padding-bottom: 60px
+            h2
+                max-width: 606px
+                margin: 0 auto 16px 
+                line-height: 1
+            p
+                max-width: 644px
+        .flex-box
+            position: relative
+            display: flex
+            justify-content: center
+            align-items: center
+            gap: 60px
+            border-top: 1px solid #B8B8B8
+            padding: 50px 0 
+            &::before
+                content: ''
+                position: absolute
+                background: $primary
+                width: 24px
+                height: 24px
+                border-radius: 50%
+                top: 50%
+                left: 0%
+                transform: translate(-50%)
+            figure
+                width: 312px
+                height: 312px
+                line-height: 0
+                border-radius: 50%
+                overflow: hidden
+                img
+                    height: 100%
+                    width: 100%
+                    object-fit: cover
+            figcaption
+                width: fit-content
+                text-align: left
+                height: 100%
+                h3
+                    font-weight: 700
+                    font-size: 24px
+                    color: #2B6E33
+                p
+                    max-width: 446px
+
+.education-reaches
+    background: #FEFBEF
+    padding: 50px
+    position: relative
+    &::before
+        content: ""
+        position: absolute
+        inset: 0 
+        width: 100%
+        height: 100%
+        background: url("/assets/images/Parent-community/bg.png") no-repeat center center
+        background-size: cover
+        z-index: 1
+    .flex-box
+        display: flex
+        justify-content: center
+        align-items: center
+        gap: 80px
+        position: relative
+        z-index: 2
+        figcaption
+            width: fit-content
+            h2
+                width: 545px
+                line-height: 1.1
+                margin-bottom: 20px
+                position: relative
+                &::before
+                    content: ""
+                    position: absolute
+                    top: -50 
+                    left: -100 
+                    width: 72px
+                    height: 59px
+                    background: url("/assets/images/Parent-community/qoma.png") no-repeat center center
+                    background-size: contain
+            p
+                max-width: 545px

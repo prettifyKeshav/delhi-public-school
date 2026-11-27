@@ -96,6 +96,18 @@
   justify-content: center;
   transition: transform 0.6s ease;
 }
+.leadership-sec .leadership-slide .leader-card figure::before {
+  content: "";
+  background: radial-gradient(52.44% 43.97% at 50.16% 41.22%, rgba(0, 0, 0, 0.8117647059) 0%, rgba(0, 0, 0, 0) 100%);
+  width: 60%;
+  height: 60%;
+  margin: auto;
+  position: absolute;
+  bottom: -80px;
+  left: 50%;
+  transform: translate(-50%);
+  transition: 0.5s ease;
+}
 @media only screen and (max-width: 768px) {
   .leadership-sec .leadership-slide .leader-card figure {
     height: 360px;
@@ -271,7 +283,7 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: space-between;
   padding: 60px 70px;
   transform: translateX(100%);
   transition: transform 0.6s ease;
@@ -323,7 +335,7 @@
   font-weight: 500;
   font-size: 16px;
   line-height: 1.65;
-  margin: 0 0 40px;
+  margin: 0 0 100px;
 }
 .leadership-sec .information-popup .popup-content .linkedin-link {
   display: inline-flex;

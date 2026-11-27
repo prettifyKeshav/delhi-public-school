@@ -1,0 +1,169 @@
+@import "../_var"
+
+.gallery-section
+    .tab-nav
+        padding: 30px 0
+        @include media(540)
+            padding: 20px 0 10px
+        .swiper
+            max-width: 90%
+            margin: auto
+            position: relative
+            padding: 20px 0 30px 0 
+            @include media(540)
+                max-width: 100%
+                padding: 20px 0 15px
+            &::before
+                content: ""
+                background: #6663
+                width: 100%
+                max-width: 100%
+                height: 2px
+                position: absolute
+                bottom: 15px
+                left: 50%
+                z-index: 1
+                transform: translateX(-50%)
+            .swiper-wrapper
+                .swiper-slide
+                    text-align: center
+                    position: relative
+                    div
+                        &::before
+                            content: ""
+                            background: transparent
+                            width: 100%
+                            max-width: 100%
+                            height: 2px
+                            position: absolute
+                            bottom: -25px
+                            left: 50%
+                            z-index: 2
+                            transform: translateX(-50%)
+                            transition: 0.5s ease
+                            @include media(540)
+                                bottom: -10px
+                    .active
+                        &::before
+                            content: ""
+                            background: #F36E2A
+                            width: 100%
+                            max-width: 100%
+                            height: 2px
+                            position: absolute
+                            left: 50%
+                            z-index: 2
+                            transform: translateX(-50%)
+                            transition: 0.5s ease
+                        figure
+                            img
+                                filter: invert(4%) sepia(100%) saturate(2833%) hue-rotate(346deg) brightness(96%) contrast(95%)
+                        figcaption
+                            h4
+                                color: #F36E2A
+                    figure
+                        height: 32px
+                        width: 32px
+                        margin: 0 auto 15px
+                        img
+                            transition: 0.2s ease
+                    figcaption
+                        h4
+                            font-weight: 500
+                            font-size: 16px
+                            line-height: 1
+                            color: #666666A6
+                            transition: 0.5s ease
+        .custom-pagination
+            .swiper-nav
+                width: 100%
+                .btn
+                    padding: 0 
+                    &:hover
+                        svg
+                            path
+                                fill: $white
+    .grid-box
+        display: grid
+        grid-template-columns: repeat(3,1fr)
+        gap: 35px 20px 
+        padding: 10px 0 60px
+        @include media(1024)
+            grid-template-columns: repeat(2,1fr)
+        @include media(540)
+            grid-template-columns: repeat(1,1fr)
+
+    .tab-nav
+        position: relative
+        display: flex
+        align-items: center
+
+        .gallery-tab-prev,
+        .gallery-tab-next
+            width: 34px
+            height: 34px
+            border-radius: 50%
+            border: 1px solid #C4C4C4
+            background: #ffffff
+            color: #444444
+            font-size: 20px
+            line-height: 1
+            display: flex
+            align-items: center
+            justify-content: center
+            cursor: pointer
+            flex-shrink: 0
+            z-index: 3
+            &:hover
+                border-color: #F36E2A
+                color: #F36E2A
+
+        .tab-item-btn
+            width: 100%
+            background: transparent
+            border: none
+            padding: 0
+            cursor: pointer
+            display: flex
+            flex-direction: column
+            align-items: center
+            position: relative
+            color: #666666A6
+            .tab-icon
+                margin-bottom: 10px
+                display: inline-flex
+            h4
+                font-weight: 500
+                font-size: 15px
+                line-height: 1
+                color: #666666A6
+                margin: 0
+            &.active
+                color: #F36E2A
+                h4
+                    color: #F36E2A
+
+    .gallery-card
+        figure
+            margin: 0
+            border-radius: 10px
+            overflow: hidden
+            position: relative
+            aspect-ratio: 3 / 2
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08)
+            img
+                width: 100%
+                height: 100%
+                object-fit: cover
+                display: block
+            figcaption
+                position: absolute
+                inset: auto 0 0 0
+                padding: 28px 16px 14px
+                background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, transparent 100%)
+                text-align: center
+                h3
+                    color: #ffffff
+                    font-size: 16px
+                    font-weight: 600
+                    margin: 0

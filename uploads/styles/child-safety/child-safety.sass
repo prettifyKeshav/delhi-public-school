@@ -1,0 +1,122 @@
+@import "../_var"
+
+.child-safety-catgeory
+    position: relative
+    &::before
+        content: ""
+        position: absolute
+        width: 1px
+        height: 100%
+        top: 0 
+        left: 5%
+        background: #C9C9C9
+    &::after
+        content: ""
+        position: absolute
+        width: 1px
+        height: 100%
+        top: 0 
+        right: 5%
+        background: #C9C9C9
+    .flex-box
+        display: flex
+        justify-content: center
+        align-items: center
+        gap: 110px
+        padding: 60px 0
+        border-bottom: 1px solid #C9C9C9
+        &:nth-child(even)
+            flex-direction: row-reverse
+            background: #FEFBEF
+            figure
+                &::before
+                    top: -12%
+                    right: unset
+                    left: -12%
+                    width: 160px
+                    height: 148px
+        figcaption
+            width: fit-content
+            h3
+                color: #2B6E33
+                line-height: 1.1
+                margin-bottom: 15px
+                max-width: 395px
+                font-weight: 700
+                font-size: 32px
+            p
+                max-width: 475px
+                font-weight: 500
+                font-size: 16px
+
+                display: -webkit-box
+                -webkit-line-clamp: 6
+                -webkit-box-orient: vertical
+                overflow: hidden
+                text-overflow: ellipsis
+            .btn
+                justify-self: start
+                padding: 0
+                margin-top: 30px
+                span 
+                    color: #2B6E33
+                svg
+                    path
+                        fill: #2B6E33
+        figure
+            width: 462px
+            height: 331px
+            border-radius: 10px
+            overflow: hidden
+            position: relative
+            z-index: 1
+            line-height: 0
+            img
+                height: 100%
+                width: 100%
+                object-fit: cover
+
+.our-commitment
+    flex-direction: row-reverse
+    background: #FEFBEF
+    .flex-box
+        display: flex
+        justify-content: center
+        align-items: center
+        gap: 110px
+        padding: 60px 0
+        &:nth-child(even)
+            flex-direction: row-reverse
+            background: #FEFBEF
+            figure
+                &::before
+                    top: -12%
+                    right: unset
+                    left: -12%
+                    width: 160px
+                    height: 148px
+        figcaption
+            width: fit-content
+            h3
+                color: #2B6E33
+                line-height: 1
+                margin-bottom: 15px
+                max-width: 395px
+                font-weight: 700
+                font-size: 32px
+            p
+                max-width: 475px
+                font-weight: 500
+                font-size: 16px
+        figure
+            width: 462px
+            height: 331px
+            border-radius: 10px
+            overflow: hidden
+            position: relative
+            z-index: 1
+            line-height: 0
+            img
+                height: 100%
+                width: 100%
+                object-fit: cover
