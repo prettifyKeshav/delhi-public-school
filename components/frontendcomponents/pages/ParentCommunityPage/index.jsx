@@ -1,10 +1,10 @@
 import React from 'react'
 import CommenHero from '../../molecules/CommenHero'
-import CreateConsume from './CreateConsume'
 import "@/uploads/styles/parent-community/parent-community.css"
 import Partnership from './Partnership'
 import ConnectionPossibility from './ConnectionPossibility'
 import EducationReaches from './EducationReaches'
+import GrowingTogether from './GrowingTogether'
 
 const ParentCommunityPage = () => {
     return (
@@ -15,7 +15,7 @@ const ParentCommunityPage = () => {
                 bgVideo="/assets/video/parent-community.mp4.mp4"
                 videoPoster="/assets/video/postar/parent-community-poster.png"
             />
-            <CreateConsume />
+            <GrowingTogether />
             <Partnership />
             <ConnectionPossibility />
             <EducationReaches />

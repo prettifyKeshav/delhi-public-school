@@ -1,11 +1,11 @@
 import React from 'react'
 import Image from 'next/image'
 
-const CreateConsume = () => {
+const GrowingTogether = () => {
     return (
         <>
             <section>
-                <div className="create-consume-sec">
+                <div className="growing-together-sec">
                     <div className="container">
                         <div className="flex-box">
                             <figure>
@@ -26,4 +26,4 @@ const CreateConsume = () => {
     )
 }
 
-export default CreateConsume
+export default GrowingTogether

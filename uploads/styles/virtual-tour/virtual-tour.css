@@ -122,9 +122,7 @@
   .gallery-section .grid-box {
     grid-template-columns: repeat(1, 1fr);
   }
-}/*# sourceMappingURL=virtual-tour.css.map */
-
-
+}
 .gallery-section .tab-nav {
   position: relative;
   display: flex;
@@ -162,7 +160,7 @@
   flex-direction: column;
   align-items: center;
   position: relative;
-  color: rgba(102, 102, 102, 0.65);
+  color: rgba(102, 102, 102, 0.6509803922);
 }
 .gallery-section .tab-nav .tab-item-btn .tab-icon {
   margin-bottom: 10px;
@@ -172,7 +170,7 @@
   font-weight: 500;
   font-size: 15px;
   line-height: 1;
-  color: rgba(102, 102, 102, 0.65);
+  color: rgba(102, 102, 102, 0.6509803922);
   margin: 0;
 }
 .gallery-section .tab-nav .tab-item-btn.active {
@@ -186,7 +184,7 @@
   border-radius: 10px;
   overflow: hidden;
   position: relative;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 3/2;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
 }
 .gallery-section .gallery-card figure img {
@@ -208,4 +206,4 @@
   font-size: 16px;
   font-weight: 600;
   margin: 0;
-}
+}/*# sourceMappingURL=virtual-tour.css.map */

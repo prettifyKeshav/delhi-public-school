@@ -1,0 +1,407 @@
+@import "../_var"
+
+.join-our-team
+    padding: 50px 0
+    position: relative
+    &::before
+        content: ""
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        background: url("/assets/images/about/patter-bg.png") no-repeat center center
+        background-size: cover
+        z-index: -1
+    .flex-box
+        display: flex
+        align-items: center
+        justify-content: center
+        gap: 150px
+        figure
+            line-height: 0
+            width: 470px
+            height: 478px
+            img
+                height: 100%
+                width: 100%
+                object-fit: contain
+        figcaption
+            width: fit-content
+            .heading
+                text-align: left
+                h2
+                    max-width: 481px
+                    line-height: 1
+                    margin-bottom: 15px
+                p
+                    max-width: 480px
+                    margin: 0
+                    &:not(:last-child)
+                        margin-bottom: 20px
+
+.dps-spr
+    padding: 60px 0
+    background: #E6D9CF
+
+    .heading
+        text-align: center
+        margin-bottom: 45px
+        h2
+            color: #1E5C26
+            color: #2B6E33
+
+    .dps-spr-slider-wrap
+        position: relative
+
+    .dps-spr-swiper
+        padding: 8px 4px 16px
+
+        .swiper-slide
+            height: auto
+
+    .grow-card
+        background: #ffffff
+        border-radius: 10px
+        padding: 34px 28px
+        height: 100%
+        min-height: 290px
+        display: flex
+        flex-direction: column
+        box-shadow: 0 6px 22px rgba(0, 0, 0, 0.05)
+
+        .grow-icon
+            width: 56px
+            height: 56px
+            border-radius: 50%
+            background: #FFECBA
+            color: #2B6E33
+            display: flex
+            align-items: center
+            justify-content: center
+            margin-bottom: 28px
+
+        h3
+            color: #000000
+            font-size: 20px
+            font-weight: 600
+            margin: 0 0 12px
+
+        p
+            color: #000000B2
+            font-size: 16px
+            font-weight: 500
+            line-height: 1.5
+            margin: 0
+
+    .dps-spr-nav-btn
+        position: absolute
+        top: 50%
+        transform: translateY(-50%)
+        z-index: 10
+        width: 40px
+        height: 40px
+        border-radius: 50%
+        background: #ffffff
+        border: none
+        color: #1E5C26
+        font-size: 24px
+        line-height: 1
+        display: flex
+        align-items: center
+        justify-content: center
+        cursor: pointer
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14)
+        transition: all 0.2s ease
+        &:hover:not(:disabled)
+            background: #1E5C26
+            color: #ffffff
+        &:disabled
+            opacity: 0.45
+            cursor: not-allowed
+
+        &.prev
+            left: -16px
+            @include media(768)
+                left: 0
+
+        &.next
+            right: -16px
+            @include media(768)
+                right: 0
+
+.right-fit-sec
+    padding: 50px 0 
+    background: #ffffff
+    @include media(768)
+        padding: 50px 0 60px
+    .looking-for-banner
+        background: #436243
+        border-radius: 10px
+        padding: 30px
+        display: flex
+        align-items: center
+        justify-content: space-between
+        gap: 24px
+        margin-bottom: 70px
+        @include media(768)
+            flex-direction: column
+            align-items: flex-start
+            padding: 26px 24px
+            margin-bottom: 45px
+        .banner-text
+            max-width: 600px
+            h3
+                color: #ffffff
+                font-size: 20px
+                font-weight: 700
+                margin: 0 0 8px
+            p
+                color: rgba(255, 255, 255, 0.85)
+                font-size: 14px
+                line-height: 1.5
+                margin: 0
+        .btn
+            span
+                font-weight: 600
+                font-size: 16px
+                color: #436243
+            svg
+                path
+                    fill: #436243
+
+    .right-fit-grid
+        display: grid
+        grid-template-columns: 0.9fr 1.1fr
+        gap: 50px
+        align-items: start
+        @include media(900)
+            grid-template-columns: 1fr
+            gap: 32px
+    .heading
+        text-align: left
+        h2
+            color: #1E5C26
+            max-width: 429px
+    .fit-timeline
+        position: relative
+        padding: 14px 0
+        .fit-line
+            position: absolute
+            left: 10px
+            top: 0
+            bottom: 0
+            width: 1.5px
+            background: #A68A71
+            z-index: 0
+        .fit-items
+            position: relative
+            z-index: 1
+            display: flex
+            flex-direction: column  
+            gap: 18px
+        .fit-item
+            display: flex
+            align-items: flex-start
+            gap: 28px
+            .fit-dot
+                width: 22px
+                height: 22px
+                border-radius: 50%
+                background: #ffffff
+                border: 1.5px solid #A68A71
+                flex-shrink: 0
+                margin-top: 2px
+            li
+                color: #000000B2
+                font-size: 16px
+                line-height: 1.55
+                margin: 0
+                max-width: 412px
+
+.weare-interested
+    background: #FEFBEF
+    padding: 70px 0 
+    .flex-box
+        display: flex
+        justify-content: center
+        align-items: center
+        gap: 60px
+        figure
+            width: 596px
+            height: 386px
+            line-height: 0
+            img
+                height: 100%
+                width: 100%
+                object-fit: contain
+        figcaption
+            width: fit-content
+            h3
+                font-weight: 700
+                font-size: 32px
+                color: #2B6E33
+                line-height: 1.1
+                padding-left: 20px
+                border-left: 1px solid #2B6E33
+                max-width: 471px
+            .btn
+                margin: 30px 0 0 0
+                width: fit-content
+
+.current-openings
+    padding: 70px 0 90px
+    background: #ffffff
+    @include media(768)
+        padding: 50px 0 60px
+
+    .openings-grid
+        display: grid
+        grid-template-columns: 0.7fr 1.5fr
+        gap: 60px
+        align-items: start
+        @include media(991)
+            grid-template-columns: 1fr
+            gap: 32px
+    .heading
+        text-align: left
+        position: sticky
+        top: calc( var(--headerheight) + 20px  )
+    .openings-list
+        display: flex
+        flex-direction: column
+
+    .opening-item
+        border-bottom: 1px solid #DADADA
+        &:not(:last-child)
+            border-top: 1px solid #DADADA
+        padding: 26px 0
+
+        .opening-header
+            display: flex
+            align-items: center
+            justify-content: space-between
+            gap: 20px
+            cursor: pointer
+            @include media(540)
+                flex-direction: column
+                align-items: flex-start
+
+        .opening-meta
+            .exp-tag
+                display: block
+                color: #2B6E33
+                font-size: 16px
+                font-weight: 600
+                margin-bottom: 4px
+            h3
+                color: black
+                font-size: 20px
+                font-weight: 600
+                margin: 0 0 4px
+            .subjects
+                color: #666666
+                font-size: 16px
+                font-weight: 400
+                margin: 0
+
+        .opening-actions
+            display: flex
+            align-items: center
+            gap: 18px
+            flex-shrink: 0
+            .chevron-icon
+                color: #2B6E33
+                display: inline-flex
+                transition: transform 0.25s ease
+                width: 24px
+                height: 24px
+                svg
+                    height: 100%
+                    width: 100%
+                    object-fit: contain
+
+        .opening-collapse
+            display: grid
+            grid-template-rows: 0fr
+            opacity: 0
+            transition: grid-template-rows 0.4s ease, opacity 0.35s ease
+
+            .opening-collapse-inner
+                overflow: hidden
+
+        &.open
+            .opening-header
+                padding-bottom: 22px
+                border-bottom: 1px solid #ECEEF0
+            .chevron-icon
+                transform: rotate(180deg)
+            .opening-collapse
+                grid-template-rows: 1fr
+                opacity: 1
+
+        .opening-body
+            padding-top: 24px
+
+        .opening-block
+            &:not(:last-child)
+                margin-bottom: 24px
+            h4
+                color: black
+                font-size: 18px
+                font-weight: 600
+                margin: 0 0 10px
+            p
+                color: #666666
+                font-size: 16px
+                font-weight: 500
+                line-height: 1.55
+                margin: 0
+            ul
+                margin: 0
+                padding-left: 18px
+                li
+                    color: #666666
+                    font-size: 16px
+                    font-weight: 500
+                    line-height: 1.55
+                    margin-bottom: 6px
+                    list-style: disc
+
+.joining-us
+    background: #E6D9CF
+    padding: 50px 0 
+    .heading
+        margin-bottom: 50px
+        h2
+            margin-bottom: 5px
+    .joining-form-wrap
+        max-width: 720px
+        margin: 0 auto
+        .form
+            --item: 2
+        .file-group
+            position: relative
+            .file-input-hidden
+                display: none
+            .file-upload-label
+                position: static
+                display: flex
+                align-items: center
+                justify-content: space-between
+                width: 100%
+                padding: 10px 0
+                cursor: pointer
+                color: var(--labelbefore)
+                font-size: 16px
+                pointer-events: auto
+            .file-hint
+                display: block
+                margin-top: 6px
+                font-size: 11px
+                color: #666666
+                position: absolute
+
+        .submit-btn
+            display: flex
+            justify-content: center
+            margin-top: 20px

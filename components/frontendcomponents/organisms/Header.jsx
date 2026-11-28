@@ -21,11 +21,16 @@ const ALWAYS_FIXED_ROUTES = [
     "/child-safety",
     "/virtual-tour",
     "/parent-community",
-    "/leadership",
-    "/leadership",
+    "/blogs",
+    "/blog-detail",
+    "/career",
+    "/our-story",
 
-
-
+    "/privacy-policy",
+    "/terms-condition",
+    "/cookie-policy",
+    "/disclaimer",
+    "/thank-you"
 ];
 
 const Header = ({ forceFixed, className = "" }) => {
