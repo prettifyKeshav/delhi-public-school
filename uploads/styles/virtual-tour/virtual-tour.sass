@@ -45,16 +45,7 @@
                                 bottom: -10px
                     .active
                         &::before
-                            content: ""
-                            background: #F36E2A
                             width: 100%
-                            max-width: 100%
-                            height: 2px
-                            position: absolute
-                            left: 50%
-                            z-index: 2
-                            transform: translateX(-50%)
-                            transition: 0.5s ease
                         figure
                             img
                                 filter: invert(4%) sepia(100%) saturate(2833%) hue-rotate(346deg) brightness(96%) contrast(95%)
@@ -129,6 +120,18 @@
             align-items: center
             position: relative
             color: #666666A6
+            &::before
+                content: ""
+                background: #F36E2A
+                width: 0%
+                max-width: 100%
+                height: 2px
+                position: absolute
+                left: 0%
+                z-index: 2
+                transition: 0.5s ease
+                color: unset
+                bottom: -15px
             .tab-icon
                 margin-bottom: 10px
                 display: inline-flex
@@ -167,3 +170,34 @@
                     font-size: 16px
                     font-weight: 600
                     margin: 0
+
+.gallery-section .gallery-card
+    cursor: pointer
+
+    figure
+        position: relative
+
+        .play-btn
+            position: absolute
+            top: 50%
+            left: 50%
+            transform: translate(-50%, -50%)
+            z-index: 3
+            width: 52px
+            height: 52px
+            border-radius: 50%
+            border: 1.5px solid #FFFFFF
+            background: rgba(0, 0, 0, 0.35)
+            color: #FFFFFF
+            display: inline-flex
+            align-items: center
+            justify-content: center
+            cursor: pointer
+            transition: transform 0.25s ease, background 0.25s ease
+
+            svg
+                margin-left: 2px
+
+    &:hover figure .play-btn
+        transform: translate(-50%, -50%) scale(1.08)
+        background: rgba(0, 0, 0, 0.55)

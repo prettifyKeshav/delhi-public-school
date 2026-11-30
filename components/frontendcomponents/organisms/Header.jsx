@@ -6,6 +6,8 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import "@/uploads/styles/header/header.css";
 import CustomButton from '@/components/frontendcomponents/atoms/CustomButton';
+import HamburgerPop from '@/components/frontendcomponents/organisms/Modal/HamburgerPop';
+import { useModalStore } from '@/store/modelStore';
 
 const ALWAYS_FIXED_ROUTES = [
     "/curriculum-pedagogy",
@@ -36,6 +38,7 @@ const ALWAYS_FIXED_ROUTES = [
 const Header = ({ forceFixed, className = "" }) => {
     const pathname = usePathname();
     const [isScrolled, setIsScrolled] = useState(false);
+    const openHam = useModalStore((state) => state.openHam);
 
     const normalizedPath = pathname ? (pathname.replace(/\/$/, "") || "/") : "";
 
@@ -130,12 +133,13 @@ const Header = ({ forceFixed, className = "" }) => {
                                 <span className="action-text">Virtual Tour</span>
                             </Link>
 
-                            <CustomButton urlLink="/admission-enquiry" text="Admission Enquiry" className="primary-btn" />
+                            <CustomButton urlLink="/admission-form" text="Admission Enquiry" className="primary-btn" />
 
                             <button
                                 type="button"
                                 className={`hamburger-btn`}
                                 aria-label="Toggle navigation menu"
+                                onClick={openHam}
                             >
                                 <span />
                                 <span />
@@ -145,6 +149,7 @@ const Header = ({ forceFixed, className = "" }) => {
                     </div>
                 </div>
             </header>
+            <HamburgerPop />
         </>
     );
 };

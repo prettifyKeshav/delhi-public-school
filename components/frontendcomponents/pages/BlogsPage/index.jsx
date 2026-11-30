@@ -63,7 +63,7 @@ const BlogsPage = () => {
                 <div className="container">
                     <div className="blog-listing-grid">
                         {blogsData.map((blog) => (
-                            <Link href="/blogs/blog-detail" key={blog.id} className="blog-card">
+                            <Link href="/blog-detail" key={blog.id} className="blog-card">
                                 <figure>
                                     <Image
                                         src={blog.image}

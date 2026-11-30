@@ -2,6 +2,8 @@ import Link from "next/link";
 import Image from "next/image";
 import "@/uploads/styles/header/header.css";
 import CustomButton from "../atoms/CustomButton";
+import VideoPop from "./Modal/VideoPop";
+import Overlay from "../atoms/Overlay";
 
 const Footer = () => {
     return (
@@ -112,7 +114,7 @@ const Footer = () => {
                                         <li><Link href="/why-choose-us">Why Choose Us</Link></li>
                                         <li><Link href="/leadership">Leadership</Link></li>
                                         <li><Link href="/blogs">Blog</Link></li>
-                                        <li><Link href="/careers">Careers</Link></li>
+                                        <li><Link href="/career">Careers</Link></li>
                                         <li><Link href="/faq">FAQ</Link></li>
                                     </ul>
                                 </div>
@@ -256,6 +258,8 @@ const Footer = () => {
                 </div>
 
             </footer>
+            <Overlay />
+            <VideoPop />
         </>
     );
 };

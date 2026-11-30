@@ -14,7 +14,7 @@ const TimelessQuestions = () => {
         <section className="timeless-questions-sec">
             <div className="container">
                 <div className="timeless-grid">
-                    <div className="timeless-left">
+                    <div className="heading text-left timeless-left">
                         <h2>
                             Yet many of the <br />
                             questions parents ask <br />
@@ -37,7 +37,7 @@ const TimelessQuestions = () => {
                     <div className="timeless-right">
                         <figure>
                             <Image
-                                src="/assets/images/our-story/timeless-mother-child.png"
+                                src="/assets/images/our-story/3.png"
                                 width={460}
                                 height={460}
                                 alt="Mother and child learning together"

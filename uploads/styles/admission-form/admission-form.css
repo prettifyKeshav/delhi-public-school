@@ -89,7 +89,7 @@
 .admission-form .flex-box .col2 figcaption .form-wrapper .column-group h4 {
   font-weight: 700;
   font-size: 16px;
-  color: #2B6E33;
+  color: var(--secondary);
   margin-bottom: 20px;
 }
 .admission-form .flex-box .col2 figcaption .form-wrapper .column-group .form {

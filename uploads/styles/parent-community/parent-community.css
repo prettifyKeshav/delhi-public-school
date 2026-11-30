@@ -321,7 +321,7 @@
 .connection-possibility .container .flex-box figcaption h3 {
   font-weight: 700;
   font-size: 24px;
-  color: #2B6E33;
+  color: var(--secondary);
 }
 .connection-possibility .container .flex-box figcaption p {
   max-width: 446px;

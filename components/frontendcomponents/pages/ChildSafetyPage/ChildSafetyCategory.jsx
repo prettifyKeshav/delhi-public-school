@@ -1,13 +1,18 @@
+"use client";
+
 import React from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
+import { useModalStore } from '@/store/modelStore'
+import SafetyPopup from '@/components/frontendcomponents/organisms/Modal/SafetyPopup'
 
 const ChildSafetyCategory = () => {
+    const openSafety = useModalStore((state) => state.openSafety);
 
     const data = [
         {
             title: "Safety at Our School",
-            desc: "Our school opens in April 2027, and we know that choosing a school that has not yet opened means trusting us before you can see it in action. We do not take that trust lightly. That is why safety is being designed into our campus, our staff selection and our daily routines from the first day of planning, not added.",
+            desc: "Our school opens in April 2027, and we know that choosing a school that has not yet opened means trusting us before you can see it in action. We do not take that trust lightly. That is why safety is being designed into our campus, our staff selection and our daily routines from the first day of planning, not added.Our school opens in April 2027, and we know that choosing a school that has not yet opened means trusting us before you can see it in action. We do not take that trust lightly. That is why safety is being designed into our campus, our staff selection and our daily routines from the first day of planning, not added.",
             imageSrc: "/assets/images/child-safety/1.jpg"
         },
         {
@@ -74,7 +79,14 @@ const ChildSafetyCategory = () => {
                                         <h3>{item.title}</h3>
                                         <p>{item.desc}</p>
 
-                                        <Link href="" className={`btn `}>
+                                        <Link
+                                            href="#"
+                                            className={`btn `}
+                                            onClick={(e) => {
+                                                e.preventDefault();
+                                                openSafety(item);
+                                            }}
+                                        >
                                             <span>READ MORE</span>
                                             <svg
                                                 width="23"
@@ -103,6 +115,7 @@ const ChildSafetyCategory = () => {
                     }
                 </div>
             </section>
+            <SafetyPopup />
         </>
     )
 }

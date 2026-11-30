@@ -321,7 +321,7 @@
 .leadership-sec .information-popup .popup-content h2 {
   font-weight: 700;
   font-size: 32px;
-  color: #2B6E33;
+  color: $secondary;
   margin: 0 0 8px;
 }
 .leadership-sec .information-popup .popup-content h4 {

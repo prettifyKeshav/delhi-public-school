@@ -2,7 +2,7 @@
 import React, { useState, useEffect, useRef } from "react";
 
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Pagination, Autoplay, EffectFade } from "swiper/modules";
+import { Navigation, Pagination, Autoplay, EffectFade, Controller } from "swiper/modules";
 
 import "swiper/css";
 import "swiper/css/navigation";
@@ -11,7 +11,8 @@ import "swiper/css/effect-fade";
 import CustomButton from "../../atoms/CustomButton";
 
 const WhyDpsSpr = () => {
-    const [swiperInstance, setSwiperInstance] = useState(null);
+    const [videoSwiper, setVideoSwiper] = useState(null);
+    const [contentSwiper, setContentSwiper] = useState(null);
     const prevRef = useRef(null);
     const nextRef = useRef(null);
     const paginationRef = useRef(null);
@@ -79,10 +80,9 @@ const WhyDpsSpr = () => {
 
                 <div className="video-wrapper">
                     <Swiper
-                        modules={[Navigation, Pagination, Autoplay, EffectFade]}
-                        onSwiper={(swiper) => {
-                            setSwiperInstance(swiper);
-                        }}
+                        modules={[Navigation, Pagination, Autoplay, EffectFade, Controller]}
+                        onSwiper={setVideoSwiper}
+                        controller={{ control: contentSwiper }}
                         slidesPerView={1}
                         spaceBetween={0}
                         loop={true}
@@ -90,24 +90,6 @@ const WhyDpsSpr = () => {
                         effect="fade"
                         fadeEffect={{
                             crossFade: true,
-                        }}
-                        pagination={{
-                            clickable: true,
-                            el: paginationRef.current,
-                        }}
-                        navigation={{
-                            prevEl: prevRef.current,
-                            nextEl: nextRef.current,
-                        }}
-                        onBeforeInit={(swiper) => {
-                            if (paginationRef.current) {
-                                swiper.params.pagination.el = paginationRef.current;
-                            }
-
-                            if (prevRef.current && nextRef.current) {
-                                swiper.params.navigation.prevEl = prevRef.current;
-                                swiper.params.navigation.nextEl = nextRef.current;
-                            }
                         }}
                     >
                         {slidesData.map((item) => (
@@ -131,9 +113,13 @@ const WhyDpsSpr = () => {
 
                 <div className="why-dps-slider-wrapper">
                     <Swiper
-                        modules={[Navigation, Pagination, Autoplay]}
-                        onSwiper={(swiper) => {
-                            setSwiperInstance(swiper);
+                        modules={[Navigation, Pagination, Autoplay, Controller]}
+                        onSwiper={setContentSwiper}
+                        controller={{ control: videoSwiper }}
+                        onSlideChange={(swiper) => {
+                            if (videoSwiper && !videoSwiper.destroyed && videoSwiper.realIndex !== swiper.realIndex) {
+                                videoSwiper.slideToLoop(swiper.realIndex);
+                            }
                         }}
                         slidesPerView={1}
                         spaceBetween={0}
@@ -174,7 +160,7 @@ const WhyDpsSpr = () => {
                         ref={prevRef}
                         type="button"
                         className="why-dps-nav-btn prev"
-                        onClick={() => swiperInstance?.slidePrev()}
+                        onClick={() => contentSwiper?.slidePrev()}
                         aria-label="Previous slide"
                     >
                         <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
@@ -192,7 +178,7 @@ const WhyDpsSpr = () => {
                         ref={nextRef}
                         type="button"
                         className="why-dps-nav-btn next"
-                        onClick={() => swiperInstance?.slideNext()}
+                        onClick={() => contentSwiper?.slideNext()}
                         aria-label="Next slide"
                     >
                         <svg width="26" height="26" viewBox="0 0 24 24" fill="none">

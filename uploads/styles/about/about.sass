@@ -415,7 +415,7 @@
         @include media(767)
             margin-bottom: 30px
         h2
-            color: #2B6E33
+            color: $secondary
 
     .radar-cards-wrapper
         display: flex
@@ -778,8 +778,8 @@
         transition: all 0.25s ease
 
         &:hover:not(:disabled)
-            background: #2B6E33
-            border-color: #2B6E33
+            background$secondary
+            border-color: $secondary
 
             svg path
                 stroke: #FFFFFF
@@ -987,7 +987,7 @@
     .heading
         margin-bottom: 70px
         h2
-            color: #2b6e33
+            color: $secondary
             max-width: 400px
             margin: auto
             line-height: 1
@@ -1045,7 +1045,7 @@
         @include media(767)
             margin-bottom: 30px
         h2
-            color: #2B6E33
+            color: $secondary
             margin: 0
             @include media(767)
                 font-size: 32px
@@ -1167,14 +1167,14 @@
             display: inline-flex
             align-items: center
             justify-content: center
-            color: #2B6E33
+            color: $secondary
             transition: transform 0.25s ease, opacity 0.25s ease
             svg
                 display: block
                 width: 28px
                 height: 28px
                 path
-                    stroke: #2B6E33
+                    stroke$secondary
                     stroke-width: 2.5
             &:hover
                 transform: scale(1.15)
@@ -1208,5 +1208,5 @@
                     width: 24px
                     height: 7px
                     border-radius: 10px
-                    background: #2B6E33
+                    background$secondary
     

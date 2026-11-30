@@ -287,9 +287,9 @@ footer
                             border-radius: 0
                             outline: none
                             background: transparent
-                            color: #fff
+                            color: #FFF
                             font-size: 14px
-
+                            font-weight: 500
                             &::placeholder
                                 color: #ffffffa6
                                 opacity: 1
@@ -298,6 +298,7 @@ footer
                                 border-color: #ff   
                         button
                             margin-top: 20px
+                            color: #163F1B
 
             .grid-box-item:nth-child(2)
                 display: grid
@@ -494,227 +495,11 @@ footer
                     &:hover
                         color: #fff
 
-.enquire-pop
-    position: fixed
-    top: 50%
-    left: 50%
-    transform: translate(-50%, -50%) scale(0)
-    transition: .5s ease
-    background: var(--white)
-    z-index: 9999
-    width: 90%
-    max-width: 600px
-    border-radius: 12px
-    opacity: 0
-    visibility: hidden
-    height: fit-content
-    &.is-open
-        transform: translate(-50%, -50%) scale(1)
-        opacity: 1
-        visibility: visible
-    .form-sec
-        width: 586px
-        height: fit-content
-        border-radius: 10px
-        background: $white
-        padding: 30px 50px
-        @include media(540)
-            width: 100%
-            padding: 30px 30px
-        h2
-            font-weight: 700
-            font-size: 36px
-            line-height: 40px
-            text-align: center
-            max-width: 471px
-            margin: 0 auto 40px
-            @include media(540)
-                font-size: 28px
-                line-height: 1.1
-        form
-            --item: 2
-            @include media(540)
-                --item: 1
-            .custom-textarea
-                position: relative
-                .char-counter
-                    position: absolute
-                    bottom: -11px
-                    right: 5px
-                    font-size: 12px
-                    color: #666
-            .phone-wrap
-                position: relative
-                display: flex
-                align-items: center
-                input
-                    padding-left: 0px
-                label
-                    font-size: var(--labelfontafter)
-                    color: var(--labelafter)
-                    top: calc(var(--labelfontafter) / -2)
-                .country-code
-                    align-items: center
-                    gap: 5px
-                    display: flex
-                    width: 78px
-                    height: 100%
-                    justify-content: start
-                    @include media(1024)
-                        top: 50%
-                    img
-                        width: fit-content
-                        height: 16px
-                    span
-                        font-size: 16px
-                        line-height: 1.2
-                        color: #000
-                        @include media(540)
-                            line-height: 1.2
-                        
-            .submit-btn
-                margin: 20px auto 0
-            .select-dropdown
-                max-width: 100% !important
-                width: 100%
-                padding: 0px
-                height: 40px
-                border-radius: 5px
-                border: none
-                img
-                    width: 17px
-                    height: 11px
-                .sel-display
-                    font-weight: 500
-                    font-size: 14px
-                    line-height: 1.4
-                .sel-panel
-                    width: 100%
-                    .sel-panel-inner
-                        ul
-                            li
-                                white-space: nowrap
-                            
-.testimonial-pop
-    position: fixed
-    top: 50%
-    left: 50%
-    transform: translate(-50%, -50%) scale(0)
-    transition: .5s ease
-    background: var(--white)
-    z-index: 9999
-    width: 90%
-    max-width: 600px
-    border-radius: 12px
-    opacity: 0
-    visibility: hidden
-    height: fit-content
-    &.is-open
-        transform: translate(-50%, -50%) scale(1)
-        opacity: 1
-        visibility: visible
-    .form-sec
-        max-width: 586px
-        height: fit-content
-        border-radius: 10px
-        background: $white
-        padding: 30px 50px
-        @include media(540)
-            padding: 60px 20px 30px 20px
-        .heading
-            margin: 0 auto 40px
-            p
-                font-size: 14px
-                text-align: center
-                max-width: 80%
-                margin: auto
-                font-weight: normal
-                @include media(540)
-                    max-width: 100%
-            h2
-                font-weight: 700
-                font-size: 36px
-                line-height: 40px
-                text-align: center
-                max-width: 471px
-                margin-bottom: 10px
-                @include media(540)
-                    font-size: 28px
-                    line-height: 1.1
-        form
-            --item: 2
-            @include media(540)
-                --item: 1
-            .form-group
-                border-bottom: 1px solid #666
-                &::before
-                    content: none
-                &::after
-                    content: none
-            .custom-textarea
-                position: relative
-                .char-counter
-                    position: absolute
-                    bottom: -11px
-                    right: 5px
-                    font-size: 12px
-                    color: #666
-            .file-input
-                overflow: hidden
-                .help-text
-                    color: #666
-                    margin-top: 5px
-                    position: absolute
-                    font-size: 10px
-                    bottom: 1px
-                    right: 0
-                input
-                    opacity: 0
-                    cursor: pointer
-                .file-name
-                    position: absolute
-                    bottom: 13px
-                    cursor: pointer
-                    color: $text
-                    display: flex
-                    justify-content: start
-                    gap: 10px
-                    align-items: center
-                    white-space: nowrap
-                    .file-img
-                        width: 22px
-                        svg
-                            height: 100%
-                            width: 100%
-                            object-fit: contain
-            .submit-btn
-                margin: 20px auto 0
-            .select-dropdown
-                max-width: 100% !important
-                width: 100%
-                padding: 0px
-                height: 40px
-                border-radius: 5px
-                border: none
-                img
-                    width: 17px
-                    height: 11px
-                .sel-display
-                    font-size: 16px
-                    line-height: 1.4
-                .sel-panel
-                    width: 100%
-                    .sel-panel-inner
-                        ul
-                            li
-                                white-space: nowrap
-
-
 .video-pop
     left: 0
     right: 0
     // background: #0000007a
-    background: #03052e7d
+    background: #0000002e
     z-index: 90
     max-width: 100%
     transform: translateY(100%)
@@ -1300,914 +1085,328 @@ footer
                 //             filter: invert(1)
                 //             transition: .5s ease
 
-.login-pop, .signUp-pop
-    max-width: 480px
-    background: $white
-    right: 0
-    transform: translateX(100%)
-    transition: .5s ease
-    background: $white
+
+@keyframes hamburgerFadeUp
+    0%
+        opacity: 0
+        transform: translateY(0)
+    100%
+        opacity: 1
+        transform: translateY(0)
+
+@keyframes hamburgerFadeOut
+    0%
+        opacity: 1
+        transform: translateY(0)
+    100%
+        opacity: 0
+        transform: translateY(0)
+
+.hamburger-pop
+    position: fixed
+    inset: 0
+    z-index: 9999
+    display: flex
+    width: 100%
+    height: 100vh
+    background: #FFFFFF
+    overflow: hidden
     &.is-open
-        transform: translateX(0%)
-    .close
-        top: 25px
-        right: 25px
-        @include media(675)
-            top: 20px
-            right: 20px
-        path
-            stroke: $black
-    .model-body
-        padding: 0 35px 30px
-        height: 100%
-        overflow-y: auto
-        height: calc(100% - 40px)
-        transition: 0.5s ease
-        margin-top: 40px
-        // @include scrollbar(6px,none,$primary,25px)
-        @include media(675)
-            padding: 40px 25px 50px
-        @include media(540)
-            margin-top: 0
-        &::-webkit-scrollbar
-            width: 5px
-            background: $white
-        &::-webkit-scrollbar-track
-            box-shadow: none
-        &::-webkit-scrollbar-thumb
-            background-color: $primary
-        &.overflow-hidden
-            overflow: hidden
-            margin-right: 5px
-            @include media(991)
-                margin-right: 0
-            header
-                width: calc(100% - 5px)
-                @include media(991)
-                    width: 100%
-        .title
-            margin-bottom: 4.5rem
-            text-align: center
-            .icon
-                height: 76px
-                width: 102px
-                line-height: 0
-                margin: 0 auto 25px
-                .logo-wrapper .circle-wrapper
-                    margin: auto
-                    padding: 4px 0
-                .connecting-communitites-donify
-                    display: none
-            h2
-                font-size: 32px
-            .tab-nav
-                display: flex
-                justify-content: center
-                align-content: center
-                gap: 50px
-                li
-                    font-weight: 600
-                    font-size: 20px
-                    text-align: center
-                    color: black
-                    position: relative
-                    color: $secondary
-                    padding: 0 0 10px
-                    cursor: pointer
-                    opacity: 0.5
-                    transition: 0.5s ease
-                    &::before
-                        content: ""
-                        position: absolute
-                        bottom: 0
-                        left: 0
-                        width: 0
-                        height: 2px
-                        background: $secondary
-                        transition: 0.5s ease
-                    &.active
-                        opacity: 1
-                        &::before
-                            width: 100%
-        .form
-            --gaptb: 20px
-            --item: 1
-            --labelbefore: var(--text)
-            --labelafter: #000
-            --borderbefore: var(--text)
-            --borderafter: #000
-            .verify
-                position: absolute
-                left: 0
-                color: red
-                font-weight: 500
-                font-size: 10px
-                top: calc(100% + 2px)
-                line-height: 1.1
-            .pincode-group
-                margin-bottom: 13px
-                .verify-second
-                    top: calc(100% + 6px) !important
-            .password-icon
-                position: relative
-                .frgt-pswrd
-                    position: absolute
-                    margin-left: auto
-                    top: calc(100% + 5px)
-                    left: 0
-                    right: 0
-                    text-align: left
-                    line-height: normal
-                    font-size: 12px
-                    z-index: 1
-                    font-weight: 500
-                    width: fit-content
-                .eyes-close-open
-                    position: absolute
-                    top: 50%
-                    right: 0%
-                    transform: translateY(-50%)
-                    cursor: pointer
-            .form-group:has(input[disabled])
-                // --paddingleftright: 10px
-                // --color: var(--text)
-                // &::before
-                //     background: none
-                input
-                    user-select: none
-                    // caret-color: transparent
-                    // border: 1px solid #ededed
-                    // border-radius: 5px !important
-                    cursor: no-drop
-                    // background: #f5f5f5
-        .ngo-signup-form
-            --gaptb: 28px
-            textarea
-                height: calc(var(--textareaheight) - 13px) !important
-                outline: none !important
-                margin-top: 13px !important
-                
-        .sbmt-btn-div
-            margin: 40px 0 20px
-            text-align: center
-            .btn
-                width: 100%
-                --height: 40px
-                border-radius: 5px
-                border-bottom-width: 1px
-                text-transform: uppercase
-                white-space: nowrap
-        .login-donor-ngo
-            text-align: center 
-            margin-top: 30px
-            background: red
-            padding: 20px 0 
-            border-radius: 5px
-            background: #e7f0f7
-            position: relative
-            z-index: 0
-            h4
-                font-weight: 600
-                font-size: 18px
-                margin-bottom: 10px
-            .btn
-                border-radius: 5px
-                padding: 2px 18px
-                font-weight: 600
-                font-size: 16px
-                line-height: 1
-                display: inline-block
-                transition: 0.4s ease
-                position: relative
-                z-index: 1
-                background: transparent
-                border: 1px solid $secondary
-                color: $secondary
-                width: 60% 
-                margin: auto 
-                text-transform: unset !important
-                display: flex
-                justify-content: center
-                align-items: center
-                gap: 10px
-                span
-                    width: 20px
-                    height: 30px
-                    display: inline-block
-                    svg
-                        height: 100%
-                        width: 100%
-                        object-fit: contain
-                &:hover
-                    background: $secondary
-                    color: $white
-                    svg
-                        filter: brightness(0) invert(1)
-
-        .split-sec
-            overflow: hidden
-            p
-                text-align: center
-                position: relative
-                width: fit-content
-                margin: 0 auto
-                color: $text
-                @include font(500)
-                &::before,&::after
-                    content: ''
-                    position: absolute
-                    top: 50%
-                    translate: 0 -50%
-                    width: 200px
-                    height: 1px
-                    background: #ECECEC
-                &::before
-                    left: calc(100% + 12px)
-                &::after
-                    right: calc(100% + 12px)
-        .btm-social-wrp
-            display: flex
-            align-items: center
-            gap: 0 30px
-            margin: 40px 0
-            > *
-                flex: 1
-            svg
-                width: auto
-            .google-btn, .facebook-btn
-                opacity: 1
-                border-radius: 5px
-                border-width: 1px
-                padding: 8px 23px
-                background: white
-            a
-                color: $secondary
-                display: flex
-                justify-content: center
-                align-items: center
-                gap: 15px
-
-                font-weight: 500
-                font-size: 12px
-                letter-spacing: 10%
-                text-align: center
-                text-transform: uppercase
-                svg
-                    path
-                        fill: $secondary
-                &:hover
-                    background: $secondary
-                    color: $white
-                    svg
-                        path
-                            fill: $white
-        .non_member
-            text-align: center
-            color: $text
-            .signup
-                color: $black
-    .multiple-account-section
+        animation: hamburgerFadeUp 0.8s ease-in-out 
+    &.is-closing
+        animation: hamburgerFadeOut 0.8s ease-in-out
+        pointer-events: none
+    &__left
+        position: relative
+        flex: 1 1 64%
         display: flex
         flex-direction: column
-        margin-top: 20px
-        .logo-wrapper .circle-wrapper
-            margin: 0 0 5px 
-        .multiple-account-title
-            font-size: 24px
-            font-weight: 600
-            color: $secondary
-        .multiple-account-description
-            font-size: 12px
-            max-width: 310px
-            color: $text
-            margin-bottom: 25px
-            span
-                color: $primary
-        .multiple-account-list
+        justify-content: space-between
+        background: #FFFFFF
+        padding: 28px 44px 0 40px
+        overflow: hidden
+    &__top-bar
+        display: flex
+        align-items: center
+        justify-content: space-between
+        position: relative
+        z-index: 2
+    &__logo
+        display: inline-flex
+        align-items: center
+        line-height: 0
+        img
+            width: 76px
+            width: auto
+            object-fit: contain
+    &__phone
+        display: inline-flex
+        align-items: center
+        gap: 10px
+        color: #000000
+        font-size: 16px
+        font-weight: 400
+        text-decoration: none
+        transition: color 0.2s ease
+
+        &:hover
+            color: #113C17
+
+    &__illustration
+        position: relative
+        flex: 1
+        display: flex
+        flex-direction: column
+        justify-content: flex-end
+        align-items: center
+        margin: 0 -44px 0 -40px
+
+    &__school-img
+        width: 100%
+        max-height: calc(100vh - 306px)
+        object-fit: contain
+        object-position: bottom center
+        display: block
+        opacity: 35%
+    &__road-img
+        width: 100%
+        height: 239px
+        object-fit: cover
+        display: block
+    &__right
+        position: relative
+        flex: 0 0 36%
+        max-width: 520px
+        min-width: 360px
+        height: calc(100vh - 20px)
+        background: #F6F8F6
+        border-left: 16px solid #113C17
+        border-bottom: 16px solid #113C17
+        border-bottom-left-radius: 130px
+        overflow: hidden
+        display: flex
+        flex-direction: column
+        justify-content: start
+        padding: 48px 56px
+        &::before
+            content: ""
+            position: absolute
+            inset: 0
+            width: 100%
+            height: 100%
+            background: linear-gradient(180deg, #FFFFFF 10.58%, rgba(255, 255, 255, 0) 100%)
+            z-index: 1
+    &__video
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        object-fit: cover
+        opacity: 50%
+        pointer-events: none
+        mix-blend-mode: luminosity
+        object-position: 0 160px
+
+    &__video-overlay
+        position: absolute
+        inset: 0
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.72) 55%, rgba(255, 255, 255, 0.58) 100%)
+        pointer-events: none
+
+    &__close
+        position: absolute
+        top: 28px
+        right: 34px
+        z-index: 3
+        width: 40px
+        height: 40px
+        border: none
+        background: transparent
+        display: inline-flex
+        align-items: center
+        justify-content: center
+        cursor: pointer
+        transition: transform 0.2s ease
+
+        &:hover
+            transform: rotate(90deg)
+
+    &__content
+        position: relative
+        z-index: 2
+        display: flex
+        flex-direction: column
+        gap: 50px
+
+    &__nav
+        ul
+            list-style: none
+            margin: 0
+            padding: 0
             display: flex
             flex-direction: column
-            gap: 10px
-            max-height: 400px
-            overflow-y: auto
-            padding-right: 5px
-            &::-webkit-scrollbar
-                width: 6px
-            &::-webkit-scrollbar-thumb
-                background-color: #ccc
-                border-radius: 4px
-            .multiple-account-item
-                display: flex
-                align-items: center
-                padding: 15px
-                border: 1px solid #eaeaea
-                border-radius: 8px
-                background-color: #fff
-                cursor: pointer
-                text-align: left
-                width: 100%
-                transition: 0.5s ease
-                &:hover
-                    border-color: #f36e2a
-                    background-color: #fdeee9
-                    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05)
-                .account-info
-                    display: flex
-                    flex-direction: column
-                    gap: 4px
-                    .account-name
-                        font-size: 16px
-                        font-weight: 600
-                        color: #f36e2a
-                    .account-email,
-                    .account-mobile
-                        font-size: 13px
-                        color: $text
-    .otp-model-body
-        transition: 0.5s ease
-        .back-btn
-            display: flex
-            align-items: center
-            gap: 10px
-            &:hover
-                p
-                    margin-left: 3px
-            p
-                font-weight: 400
-                font-size: 16px
-                line-height: 1.2
-                color: $secondary
-                transition: 0.3s ease
-            img
-                width: fit-content
-        .back-btn-login
-            display: flex
-            align-items: center
-            gap: 10px
-            position: absolute
-            top: 20px
-            &:hover
-                p
-                    margin-left: 3px
-            p
-                font-weight: 400
-                font-size: 16px
-                line-height: 1.2
-                color: $secondary
-                transition: 0.3s ease
-            img
-                width: fit-content
-        .title
-            text-align: center
-            padding-top: 100px
-            h4
-                font-weight: 400
-                font-size: 16px
-                line-height: 1.3
-                color: $text
-                margin-bottom: 20px
-            p
-                font-weight: 500
-                font-size: 18px
-                line-height: 1.2
-        .form
-            .otp-box
-                display: flex
-                gap: 10px
-                justify-content: center
-                input
-                    width: 59px
-                    height: 51px
-                    padding: 10px
-                    border-radius: 5px !important
-                    border: 1px solid #cccccc
-                    font-size: 24px
-                    text-align: center
-                    outline: none
-                    transition: 0.2s
-                    color: #666666
-                    .otp-box input:focus
-                        border-color: #007bff
-                        box-shadow: 0 0 4px rgba(0,123,255,0.4)
-        .resend-otp
-            text-align: center
-            margin: 40px auto
-            p
-                font-weight: 400
-                font-size: 15px
-                line-height: 1.2
-                a
-                    color: $secondary
-                    font-weight: 500
-    .hide-model
-        display: none
-.ngo-login
-    .model-body .form
-        --gaptb: 30px !important
-
-.custom-datepicker
-    width: 100%
-    .react-datepicker-wrapper,
-    .react-datepicker__input-container
-        width: 100%
-        height: 100%
-    input
-        width: 100%
-        height: 100%
-        border: none
-        outline: none
-        background: transparent
-        color: inherit
-        font-family: inherit
-        font-size: inherit
-        padding: 0
-    .react-datepicker-popper
-        z-index: 999999999
-        .react-datepicker
-            color: #000
-            font-family: $Inter !important
-            font-size: 14px !important
-            line-height: 1.2
-            background-color: #fff
-            border: 1px solid $primary
-            border-radius: 5px !important
+            gap: 20px
+        a
             display: inline-block
-            position: relative
-            .react-datepicker__header
-                background-color: #f36e2a1f
-                border-bottom: 1px solid $primary
-    .react-datepicker-popper[data-placement^="bottom"] .react-datepicker__triangle
-        // fill: $primary !important
-        // border-top-color: $primary !important
-        // color: $primary !important
-    .react-datepicker-popper .react-datepicker__triangle
-        stroke: $primary !important
-    .react-datepicker__day--selected
-        color: #fff
-        background-color: $primary
-        border-radius: .3rem
-        &:hover
-            color: #fff !important
-            background-color: $primary !important
-            border-radius: .3rem !important
-    .react-datepicker__close-icon:after
-        background-color: $primary
-    .react-datepicker__day--keyboard-selected
-        background-color: #f36e2a1f !important
-        color: #000 !important
-        &:hover
-            color: #fff !important
-            background-color: $primary !important
-            border-radius: .3rem !important
-    .react-datepicker__year-select,.react-datepicker__month-select
-        color: #000000d3 !important
-        cursor: pointer !important
-        font-family: inherit !important
-        font-size: inherit !important
-        background-color: #0000 !important
-        border: 1px solid $primary !important
-        border-radius: .3rem !important
-        margin-top: 5px !important
-        padding: 2px 5px !important
-        outline: none !important
-        &:focus
-            border-color: $primary !important
-    .react-datepicker__day--disabled
-        cursor: no-drop !important
-    .react-datepicker__day--in-range
-        color: #fff !important
-        background-color: $primary !important
-        border-radius: .3rem !important
-.react-datepicker__day--in-selecting-range:not(.react-datepicker__day--in-range,
-.react-datepicker__month-text--in-range,
-.react-datepicker__quarter-text--in-range,
-.react-datepicker__year-text--in-range),
-.react-datepicker__month-text--in-selecting-range:not(.react-datepicker__day--in-range,
-.react-datepicker__month-text--in-range,
-.react-datepicker__quarter-text--in-range,
-.react-datepicker__year-text--in-range),
-.react-datepicker__quarter-text--in-selecting-range:not(.react-datepicker__day--in-range,
-.react-datepicker__month-text--in-range,
-.react-datepicker__quarter-text--in-range,
-.react-datepicker__year-text--in-range),
-.react-datepicker__year-text--in-selecting-range:not(.react-datepicker__day--in-range,
-.react-datepicker__month-text--in-range,
-.react-datepicker__quarter-text--in-range,
-.react-datepicker__year-text--in-range)
-    background-color: #f36d2a9a !important
-    color: #fff !important
-    border-radius: .3rem !important
+            font-size: 24px
+            font-weight: 800
+            line-height: 1.25
+            color: #7D847E
+            text-decoration: none
+            transition: color 0.5s ease, transform 0.5s ease
 
+            &:hover,
+            &.is-active
+                color: #163F1B
+            &:hover
+                transform: translateX(4px)
 
-/* ============================================================
-   SIDEBAR SWITCH PROFILE FLYOUT DROPDOWN
-   ============================================================ */
-.sidebar ul li.switch-profile-item 
-    position: relative !important
-    overflow: visible !important
-.switch-profile-btn 
-    display: flex
-    align-items: center
-    justify-content: space-between
-    gap: 8px
-    padding: 10px 14px
-    color: rgba(0, 0, 0, 0.74)
-    font-size: 14px
-    font-weight: 500
-    text-decoration: none
-    border-radius: 8px
-    cursor: pointer
-    width: 100%
-    border: none
-    background: transparent
-    text-align: left
-    transition: all 0.2s ease
-    user-select: none
+    &__socials
+        display: flex
+        align-items: center
+        gap: 14px
 
+        a
+            width: 43px
+            height: 43px
+            border-radius: 50%
+            border: 1px solid #8A968B
+            display: inline-flex
+            align-items: center
+            justify-content: center
+            color: #113C17
+            background: rgba(255, 255, 255, 0.65)
+            text-decoration: none
+            transition: all 0.25s ease
 
-.switch-profile-item:hover .switch-profile-btn,
-.switch-profile-item.is-hovered .switch-profile-btn 
-    background: #f4f6fb
-    color: var(--secondary, #1a2340)
+            &:hover
+                background: #113C17
+                border-color: #113C17
+                color: #FFFFFF
 
+    .btn
+        width: fit-content
 
-.switch-profile-btn-content 
-    display: flex
-    align-items: center
-    gap: 7px
-    flex: 1
-    min-width: 0
+@media (max-width: 991px)
+    .hamburger-pop
+        &__left
+            display: none
 
+        &__right
+            flex: 1 1 100%
+            max-width: 100%
+            min-width: 0
+            height: 100vh
+            border-left: 10px solid #113C17
+            border-bottom: 10px solid #113C17
+            border-bottom-left-radius: 72px
+            padding: 40px 32px
 
-.switch-profile-badge 
-    background: #d5e3fc80
-    color: $secondary
-    font-size: 11px
-    font-weight: 700
-    padding: 1px 7px
-    border-radius: 10px
-    line-height: 1.4
-
-
-.switch-profile-chevron 
-    color: #94a3b8
-    transition: transform 0.2s ease, color 0.2s ease
-    flex-shrink: 0
-
-
-.switch-profile-item:hover .switch-profile-chevron,
-.switch-profile-item.is-hovered .switch-profile-chevron 
-    color: var(--secondary, #1a2340)
-    transform: translateX(2px)
-
-.switch-profile-pop
+.safety-popup
     position: fixed
-    top: 55%
+    top: 50%
     left: 50%
-    transform: translate(-50%, -50%) scale(0)
-    transition: .5s ease
-    background: var(--white)
-    z-index: 9999
-    width: 90%
-    max-width: 600px
-    border-radius: 12px
+    transform: translate(-50%, calc(-50% + 48px))
     opacity: 0
     visibility: hidden
-    height: fit-content
-    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px
+    pointer-events: none
+    transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.35s ease
+    z-index: 10000
+    width: min(92vw, 940px)
+    background: #FFFFFF
+    border-radius: 16px
+    padding: 44px 48px
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18)
+
     &.is-open
-        transform: translate(-50%, -50%) scale(1)
         opacity: 1
         visibility: visible
-    @include media(540)
-        max-width: 100%
-        width: 100%
-        height: 100%
-        border-radius: 0
-        background: $white
-        right: 0
-        top: 0
-        left: 0
-        bottom: 0
-        transform: translateX(100%)
-        transition: .5s ease
-        background: $white
-        &.is-open
-            transform: translateX(0%)
-        .close
-            top: 25px
-            right: 25px
-            @include media(675)
-                top: 20px
-                right: 20px
-            path
-                stroke: $black
-        
-    .model-body
-        padding: 0 35px 30px
-        height: 100%
-        overflow-y: auto
-        height: calc(100% - 40px)
-        transition: 0.5s ease
-        margin-top: 40px
-        // @include scrollbar(6px,none,$primary,25px)
-        @include media(675)
-            padding: 40px 25px 50px
-        @include media(540)
-            margin-top: 0
-        &::-webkit-scrollbar
-            width: 5px
-            background: $white
-        &::-webkit-scrollbar-track
-            box-shadow: none
-        &::-webkit-scrollbar-thumb
-            background-color: $primary
-        &.overflow-hidden
-            overflow: hidden
-            margin-right: 5px
-            @include media(991)
-                margin-right: 0
-            header
-                width: calc(100% - 5px)
-                @include media(991)
-                    width: 100%
-        .title
-            margin-bottom: 4.5rem
-            text-align: center
-            .icon
-                height: 76px
-                width: 102px
-                line-height: 0
-                margin: 0 auto 25px
-                .logo-wrapper .circle-wrapper
-                    margin: auto
-                    padding: 4px 0
-                .connecting-communitites-donify
-                    display: none
-            h2
-                font-size: 32px
-            .tab-nav
-                display: flex
-                justify-content: center
-                align-content: center
-                gap: 50px
-                li
-                    font-weight: 600
-                    font-size: 20px
-                    text-align: center
-                    color: black
-                    position: relative
-                    color: $secondary
-                    padding: 0 0 10px
-                    cursor: pointer
-                    opacity: 0.5
-                    transition: 0.5s ease
-                    &::before
-                        content: ""
-                        position: absolute
-                        bottom: 0
-                        left: 0
-                        width: 0
-                        height: 2px
-                        background: $secondary
-                        transition: 0.5s ease
-                    &.active
-                        opacity: 1
-                        &::before
-                            width: 100%
+        pointer-events: auto
+        transform: translate(-50%, -50%)
 
-.switch-profile-pop-header
-    margin-bottom: 20px
-    .multiple-account-title
-        font-size: 24px
-        font-weight: 600
-        color: $secondary
-    .multiple-account-description
-        font-size: 13px
-        color: $text
-        margin-top: 4px
-
-.switch-profile-list 
-    display: flex
-    flex-direction: column
-    gap: 10px
-    max-height: 400px
-    overflow-y: auto
-    padding-right: 4px
-    &::-webkit-scrollbar
-        width: 6px
-    &::-webkit-scrollbar-thumb
-        background-color: #ccc
-        border-radius: 4px
-
-
-.switch-profile-card 
-    display: flex
-    align-items: center
-    justify-content: space-between
-    gap: 10px
-    padding: 10px 12px
-    border-radius: 10px
-    border: 1px solid #e2e8f0
-    background: #ffffff
-    cursor: pointer
-    transition: 0.5s ease
-    width: 100%
-    text-align: left
-
-.switch-profile-card:not(.is-active)
-    .switch-profile-avatar
-        border: 1px solid $primary
-        background-color: #ffdbcf80
-        color: $primary
-    .switch-profile-type-badge
-        background-color: #ffdbcf80
-        color: $primary
-
-
-.switch-profile-card:hover:not(.is-active) 
-    background-color: #fdeee9
-    border-color: #f36e2a
-    box-shadow: 0 4px 6px #0000000d
-
-
-.switch-profile-card.is-active 
-    background: #f0fdf4
-    border-color: #86efac
-    cursor: default
-
-
-.switch-profile-card-left 
-    display: flex
-    align-items: center
-    gap: 10px
-    flex: 1
-    min-width: 0
-
-
-.switch-profile-avatar 
-    width: 36px
-    height: 36px
-    border-radius: 50%
-    background: #e2e8f0
-    color: #1e293b
-    display: flex
-    align-items: center
-    justify-content: center
-    font-size: 14px
-    font-weight: 700
-    flex-shrink: 0
-    overflow: hidden
-    border: 1.5px solid #cbd5e1
-
-
-.switch-profile-avatar.ngo-avatar 
-    background: #eff6ff
-    color: #2563eb
-    border-color: #bfdbfe
-
-
-.switch-profile-avatar.donor-avatar 
-    background: #f0fdf4
-    color: #16a34a
-    border-color: #bbf7d0
-
-
-.switch-profile-info 
-    display: flex
-    flex-direction: column
-    min-width: 0
-
-
-.switch-profile-name 
-    font-size: 13px
-    font-weight: 600
-    color: #0f172a
-    white-space: nowrap
-    overflow: hidden
-    text-overflow: ellipsis
-
-
-.switch-profile-meta 
-    display: flex
-    align-items: center
-    margin-top: 2px
-    flex-direction: column
-    align-items: self-start
-    gap: 0
-
-
-
-.switch-profile-type-badge 
-    font-size: 10px
-    font-weight: 700
-    text-transform: uppercase
-    padding: 1px 6px
-    border-radius: 4px
-    letter-spacing: 0.02em
-
-
-.switch-profile-type-badge.type-ngo 
-    background: #dbeafe
-    color: #1d4ed8
-
-
-.switch-profile-type-badge.type-donor 
-    background: #dcfce7
-    color: #15803d
-
-
-.switch-profile-active-tag 
-    display: inline-flex
-    align-items: center
-    gap: 4px
-    font-size: 11px
-    font-weight: 600
-    color: #15803d
-    background: #dcfce7
-    padding: 3px 8px
-    border-radius: 12px
-    flex-shrink: 0
-
-
-.switch-profile-active-dot 
-    width: 6px
-    height: 6px
-    border-radius: 50%
-    background: #16a34a
-    box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.25)
-
-
-.switch-profile-switch-btn 
-    font-size: 11px
-    font-weight: 600
-    color: $primary
-    border: 1px solid $primary
-    background: rgb(255, 247, 237)
-    padding: 4px 10px
-    border-radius: 6px
-    transition: 0.5s ease
-    flex-shrink: 0
-
-
-.switch-profile-card:hover .switch-profile-switch-btn 
-    background: $primary
-    color: $white
-    border-color: $primary
-
-
-.switch-profile-footer 
-    margin-top: 10px
-    padding-top: 8px
-    border-top: 1px solid #f1f5f9
-    font-size: 11px
-    color: #94a3b8
-    display: flex
-    align-items: center
-    gap: 4px
-
-
-.cookie-popup
-    position: fixed
-    bottom: -120%
-    left: 0
-    width: 100%
-    height: 70px
-    background: var(--gradient-a)
-    color: #fff
-    display: flex
-    align-items: center
-    justify-content: space-between
-    padding: 0 20px
-    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.2)
-    transition: bottom 0.4s ease
-    z-index: 9999
-    @include media(540)
-        flex-direction: column
-        padding: 15px
-        height: auto
-    &.show
-        bottom: 0
-    p
-        margin: 0
-        font-size: 14px
-        flex: 1
-        padding-right: 20px
-        color: white
-        @include media(540)
-            padding: 0 0 15px 0
-            text-align: center
-
-    button
-        background: #fff
+    &__close
+        position: absolute
+        top: 22px
+        right: 24px
+        width: 36px
+        height: 36px
         border: none
-        padding: 3px 16px
-        border-radius: 4px
-        margin-left: 10px
+        background: transparent
+        display: inline-flex
+        align-items: center
+        justify-content: center
         cursor: pointer
-        font-weight: 500
-        &.accept
-            color: black
-        &.decline
-            color: black
+        transition: transform 0.2s ease
+
         &:hover
-            opacity: 0.9
+            transform: rotate(90deg)
+
+    &__grid
+        display: grid
+        grid-template-columns: 1fr 1.08fr
+        gap: 36px
+        align-items: start
+
+    &__media
+        width: 100%
+        border-radius: 10px
+        overflow: hidden
+        img
+            width: 100%
+            height: 276px
+            object-fit: cover
+            display: block
+
+    &__body
+        display: flex
+        flex-direction: column
+        padding-right: 12px
+        h3
+            font-size: 32px
+            font-weight: 700
+            line-height: 1.1
+            color: $secondary
+            margin: 0 0 12px
+
+    &__divider
+        width: 100%
+        height: 1.5px
+        background: $secondary
+        margin-bottom: 18px
+
+    &__desc
+        max-height: 215px
+        overflow-y: auto
+        padding-right: 20px
+
+        &::-webkit-scrollbar
+            width: 6px
+
+        &::-webkit-scrollbar-track
+            background: #E6E6E6
+            border-radius: 999px
+
+        &::-webkit-scrollbar-thumb
+            background: #F5A623
+            border-radius: 999px
+
+        p
+            font-size: 16px
+            line-height: 1.4
+            font-weight: 500
+            color: #000000B2
+            margin: 0
+
+@media (max-width: 767px)
+    .safety-popup
+        padding: 36px 22px 24px
+
+        &__grid
+            grid-template-columns: 1fr
+            gap: 20px
+
+        &__media img
+            height: 210px
+
+        &__body h3
+            font-size: 22px

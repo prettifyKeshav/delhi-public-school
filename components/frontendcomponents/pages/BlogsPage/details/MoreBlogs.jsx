@@ -12,7 +12,6 @@ import "swiper/css/navigation";
 const moreBlogsData = [
     {
         id: 1,
-        slug: "workshop-basics-for-arts-and-craft",
         date: "28th August, 2026",
         title: "Workshop- Basics for Arts and Craft",
         desc: "An engaging workshop introducing children to the fundamentals of arts and crafts through hands-on activities.",
@@ -20,7 +19,6 @@ const moreBlogsData = [
     },
     {
         id: 2,
-        slug: "young-explorers-nature-walk",
         date: "28th August, 2026",
         title: "Young Explorers – Nature Walk",
         desc: "An outdoor learning experience that encourages children to observe plants, insects, and their surroundings.",
@@ -28,7 +26,6 @@ const moreBlogsData = [
     },
     {
         id: 3,
-        slug: "introduction-to-yoga-and-mindfulness",
         date: "28th August, 2026",
         title: "Introduction to Yoga and Mindfulness",
         desc: "An introductory session designed to help children explore simple yoga poses, breathing exercises, and mindful",
@@ -36,7 +33,6 @@ const moreBlogsData = [
     },
     {
         id: 4,
-        slug: "workshop-basics-for-arts-and-craft",
         date: "28th August, 2026",
         title: "Workshop- Basics for Arts and Craft",
         desc: "An engaging workshop introducing children to the fundamentals of arts and crafts through hands-on activities.",
@@ -103,7 +99,7 @@ const MoreBlogs = () => {
                     >
                         {moreBlogsData.map((blog) => (
                             <SwiperSlide key={blog.id}>
-                                <Link href={`/blogs/${blog.slug}`} className="blog-card">
+                                <Link href={`/blog-detail`} className="blog-card">
                                     <figure>
                                         <Image
                                             src={blog.image}

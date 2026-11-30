@@ -56,7 +56,7 @@
   width: fit-content;
 }
 .child-safety-catgeory .flex-box figcaption h3 {
-  color: #2B6E33;
+  color: var(--secondary);
   line-height: 1.1;
   margin-bottom: 15px;
   max-width: 395px;
@@ -79,10 +79,10 @@
   margin-top: 30px;
 }
 .child-safety-catgeory .flex-box figcaption .btn span {
-  color: #2B6E33;
+  color: var(--secondary);
 }
 .child-safety-catgeory .flex-box figcaption .btn svg path {
-  fill: #2B6E33;
+  fill: var(--secondary);
 }
 .child-safety-catgeory .flex-box figure {
   width: 462px;
@@ -127,7 +127,7 @@
   width: fit-content;
 }
 .our-commitment .flex-box figcaption h3 {
-  color: #2B6E33;
+  color: var(--secondary);
   line-height: 1;
   margin-bottom: 15px;
   max-width: 395px;

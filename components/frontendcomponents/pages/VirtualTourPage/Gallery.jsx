@@ -7,6 +7,8 @@ import { Navigation } from "swiper/modules";
 
 import "swiper/css";
 import "swiper/css/navigation";
+import { useModalStore } from "@/store/modelStore";
+import VideoPop from "@/components/frontendcomponents/organisms/Modal/VideoPop";
 
 const TabNavCard = [
     {
@@ -104,19 +106,20 @@ const TabNavCard = [
 ];
 
 const galleryItems = [
-    { id: 1, title: "Library", category: "learning", image: "/assets/images/gallery/1.png" },
-    { id: 2, title: "Robotic Lab", category: "stem", image: "/assets/images/gallery/2.png" },
-    { id: 3, title: "Mathematics Lab", category: "stem", image: "/assets/images/gallery/3.png" },
-    { id: 4, title: "Library", category: "learning", image: "/assets/images/gallery/1.png" },
-    { id: 5, title: "Robotic Lab", category: "sports", image: "/assets/images/gallery/2.png" },
-    { id: 6, title: "Mathematics Lab", category: "arts", image: "/assets/images/gallery/3.png" },
-    { id: 7, title: "Library", category: "foundation", image: "/assets/images/gallery/1.png" },
-    { id: 8, title: "Robotic Lab", category: "wellness", image: "/assets/images/gallery/2.png" },
-    { id: 9, title: "Mathematics Lab", category: "admin", image: "/assets/images/gallery/3.png" },
+    { id: 1, title: "Library", category: "learning", image: "/assets/images/gallery/1.png", videoUrl: "https://www.youtube.com/embed/ScMzIvxBSi4?rel=0" },
+    { id: 2, title: "Robotic Lab", category: "stem", image: "/assets/images/gallery/2.png", videoUrl: "https://www.youtube.com/embed/ScMzIvxBSi4?rel=0" },
+    { id: 3, title: "Mathematics Lab", category: "stem", image: "/assets/images/gallery/3.png", videoUrl: "https://www.youtube.com/embed/ScMzIvxBSi4?rel=0" },
+    { id: 4, title: "Library", category: "learning", image: "/assets/images/gallery/1.png", videoUrl: "https://www.youtube.com/embed/ScMzIvxBSi4?rel=0" },
+    { id: 5, title: "Robotic Lab", category: "sports", image: "/assets/images/gallery/2.png", videoUrl: "https://www.youtube.com/embed/ScMzIvxBSi4?rel=0" },
+    { id: 6, title: "Mathematics Lab", category: "arts", image: "/assets/images/gallery/3.png", videoUrl: "https://www.youtube.com/embed/ScMzIvxBSi4?rel=0" },
+    { id: 7, title: "Library", category: "foundation", image: "/assets/images/gallery/1.png", videoUrl: "https://www.youtube.com/embed/ScMzIvxBSi4?rel=0" },
+    { id: 8, title: "Robotic Lab", category: "wellness", image: "/assets/images/gallery/2.png", videoUrl: "https://www.youtube.com/embed/ScMzIvxBSi4?rel=0" },
+    { id: 9, title: "Mathematics Lab", category: "admin", image: "/assets/images/gallery/3.png", videoUrl: "https://www.youtube.com/embed/ScMzIvxBSi4?rel=0" },
 ];
 
 const Gallery = () => {
     const [activeTab, setActiveTab] = useState("all");
+    const openVideo = useModalStore((state) => state.openVideo);
 
     const filteredCards =
         activeTab === "all"
@@ -191,7 +194,12 @@ const Gallery = () => {
                     {filteredCards.length > 0 ? (
                         <div className="grid-box">
                             {filteredCards.map((item) => (
-                                <div key={item.id} className="gallery-card">
+                                <div
+                                    key={item.id}
+                                    className="gallery-card"
+                                    data-video={item.videoUrl}
+                                    onClick={openVideo}
+                                >
                                     <figure>
                                         <Image
                                             src={item.image}
@@ -199,6 +207,22 @@ const Gallery = () => {
                                             height={280}
                                             alt={item.title}
                                         />
+                                        <button
+                                            type="button"
+                                            className="play-btn"
+                                            aria-label={`Play ${item.title} video`}
+                                        >
+                                            <svg
+                                                width="18"
+                                                height="18"
+                                                viewBox="0 0 24 24"
+                                                fill="currentColor"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                                aria-hidden="true"
+                                            >
+                                                <path d="M8 5.14v14l11-7-11-7z" />
+                                            </svg>
+                                        </button>
                                         <figcaption>
                                             <h3>{item.title}</h3>
                                         </figcaption>
@@ -213,6 +237,7 @@ const Gallery = () => {
                     )}
                 </div>
             </div>
+            <VideoPop />
         </section>
     );
 };

@@ -6,7 +6,7 @@ const changingPoints = [
         id: 1,
         text: 'Technology is reshaping daily life.',
         icon: (
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.7.5 1.2 1.3 1.3 2.1h4.4c.1-.8.6-1.6 1.3-2.1A6 6 0 0 0 12 3z" />
             </svg>
         ),
@@ -15,7 +15,7 @@ const changingPoints = [
         id: 2,
         text: 'New careers are emerging.',
         icon: (
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                 <rect x="2" y="7" width="20" height="14" rx="2" />
                 <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
             </svg>
@@ -25,7 +25,7 @@ const changingPoints = [
         id: 3,
         text: 'Information is everywhere.',
         icon: (
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                 <line x1="12" y1="10" x2="12" y2="17" />
                 <circle cx="12" cy="7" r="1" fill="currentColor" />
             </svg>
@@ -35,7 +35,7 @@ const changingPoints = [
         id: 4,
         text: 'The pace of change continues to accelerate.',
         icon: (
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                 <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
                 <polyline points="17 6 23 6 23 12" />
             </svg>
@@ -59,7 +59,7 @@ const WhyWeStarted = () => {
                     <div className="started-visual">
                         <figure>
                             <Image
-                                src="/assets/images/our-story/why-started.png"
+                                src="/assets/images/our-story/2.png"
                                 width={420}
                                 height={420}
                                 alt="Education Is Changing"

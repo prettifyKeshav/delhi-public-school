@@ -8,7 +8,7 @@ const RealisationSec = () => {
                 <div className="realisation-left">
                     <figure>
                         <Image
-                            src="/assets/images/our-story/astronaut-boy.png"
+                            src="/assets/images/our-story/4.png"
                             width={540}
                             height={440}
                             alt="Child building with blocks"

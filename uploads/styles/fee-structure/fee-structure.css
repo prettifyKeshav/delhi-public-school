@@ -45,7 +45,7 @@
 .fee-structure .container .table-wrapper .head h4 {
   font-weight: 700;
   font-size: 20px;
-  color: #2B6E33;
+  color: var(--secondary);
   margin-bottom: 10px;
 }
 .fee-structure .container .table-wrapper .head h4 span {

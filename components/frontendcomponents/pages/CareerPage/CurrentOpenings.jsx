@@ -60,7 +60,7 @@ const CurrentOpenings = () => {
     };
 
     return (
-        <section className="current-openings">
+        <section className="current-openings" id='Current_Openings'>
             <div className="container">
                 <div className="openings-grid">
                     <div className="heading">

@@ -7,22 +7,24 @@ const JourneyQuestion = () => {
             <div className="container">
                 <div className="question-grid">
                     <div className="question-left">
-                        <h2>
-                            A Question that <br />
-                            Started Our <br />
-                            Journey
-                        </h2>
-                        <p>
-                            Every school begins with a building. <br />
-                            Some begin with a curriculum. <br />
-                            A few begin with a question.
-                        </p>
+                        <div className="heading">
+                            <h2>
+                                A Question that <br />
+                                Started Our <br />
+                                Journey
+                            </h2>
+                            <p>
+                                Every school begins with a building. <br />
+                                Some begin with a curriculum. <br />
+                                A few begin with a question.
+                            </p>
+                        </div>
                     </div>
 
                     <div className="question-center">
                         <figure>
                             <Image
-                                src="/assets/images/our-story/question-hand.png"
+                                src="/assets/images/our-story/1.png"
                                 width={340}
                                 height={480}
                                 alt="A Question that Started Our Journey"

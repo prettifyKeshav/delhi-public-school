@@ -94,7 +94,7 @@
   flex: 1;
 }
 .blog-card .blog-card-body .blog-date {
-  color: #2B6E33;
+  color: var(--secondary);
   font-size: 13px;
   font-weight: 500;
   margin-bottom: 10px;
@@ -124,7 +124,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: #2B6E33;
+  color: var(--secondary);
   font-size: 16px;
   font-weight: 600;
   text-decoration: none;
@@ -308,7 +308,7 @@
   margin-bottom: 36px;
 }
 .more-blogs .heading h2 {
-  color: #2B6E33;
+  color: var(--secondary);
 }
 .more-blogs .more-blogs-slider-wrap {
   position: relative;
@@ -326,7 +326,7 @@
   border-radius: 50%;
   background: #ffffff;
   border: 1px solid #E2E2E2;
-  color: #2B6E33;
+  color: var(--secondary);
   font-size: 22px;
   line-height: 1;
   display: flex;
