@@ -83,12 +83,26 @@ const HamburgerPop = () => {
                         alt="Delhi Public School Building"
                         className="hamburger-pop__school-img"
                     />
-                    <img
-                        src="/assets/images/hamburger/road.png"
-                        alt=""
-                        aria-hidden="true"
-                        className="hamburger-pop__road-img"
-                    />
+                    <div className="hamburger-pop__road-wrap">
+                        <img
+                            src="/assets/images/hamburger/bus.png"
+                            alt=""
+                            aria-hidden="true"
+                            className="hamburger-pop__bus hamburger-pop__bus--top"
+                        />
+                        <img
+                            src="/assets/images/hamburger/road.png"
+                            alt=""
+                            aria-hidden="true"
+                            className="hamburger-pop__road-img"
+                        />
+                        <img
+                            src="/assets/images/hamburger/bus.png"
+                            alt=""
+                            aria-hidden="true"
+                            className="hamburger-pop__bus hamburger-pop__bus--bottom"
+                        />
+                    </div>
                 </div>
             </div>
 

@@ -168,13 +168,11 @@ const WhyChooseUs = () => {
                             ))}
                         </Swiper>
 
-                        {/* Bottom Navigation and Pagination */}
                         <div className="why-choose-nav-wrapper">
                             <button
                                 ref={prevRef}
                                 type="button"
                                 className="why-choose-nav-btn prev"
-                                onClick={() => swiperInstance?.slidePrev()}
                                 aria-label="Previous slide"
                                 disabled={!swiperInstance}
                             >
@@ -204,7 +202,6 @@ const WhyChooseUs = () => {
                                 ref={nextRef}
                                 type="button"
                                 className="why-choose-nav-btn next"
-                                onClick={() => swiperInstance?.slideNext()}
                                 aria-label="Next slide"
                                 disabled={!swiperInstance}
                             >

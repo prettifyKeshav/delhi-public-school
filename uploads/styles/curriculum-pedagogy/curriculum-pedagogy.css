@@ -1835,10 +1835,9 @@
   margin-bottom: 48px;
 }
 .identify-coach-sec .heading h2 {
-  color: #1E5C26;
-  font-size: clamp(30px, 3.4vw, 46px);
-  font-weight: 700;
-  line-height: 1.15;
+  color: var(--secondary);
+  max-width: 574px;
+  line-height: 1;
   margin: 0 auto;
 }
 .identify-coach-sec .curved-carousel-container {
@@ -1862,7 +1861,7 @@
   height: auto;
 }
 .identify-coach-sec .curved-card {
-  border-radius: 16px;
+  border-radius: 20px;
   padding: 36px 26px 30px;
   min-height: 360px;
   display: flex;
@@ -1898,8 +1897,9 @@
   margin: 0;
 }
 .identify-coach-sec .curved-card .curved-card-icon {
-  width: 96px;
-  height: 96px;
+  width: 130px;
+  height: -moz-fit-content;
+  height: fit-content;
   margin-top: 24px;
   color: rgba(255, 255, 255, 0.38);
 }

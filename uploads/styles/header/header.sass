@@ -1410,3 +1410,44 @@ footer
 
         &__body h3
             font-size: 22px
+
+@keyframes busDriveLTR
+    0%
+        left: -200px
+        transform: scaleX(-1)
+    100%
+        left: calc(100% + 40px)
+        transform: scaleX(-1)
+
+@keyframes busDriveRTL
+    0%
+        left: calc(100% + 40px)
+    100%
+        left: -200px
+
+.hamburger-pop
+    &__road-wrap
+        position: relative
+        width: 100%
+        margin-top: 24px
+        margin-bottom: 28px
+
+    &__road-img
+        margin-top: 0
+        margin-bottom: 0
+
+    &__bus
+        position: absolute
+        left: 0
+        width: 150px
+        height: auto
+        pointer-events: none
+        z-index: 2
+
+        &--top
+            bottom: 54px
+            animation: busDriveLTR 7.5s linear infinite
+
+        &--bottom
+            top: 28px
+            animation: busDriveRTL 6.5s linear infinite

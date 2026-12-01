@@ -517,8 +517,319 @@
                         display: block
 
 .approach-learning-sec
-    padding: 50px 0 
+    padding: 60px 0 50px 0 
     background: $white
+    position: relative
+    overflow: hidden
+    // height: calc( 100vh - var(--headerheight) )
+    &::before
+        content: ""
+        position: absolute
+        bottom: 0
+        left: 0
+        width: 100%
+        height: 100%
+        background: url("/assets/images/about/learning-approach/bg.png") no-repeat bottom center
+        background-size: cover
+        z-index: 0
+    .container
+        position: relative
+        z-index: 1
+        // border: 1px solid black
+    .heading
+        margin-bottom: 80px
+        transition: 0.8s ease-in-out
+        &.heading-out
+            transform: translateY(-200%)
+        h2
+            margin: 0 auto 5px
+        p
+            font-weight: 600
+            font-size: 20px
+            max-width: 100%
+    .big-heading
+        // border: 1px solid black
+        width: fit-content
+        margin: auto
+        position: absolute
+        top: 2%
+        left: 50%
+        transform: translateX(-50%)
+        overflow: hidden
+        width: 100%
+        height: 122px
+        .relative-wrapper
+            position: relative
+            height: 122px
+            width: 100%
+            h3
+                text-align: center
+                font-weight: 800
+                font-size: 150px
+                line-height: 0.8
+                color: #2B6E3326
+                position: absolute
+                top: 150%
+                left: 50%
+                transform: translate(-50%, -50%)
+                transition: 0.8s ease-in-out
+                &.active-in
+                    top: 50%
+                &.active-out
+                    top: -50%
+    .col-wrapper
+        // border: 1px solid black
+        height: 350px
+        position: relative
+        .cube-wrapper
+            width: 234px
+            height: 273px
+            // border: 1px solid $secondary
+            position: absolute
+            top: 50%
+            left: 50%
+            transform: translate(-50%,-50%)
+            z-index: 2
+            .piece
+                width: 78px
+                height: 88px
+                line-height: 0
+                position: absolute
+                img
+                    width: 100%
+                    width: 100%
+                    display: block
+                    object-fit: contain
+
+            // .piece-10, .piece-11, .piece-12, .piece-13, .piece-14, .piece-15, .piece-16, .piece-17, .piece-18,
+            // .piece-19, .piece-20, .piece-21, .piece-22, .piece-23, .piece-24, .piece-25, .piece-26, .piece-27
+            //     transform: translateY(-571%) rotate(60deg)
+            //     transition: transform 1.8s cubic-bezier(0.16, 1, 0.3, 1), opacity 1.2s ease-in-out
+            //     &.is-visible
+            //         transform: translateY(0) rotate(0deg)
+            .piece-10
+                transform: translateY(-571%) rotate(60deg)
+
+            .piece-11
+                transform: translateY(-571%) rotate(-45deg)
+
+            .piece-12
+                transform: translateY(-571%) rotate(30deg)
+
+            .piece-13
+                transform: translateY(-571%) rotate(-70deg)
+
+            .piece-14
+                transform: translateY(-571%) rotate(90deg)
+
+            .piece-15
+                transform: translateY(-571%) rotate(-30deg)
+
+            .piece-16
+                transform: translateY(-571%) rotate(45deg)
+
+            .piece-17
+                transform: translateY(-571%) rotate(-60deg)
+
+            .piece-18
+                transform: translateY(-571%) rotate(75deg)
+
+            .piece-19
+                transform: translateY(-571%) rotate(-90deg)
+
+            .piece-20
+                transform: translateY(-571%) rotate(25deg)
+
+            .piece-21
+                transform: translateY(-571%) rotate(-35deg)
+
+            .piece-22
+                transform: translateY(-571%) rotate(55deg)
+
+            .piece-23
+                transform: translateY(-571%) rotate(-80deg)
+
+            .piece-24
+                transform: translateY(-571%) rotate(40deg)
+
+            .piece-25
+                transform: translateY(-571%) rotate(-25deg)
+
+            .piece-26
+                transform: translateY(-571%) rotate(65deg)
+
+            .piece-27
+                transform: translateY(-571%) rotate(-50deg)
+
+            .piece-10, .piece-11, .piece-12, .piece-13, .piece-14, .piece-15, .piece-16, .piece-17, .piece-18,
+            .piece-19, .piece-20, .piece-21, .piece-22, .piece-23, .piece-24, .piece-25, .piece-26, .piece-27
+                transition: transform 1.8s cubic-bezier(0.16, 1, 0.3, 1)
+
+                &.is-visible
+                    transform: translateY(0) rotate(0deg)
+
+            // Layer 1 (Bottom 3x3)
+            .piece-1
+                top: 90px
+                left: 78px
+                z-index: 1
+            .piece-2
+                top: 112.5px
+                left: 39px
+                z-index: 2
+            .piece-3
+                top: 112.5px
+                left: 117px
+                z-index: 2
+            .piece-4
+                top: 135px
+                left: 0px
+                z-index: 3
+            .piece-5
+                top: 135px
+                left: 78px
+                z-index: 3
+            .piece-6
+                top: 135px
+                left: 156px
+                z-index: 3
+            .piece-7
+                top: 157.5px
+                left: 39px
+                z-index: 4
+            .piece-8
+                top: 157.5px
+                left: 117px
+                z-index: 4
+            .piece-9
+                top: 180px
+                left: 78px
+                z-index: 5
+
+            // Layer 2 (Middle 3x3)
+            .piece-10
+                top: 45px
+                left: 78px
+                z-index: 6
+            .piece-11
+                top: 67.5px
+                left: 39px
+                z-index: 7
+            .piece-12
+                top: 67.5px
+                left: 117px
+                z-index: 7
+            .piece-13
+                top: 90px
+                left: 0px
+                z-index: 8
+            .piece-14
+                top: 90px
+                left: 78px
+                z-index: 8
+            .piece-15
+                top: 90px
+                left: 156px
+                z-index: 8
+            .piece-16
+                top: 112.5px
+                left: 39px
+                z-index: 9
+            .piece-17
+                top: 112.5px
+                left: 117px
+                z-index: 9
+            .piece-18
+                top: 135px
+                left: 78px
+                z-index: 10
+
+            // Layer 3 (Top 3x3)
+            .piece-19
+                top: 0px
+                left: 78px
+                z-index: 11
+            .piece-20
+                top: 22.5px
+                left: 39px
+                z-index: 12
+            .piece-21
+                top: 22.5px
+                left: 117px
+                z-index: 12
+            .piece-22
+                top: 45px
+                left: 0px
+                z-index: 13
+            .piece-23
+                top: 45px
+                left: 78px
+                z-index: 13
+            .piece-24
+                top: 45px
+                left: 156px
+                z-index: 13
+            .piece-25
+                top: 67.5px
+                left: 39px
+                z-index: 14
+            .piece-26
+                top: 67.5px
+                left: 117px
+                z-index: 14
+            .piece-27
+                top: 90px
+                left: 78px
+                z-index: 15
+
+        .flex-box
+            display: flex
+            justify-content: space-between
+            align-items: center
+            max-width: 1080px
+            margin: auto
+
+            position: absolute
+            top: 180%
+            left: 50%
+            transform: translate(-50%,-50%)
+            width: 100%
+            transition: 0.8s ease-in-out
+            &:nth-child(even)
+                flex-direction: row-reverse
+            &.active-in
+                top: 50%
+            &.active-out
+                top: -140%
+            figure
+                width: 328px
+                height: 328px
+                border-radius: 50%
+                line-height: 0
+                overflow: hidden
+                img
+                    height: 100%
+                    width: 100%
+                    object-fit: cover
+            figcaption
+                h4
+                    font-weight: 800
+                    color: $secondary
+                    font-size: 48px
+                    line-height: 1
+                    margin-bottom: 25px
+                p
+                    font-size: 24px
+                    font-weight: 500
+                    color: $text
+                    max-width: 310px
+                    line-height: 1.3
+                    margin-bottom: 20px
+                .btn
+                    width: fit-content
+
+
+
 
 // .school-experience-sec
 //     padding: 50px 0 
@@ -543,321 +854,6 @@
 //             height: 100%
 //             background: linear-gradient(90deg, #A68A71 41.04%, #40352C 50.08%, #A68A71 59.13%)
             
-
-.school-experience-sec
-    padding: 50px 0 
-    background: #E6D9CF
-    .heading
-        margin-bottom: 50px
-        h2
-            max-width: 546px
-            margin: 0 auto 20px
-
-    .bookpage-flip-wrapper
-        position: relative
-        width: 100%
-        max-width: 914px
-        margin: 0 auto
-        padding: 8px 14px 12px
-        border-radius: 12px
-        background: linear-gradient(90deg, #A68A71 41.04%, #40352C 50.08%, #A68A71 59.13%)
-        // box-shadow: 0 25px 60px rgba(50, 35, 20, 0.28), 0 10px 25px rgba(0, 0, 0, 0.12), inset 0 1px 2px rgba(255, 255, 255, 0.2)
-
-    .book-spine-head
-        position: absolute
-        top: -6px
-        left: 50%
-        transform: translateX(-50%)
-        width: 52px
-        height: 18px
-        border-radius: 50% 50% 0 0 / 100% 100% 0 0
-        background: linear-gradient(180deg, #3A2E24 0%, #5C4A3C 45%, #7E6552 100%)
-        box-shadow: 0 -3px 8px rgba(0, 0, 0, 0.35), inset 0 1px 2px rgba(255, 255, 255, 0.15)
-        z-index: 1
-        display: none
-
-    .book-top-page-line
-        position: relative
-        width: 100%
-        height: 10px
-        margin-bottom: 0
-        border-radius: 2px 2px 0 0
-        background: linear-gradient(90deg, #c7c3be 0%, #c7c3be 36%, #aaa7a2 43%, #7d7a78 50%, #aaa7a2 57%, #c7c3be 64%, #c7c3be 100%)
-        border-top: 1px solid rgba(255, 255, 255, 0.45)
-        border-bottom: 1px solid rgba(40, 30, 20, 0.25)
-        box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.4), inset 0 -1px 2px rgba(0, 0, 0, 0.12)
-        z-index: 4
-        overflow: hidden
-
-        &::before
-            content: ""
-            position: absolute
-            inset: 0
-            background: repeating-linear-gradient(to bottom, transparent 0px, transparent 1px, rgba(0, 0, 0, 0.05) 1px, rgba(0, 0, 0, 0.05) 2px)
-            pointer-events: none
-            opacity: 0.5
-
-        &::after
-            content: ""
-            position: absolute
-            top: 0
-            bottom: 0
-            left: 50%
-            transform: translateX(-50%)
-            width: 32px
-            background: radial-gradient(ellipse at center, rgba(30, 20, 10, 0.45) 0%, rgba(30, 20, 10, 0) 75%)
-            pointer-events: none
-
-    // .book-spine-shadow
-    //     position: absolute
-    //     top: 10px
-    //     bottom: 12px
-    //     left: 50%
-    //     transform: translateX(-50%)
-    //     width: 32px
-    //     z-index: 6
-    //     pointer-events: none
-    //     background: linear-gradient(90deg, rgba(30, 20, 12, 0.24) 0%, rgba(15, 10, 5, 0.42) 50%, rgba(30, 20, 12, 0.24) 100%)
-    //     mix-blend-mode: multiply
-
-    .book-stage
-        position: relative
-        width: 100%
-        aspect-ratio: 884 / 476
-        overflow: hidden
-        border-radius: 0 0 3px 3px
-        background: #F8F4EE
-        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15)
-        cursor: grab
-        .school-flip-book,
-        .stf__parent,
-        .stf__wrapper
-            width: 100% !important
-            height: 100% !important
-
-    .book-static-spread
-        display: flex
-        width: 100%
-        height: 100%
-
-        .book-page
-            width: 50%
-            height: 100%
-            flex-shrink: 0
-
-    .book-page
-        position: relative
-        width: 100%
-        height: 100%
-        overflow: hidden
-        background: #F8F4EE
-        box-sizing: border-box
-        user-select: none
-
-    .book-text-page
-        background: radial-gradient(ellipse at 30% 35%, #FFFFFF 0%, #F8F4EE 65%, #ECE4D8 100%)
-
-    .book-page-inner
-        position: relative
-        display: flex
-        flex-direction: column
-        width: 100%
-        height: 100%
-        padding: 26px 30px 0
-        overflow: hidden
-        box-sizing: border-box
-
-    .book-page-number
-        position: absolute
-        top: 24px
-        left: 28px
-        z-index: 3
-        font-size: 15px
-        font-weight: 600
-        line-height: 1
-        color: #193F20
-        letter-spacing: 0.5px
-
-    .book-page-content
-        position: relative
-        z-index: 3
-        margin: 38px auto 0
-        text-align: center
-        max-width: 340px
-        h3
-            margin: 0 0 10px
-            font-size: clamp(22px, 2.5vw, 36px)
-            line-height: 1.15
-            color: #163F1B
-            letter-spacing: -0.3px
-            font-weight: 700
-            text-align: center
-        p
-            margin: 0 auto
-            font-size: clamp(14px, 1.6vw, 24px)
-            font-weight: 400
-            line-height: 1.2
-            color: #163F1B
-            max-width: 270px
-    .book-page-illustration
-        position: absolute
-        bottom: 0
-        left: 0
-        right: 0
-        display: flex
-        justify-content: center
-        align-items: flex-end
-        pointer-events: none
-        padding: 0 16px
-        z-index: 2
-
-        img
-            width: 100%
-            max-width: 380px
-            height: auto
-            max-height: 220px
-            object-fit: contain
-            object-position: bottom center
-            display: block
-            opacity: 0.9
-
-    .book-image-page
-        background: #2A362C
-
-    .book-page-image
-        position: absolute
-        inset: 0
-        width: 100%
-        height: 100%
-        object-fit: cover
-        display: block
-
-    .page-gutter-shadow
-        position: absolute
-        top: 0
-        bottom: 0
-        pointer-events: none
-        z-index: 4
-
-        &.left
-            right: 0
-            width: 50px
-            background: linear-gradient(270deg, rgba(30, 20, 10, 0.25) 0%, rgba(30, 20, 10, 0.08) 45%, rgba(0, 0, 0, 0) 100%)
-
-        &.right
-            left: 0
-            width: 50px
-            background: linear-gradient(90deg, rgba(30, 20, 10, 0.32) 0%, rgba(30, 20, 10, 0.12) 45%, rgba(0, 0, 0, 0) 100%)
-
-    .book-controls
-        display: flex
-        align-items: center
-        justify-content: center
-        margin-top: 24px
-        // display: none
-    .book-navigation
-        display: inline-flex
-        align-items: center
-        gap: 16px
-        padding: 6px 16px
-        border-radius: 30px
-        background: rgba(255, 255, 255, 0.8)
-        backdrop-filter: blur(8px)
-        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06)
-
-    .book-nav-btn
-        display: grid
-        place-items: center
-        width: 36px
-        height: 36px
-        padding: 0
-        border: 1px solid rgba(43, 110, 51, 0.2)
-        border-radius: 50%
-        background: #FFFFFF
-        cursor: pointer
-        transition: all 0.25s ease
-
-        &:hover:not(:disabled)
-            background: $secondary
-            border-color: $secondary
-
-            svg path
-                stroke: #FFFFFF
-
-        &:disabled
-            opacity: 0.35
-            cursor: not-allowed
-
-    .book-counter
-        font-size: 15px
-        font-weight: 600
-        color: #193F20
-        min-width: 48px
-        text-align: center
-
-@media (max-width: 767px)
-    .school-experience-sec
-        padding: 40px 0 50px
-
-        .heading
-            margin-bottom: 25px
-
-        .bookpage-flip-wrapper
-            padding: 5px 8px 8px
-            border-radius: 8px
-
-        .book-top-page-line
-            height: 5px
-
-        .book-stage
-            aspect-ratio: 884 / 476
-
-        .book-page-inner
-            padding: 14px 14px 0
-
-        .book-page-number
-            top: 12px
-            left: 14px
-            font-size: 11px
-
-        .book-page-content
-            margin-top: 14px
-            max-width: 100%
-
-            h3
-                margin-bottom: 4px
-                font-size: clamp(14px, 3.2vw, 20px)
-
-            p
-                font-size: clamp(10px, 2.4vw, 14px)
-
-        .book-page-illustration
-            padding: 0 8px
-
-            img
-                max-height: 110px
-
-        .page-gutter-shadow
-            &.left, &.right
-                width: 25px
-
-        .book-controls
-            margin-top: 16px
-
-        .book-navigation
-            gap: 12px
-            padding: 4px 12px
-
-        .book-nav-btn
-            width: 30px
-            height: 30px
-
-            svg
-                width: 16px
-                height: 16px
-
-        .book-counter
-            font-size: 13px
 
 
 
@@ -1245,3 +1241,319 @@
                     border-radius: 10px
                     background: $secondary
     
+
+
+.school-experience-sec
+    padding: 50px 0 
+    background: #E6D9CF
+    .heading
+        margin-bottom: 50px
+        h2
+            max-width: 546px
+            margin: 0 auto 20px
+
+    .bookpage-flip-wrapper
+        position: relative
+        width: 100%
+        max-width: 914px
+        margin: 0 auto
+        padding: 8px 14px 12px
+        border-radius: 12px
+        background: linear-gradient(90deg, #A68A71 41.04%, #40352C 50.08%, #A68A71 59.13%)
+        // box-shadow: 0 25px 60px rgba(50, 35, 20, 0.28), 0 10px 25px rgba(0, 0, 0, 0.12), inset 0 1px 2px rgba(255, 255, 255, 0.2)
+
+    .book-spine-head
+        position: absolute
+        top: -6px
+        left: 50%
+        transform: translateX(-50%)
+        width: 52px
+        height: 18px
+        border-radius: 50% 50% 0 0 / 100% 100% 0 0
+        background: linear-gradient(180deg, #3A2E24 0%, #5C4A3C 45%, #7E6552 100%)
+        box-shadow: 0 -3px 8px rgba(0, 0, 0, 0.35), inset 0 1px 2px rgba(255, 255, 255, 0.15)
+        z-index: 1
+        display: none
+
+    .book-top-page-line
+        position: relative
+        width: 100%
+        height: 10px
+        margin-bottom: 0
+        border-radius: 2px 2px 0 0
+        background: linear-gradient(90deg, #c7c3be 0%, #c7c3be 36%, #aaa7a2 43%, #7d7a78 50%, #aaa7a2 57%, #c7c3be 64%, #c7c3be 100%)
+        border-top: 1px solid rgba(255, 255, 255, 0.45)
+        border-bottom: 1px solid rgba(40, 30, 20, 0.25)
+        box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.4), inset 0 -1px 2px rgba(0, 0, 0, 0.12)
+        z-index: 4
+        overflow: hidden
+
+        &::before
+            content: ""
+            position: absolute
+            inset: 0
+            background: repeating-linear-gradient(to bottom, transparent 0px, transparent 1px, rgba(0, 0, 0, 0.05) 1px, rgba(0, 0, 0, 0.05) 2px)
+            pointer-events: none
+            opacity: 0.5
+
+        &::after
+            content: ""
+            position: absolute
+            top: 0
+            bottom: 0
+            left: 50%
+            transform: translateX(-50%)
+            width: 32px
+            background: radial-gradient(ellipse at center, rgba(30, 20, 10, 0.45) 0%, rgba(30, 20, 10, 0) 75%)
+            pointer-events: none
+
+    // .book-spine-shadow
+    //     position: absolute
+    //     top: 10px
+    //     bottom: 12px
+    //     left: 50%
+    //     transform: translateX(-50%)
+    //     width: 32px
+    //     z-index: 6
+    //     pointer-events: none
+    //     background: linear-gradient(90deg, rgba(30, 20, 12, 0.24) 0%, rgba(15, 10, 5, 0.42) 50%, rgba(30, 20, 12, 0.24) 100%)
+    //     mix-blend-mode: multiply
+
+    .book-stage
+        position: relative
+        width: 100%
+        aspect-ratio: 884 / 476
+        overflow: hidden
+        border-radius: 0 0 3px 3px
+        background: #F8F4EE
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15)
+        cursor: grab
+        .school-flip-book,
+        .stf__parent,
+        .stf__wrapper
+            width: 100% !important
+            height: 100% !important
+
+    .book-static-spread
+        display: flex
+        width: 100%
+        height: 100%
+
+        .book-page
+            width: 50%
+            height: 100%
+            flex-shrink: 0
+
+    .book-page
+        position: relative
+        width: 100%
+        height: 100%
+        overflow: hidden
+        background: #F8F4EE
+        box-sizing: border-box
+        user-select: none
+
+    .book-text-page
+        background: radial-gradient(ellipse at 30% 35%, #FFFFFF 0%, #F8F4EE 65%, #ECE4D8 100%)
+
+    .book-page-inner
+        position: relative
+        display: flex
+        flex-direction: column
+        width: 100%
+        height: 100%
+        padding: 26px 30px 0
+        overflow: hidden
+        box-sizing: border-box
+
+    .book-page-number
+        position: absolute
+        top: 24px
+        left: 28px
+        z-index: 3
+        font-size: 15px
+        font-weight: 600
+        line-height: 1
+        color: #193F20
+        letter-spacing: 0.5px
+
+    .book-page-content
+        position: relative
+        z-index: 3
+        margin: 38px auto 0
+        text-align: center
+        max-width: 340px
+        h3
+            margin: 0 0 10px
+            font-size: clamp(22px, 2.5vw, 36px)
+            line-height: 1.15
+            color: #163F1B
+            letter-spacing: -0.3px
+            font-weight: 700
+            text-align: center
+        p
+            margin: 0 auto
+            font-size: clamp(14px, 1.6vw, 24px)
+            font-weight: 400
+            line-height: 1.2
+            color: #163F1B
+            max-width: 270px
+    .book-page-illustration
+        position: absolute
+        bottom: 0
+        left: 0
+        right: 0
+        display: flex
+        justify-content: center
+        align-items: flex-end
+        pointer-events: none
+        padding: 0 16px
+        z-index: 2
+
+        img
+            width: 100%
+            max-width: 380px
+            height: auto
+            max-height: 220px
+            object-fit: contain
+            object-position: bottom center
+            display: block
+            opacity: 0.9
+
+    .book-image-page
+        background: #2A362C
+
+    .book-page-image
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        object-fit: cover
+        display: block
+
+    .page-gutter-shadow
+        position: absolute
+        top: 0
+        bottom: 0
+        pointer-events: none
+        z-index: 4
+
+        &.left
+            right: 0
+            width: 50px
+            background: linear-gradient(270deg, rgba(30, 20, 10, 0.25) 0%, rgba(30, 20, 10, 0.08) 45%, rgba(0, 0, 0, 0) 100%)
+
+        &.right
+            left: 0
+            width: 50px
+            background: linear-gradient(90deg, rgba(30, 20, 10, 0.32) 0%, rgba(30, 20, 10, 0.12) 45%, rgba(0, 0, 0, 0) 100%)
+
+    .book-controls
+        display: flex
+        align-items: center
+        justify-content: center
+        margin-top: 24px
+        display: none
+    .book-navigation
+        display: inline-flex
+        align-items: center
+        gap: 16px
+        padding: 6px 16px
+        border-radius: 30px
+        background: rgba(255, 255, 255, 0.8)
+        backdrop-filter: blur(8px)
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06)
+
+    .book-nav-btn
+        display: grid
+        place-items: center
+        width: 36px
+        height: 36px
+        padding: 0
+        border: 1px solid rgba(43, 110, 51, 0.2)
+        border-radius: 50%
+        background: #FFFFFF
+        cursor: pointer
+        transition: all 0.25s ease
+
+        &:hover:not(:disabled)
+            background: $secondary
+            border-color: $secondary
+
+            svg path
+                stroke: #FFFFFF
+
+        &:disabled
+            opacity: 0.35
+            cursor: not-allowed
+
+    .book-counter
+        font-size: 15px
+        font-weight: 600
+        color: #193F20
+        min-width: 48px
+        text-align: center
+
+@media (max-width: 767px)
+    .school-experience-sec
+        padding: 40px 0 50px
+
+        .heading
+            margin-bottom: 25px
+
+        .bookpage-flip-wrapper
+            padding: 5px 8px 8px
+            border-radius: 8px
+
+        .book-top-page-line
+            height: 5px
+
+        .book-stage
+            aspect-ratio: 884 / 476
+
+        .book-page-inner
+            padding: 14px 14px 0
+
+        .book-page-number
+            top: 12px
+            left: 14px
+            font-size: 11px
+
+        .book-page-content
+            margin-top: 14px
+            max-width: 100%
+
+            h3
+                margin-bottom: 4px
+                font-size: clamp(14px, 3.2vw, 20px)
+
+            p
+                font-size: clamp(10px, 2.4vw, 14px)
+
+        .book-page-illustration
+            padding: 0 8px
+
+            img
+                max-height: 110px
+
+        .page-gutter-shadow
+            &.left, &.right
+                width: 25px
+
+        .book-controls
+            margin-top: 16px
+
+        .book-navigation
+            gap: 12px
+            padding: 4px 12px
+
+        .book-nav-btn
+            width: 30px
+            height: 30px
+
+            svg
+                width: 16px
+                height: 16px
+
+        .book-counter
+            font-size: 13px
