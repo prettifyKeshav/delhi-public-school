@@ -32,7 +32,7 @@ const JoiningUs = () => {
 
     return (
         <section>
-            <div className="joining-us">
+            <div className="joining-us" id="Joining_Us">
                 <div className="container">
                     <div className="heading">
                         <h2>Interested in Joining Us?</h2>

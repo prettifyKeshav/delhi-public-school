@@ -13,7 +13,7 @@ const WeAreInterested = () => {
                             </figure>
                             <figcaption>
                                 <h3>We are interested not only in what you have taught, but also in what you believe children should experience when they learn</h3>
-                                <CustomButton urlLink="#Current_Openings" text="Apply" className="btn primary-btn" />
+                                <CustomButton urlLink="#Joining_Us" text="Apply" className="btn primary-btn" />
                             </figcaption>
                         </div>
                     </div>

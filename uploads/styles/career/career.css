@@ -11,7 +11,7 @@
     left: 100%;
   }
 }
-#Current_Openings {
+#Current_Openings, #Joining_Us {
   scroll-margin-top: var(--headerheight);
 }
 

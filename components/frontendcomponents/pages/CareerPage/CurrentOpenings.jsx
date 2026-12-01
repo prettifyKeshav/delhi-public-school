@@ -95,7 +95,18 @@ const CurrentOpenings = () => {
                                         </div>
 
                                         <div className="opening-actions">
-                                            <CustomButton urlLink="#contentForm" text="Apply Now" className="btn primary-btn" onClick={(e) => e.stopPropagation()} />
+                                            <div
+                                                onClick={(e) => {
+                                                    e.stopPropagation();
+                                                    e.preventDefault();
+                                                    const target = document.getElementById("Joining_Us");
+                                                    if (target) {
+                                                        target.scrollIntoView({ behavior: "smooth", block: "start" });
+                                                    }
+                                                }}
+                                            >
+                                                <CustomButton urlLink="#Joining_Us" text="Apply Now" className="btn primary-btn" />
+                                            </div>
 
                                             <span className="chevron-icon" aria-hidden="true">
                                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

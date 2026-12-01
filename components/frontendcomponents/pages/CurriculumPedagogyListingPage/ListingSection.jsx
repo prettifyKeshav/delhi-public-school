@@ -7,6 +7,8 @@ import { Swiper, SwiperSlide } from 'swiper/react'
 import { Autoplay } from 'swiper/modules'
 
 import 'swiper/css'
+import '@fancyapps/ui/dist/fancybox/fancybox.css'
+import { Fancybox } from '@fancyapps/ui'
 import listingData from './listingData.json'
 
 const ListingSection = () => {
@@ -15,6 +17,19 @@ const ListingSection = () => {
     useEffect(() => {
         setIsMounted(true);
     }, []);
+
+    const handleViewGallery = (slides = []) => {
+        const galleryItems = slides
+            .filter((item) => item.imgSrc?.src)
+            .map((item) => ({
+                src: item.imgSrc.src,
+                caption: item.title || "",
+            }));
+
+        if (galleryItems.length > 0) {
+            Fancybox.show(galleryItems);
+        }
+    };
 
     return (
         <div className="curriculum-listing-container">
@@ -83,8 +98,16 @@ const ListingSection = () => {
                                     {section.buttons?.map((btn, index) => (
                                         <Link
                                             key={index}
-                                            href={btn.href}
+                                            href={btn.label === "View Gallery" ? "#" : btn.href}
                                             className={btn.className}
+                                            onClick={
+                                                btn.label === "View Gallery"
+                                                    ? (e) => {
+                                                          e.preventDefault();
+                                                          handleViewGallery(section.slides);
+                                                      }
+                                                    : undefined
+                                            }
                                         >
                                             <span>{btn.label}</span>
                                         </Link>

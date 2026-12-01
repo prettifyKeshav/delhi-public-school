@@ -43,7 +43,7 @@
   font-size: clamp(58px, 13.5vw, 180px);
   text-align: center;
   line-height: 0.9;
-  color: rgba(43, 110, 51, 0.2);
+  color: var(--secondary);
   margin: 0;
 }
 .leadership-sec .information-popup {
@@ -321,7 +321,7 @@
 .leadership-sec .information-popup .popup-content h2 {
   font-weight: 700;
   font-size: 32px;
-  color: $secondary;
+  color: var(--secondary);
   margin: 0 0 8px;
 }
 .leadership-sec .information-popup .popup-content h4 {

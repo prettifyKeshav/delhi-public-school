@@ -6,7 +6,7 @@ import { useModalStore } from "@/store/modelStore";
 import CustomButton from "../../atoms/CustomButton";
 
 const NAV_ITEMS = [
-    { label: "About DPS", href: "/our-story" },
+    { label: "About DPS", href: "/about-us" },
     { label: "Admissions", href: "/admissions" },
     { label: "Facilities", href: "/facilities" },
     { label: "Life @ DPS SPR", href: "/life-at-dps-spr" },

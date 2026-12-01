@@ -548,7 +548,7 @@
   }
 }
 .vision-mission-values .heading h2 {
-  color: $secondary;
+  color: var(--secondary);
 }
 .vision-mission-values .radar-cards-wrapper {
   display: flex;
@@ -906,8 +906,8 @@
   transition: all 0.25s ease;
 }
 .school-experience-sec .book-nav-btn:hover:not(:disabled) {
-  background$secondary;
-  border-color: $secondary;
+  background: var(--secondary);
+  border-color: var(--secondary);
 }
 .school-experience-sec .book-nav-btn:hover:not(:disabled) svg path {
   stroke: #FFFFFF;
@@ -1141,7 +1141,7 @@
   margin-bottom: 70px;
 }
 .create-consume-sec .heading h2 {
-  color: $secondary;
+  color: var(--secondary);
   max-width: 400px;
   margin: auto;
   line-height: 1;
@@ -1210,7 +1210,7 @@
   }
 }
 .why-choose-sec .heading h2 {
-  color: $secondary;
+  color: var(--secondary);
   margin: 0;
 }
 @media only screen and (max-width: 767px) {
@@ -1357,7 +1357,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: $secondary;
+  color: var(--secondary);
   transition: transform 0.25s ease, opacity 0.25s ease;
 }
 .why-choose-sec .swiper-wrapper-parent .why-choose-nav-btn svg {
@@ -1366,7 +1366,7 @@
   height: 28px;
 }
 .why-choose-sec .swiper-wrapper-parent .why-choose-nav-btn svg path {
-  stroke$secondary;
+  stroke: var(--secondary);
   stroke-width: 2.5;
 }
 .why-choose-sec .swiper-wrapper-parent .why-choose-nav-btn:hover {
@@ -1403,5 +1403,5 @@
   width: 24px;
   height: 7px;
   border-radius: 10px;
-  background$secondary;
+  background: var(--secondary);
 }/*# sourceMappingURL=about.css.map */
