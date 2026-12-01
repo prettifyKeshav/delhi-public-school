@@ -15,36 +15,42 @@ const chooseUsCards = [
         id: 1,
         badge: "STUDENT-CENTRED",
         title: "Every Child Is Known",
+        desc: "We don't reserve attention for the top of the class. Every child is known, valued, challenged, and supported — nurtured to become the best version of themselves.",
         image: "/assets/images/about/why-choose-us/why-choose-img1.png",
     },
     {
         id: 2,
         badge: "MULTI-SPORT ARENA",
         title: "Excellence in Sports",
+        desc: "Our world-class sports facilities including professional courts, football fields, and indoor arenas foster teamwork, resilience, and physical wellbeing. We champion holistic growth.",
         image: "/assets/images/about/why-choose-us/why-choose-img2.png",
     },
     {
         id: 3,
         badge: "STUDENT-CENTRED",
         title: "Future-Ready Learning",
+        desc: "Classrooms extend into gardens, labs, stages, and studios. Children build, create, experiment, and perform — because meaningful learning stays long after exams are forgotten.",
         image: "/assets/images/about/why-choose-us/why-choose-img1.png",
     },
     {
         id: 4,
         badge: "MULTI-SPORT ARENA",
         title: "Holistic Development",
+        desc: "We believe in nurturing the whole child — academically, socially, emotionally, and physically. Our programs are designed to foster well-rounded individuals.",
         image: "/assets/images/about/why-choose-us/why-choose-img2.png",
     },
     {
         id: 5,
         badge: "STUDENT-CENTRED",
         title: "Nurturing Wellbeing",
+        desc: "We prioritize the mental and emotional wellbeing of our students, providing support systems and resources to help them thrive in a balanced and healthy environment.",
         image: "/assets/images/about/why-choose-us/why-choose-img1.png",
     },
     {
         id: 6,
         badge: "MULTI-SPORT ARENA",
         title: "World-Class Infrastructure",
+        desc: "Our state-of-the-art facilities provide an inspiring environment for learning, creativity, and innovation. From modern classrooms to advanced laboratories, we ensure students have the best resources.",
         image: "/assets/images/about/why-choose-us/why-choose-img2.png",
     },
 ];
@@ -153,9 +159,10 @@ const WhyChooseUs = () => {
 
                                         <div className="card-overlay" />
 
-                                        <h3 className="card-title">
-                                            {item.title}
-                                        </h3>
+                                        <figcaption>
+                                            <h3>{item.title}</h3>
+                                            <p>{item.desc}</p>
+                                        </figcaption>
                                     </div>
                                 </SwiperSlide>
                             ))}
