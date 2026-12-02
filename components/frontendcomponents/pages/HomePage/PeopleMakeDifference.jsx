@@ -180,7 +180,7 @@ const PeopleMakeDifference = () => {
                         </svg>
                     </button>
 
-                    <CustomButton urlLink="/our-people" text="Meet Our People" className="primary-btn"  />
+                    <CustomButton urlLink="/our-people" text="Meet Our People" className=" green-btn"  />
                 </div>
             </div>
         </section>

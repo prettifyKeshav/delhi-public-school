@@ -91,7 +91,7 @@ const Header = ({ forceFixed, className = "" }) => {
                                 href="https://wa.me/919999999999"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="header-action-item whatsapp-item"
+                                className="header-action-item mob-hide"
                                 title="Chat on WhatsApp"
                             >
                                 <span className="action-icon whatsapp-icon">
@@ -115,7 +115,7 @@ const Header = ({ forceFixed, className = "" }) => {
 
                             <Link
                                 href="/virtual-tour"
-                                className="header-action-item virtual-tour-item"
+                                className="header-action-item mob-hide"
                                 title="Virtual Tour"
                             >
                                 <span className="action-icon virtual-tour-icon">
@@ -133,7 +133,7 @@ const Header = ({ forceFixed, className = "" }) => {
                                 <span className="action-text">Virtual Tour</span>
                             </Link>
 
-                            <CustomButton urlLink="/admission-form" text="Admission Enquiry" className="primary-btn" />
+                            <CustomButton urlLink="/admission-form" text="Admission Enquiry" className="primary-btn mob-hide" />
 
                             <button
                                 type="button"

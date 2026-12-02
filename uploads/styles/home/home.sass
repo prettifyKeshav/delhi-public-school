@@ -6,9 +6,21 @@
         padding-top: 80px
         justify-content: space-between
         align-items: center
+        @include media(768)
+            flex-direction: column
+            padding-top: 90px
+            gap: 30px
+        @include media(540)
+            padding-top: 40px
+            gap: 30px
         figcaption
             height: fit-content
             margin: 0 0 110px 50px
+            @include media(1024)
+                margin: 0 0 20px 50px
+            @include media(768)
+                margin: 0
+                text-align: center
             h2
                 color: #FCB615
                 font-weight: 600
@@ -16,6 +28,14 @@
                 line-height: 1
                 margin-top: 10px
                 margin-bottom: 20px
+                @include media(1024)
+                    font-size: 28px
+                    margin-bottom: 10px
+                @include media(768)
+                    font-size: 40px
+                    margin-bottom: 10px
+                @include media(540)
+                    font-size: 24px
             h1
                 max-width: 520px
                 color: $secondary
@@ -23,14 +43,34 @@
                 font-weight: 800
                 font-size: 48px
                 margin-bottom: 70px
+                @include media(1024)
+                    margin-bottom: 30px
+                    font-size: 38px
+                    max-width: 420px
+                @include media(768)
+                    font-size: 48px
+                    max-width: 70%
+                    margin: 0 auto 30px
+                @include media(540)
+                    font-size: 26px
+                    max-width: 290px
+                    line-height: 1.2
+
             .btn-flex
                 display: flex
                 align-items: center
                 gap: 15px
+                @include media(768)
+                    justify-content: center
+                @include media(540)
+                    flex-direction: column
+                    gap: 10px
 
         figure
             flex: 0 1 58%
             line-height: 0
+            @include media(1024)
+                flex: 0 1 50%
             video
                 height: 100%
                 width: 100%
@@ -42,22 +82,28 @@
     overflow: hidden
     @include media(768)
         padding: 60px 0 70px
+    @include media(540)
+        padding: 40px 0
     .joy-swiper-wrapper
         position: relative
         width: 100%
         padding: 50px 0 0 0
+        @include media(540)
+            padding: 30px 0 0 0
         .swiper
             overflow: hidden
             padding: 4px 0
+    .heading
+        p
+            max-width: 300px
     .joy-card
         border-radius: 10px
         overflow: hidden
         position: relative
         height: 300px
-        cursor: pointer
         transition: transform 0.4s ease, box-shadow 0.4s ease
         @include media(1200)
-            height: 340px
+            height: 250px
         @include media(768)
             height: 300px
         @include media(540)
@@ -101,8 +147,8 @@
         justify-content: center
         gap: 22px
         margin-top: 45px
-        @include media(540)
-            margin-top: 30px
+        @include media(768)
+            margin-top: 25px
             gap: 16px
     .joy-arrow-btn
         width: 40px
@@ -118,6 +164,9 @@
         transition: all 0.3s ease
         outline: none
         flex-shrink: 0
+        @include media(540)
+            width: 30px
+            height: 30px
         svg
             display: block
             transition: stroke 0.3s ease
@@ -164,6 +213,11 @@
     background: white
     height: calc( 100vh - var(--headerheight)  )
     overflow: hidden
+    @include media(768)
+        height: calc(70vh - var(--headerheight))
+    .swiper
+        height: 100%
+        width: 100%
     .video-wrapper .swiper-slide 
         opacity: 0
         transition: opacity 900ms ease-in-out
@@ -194,6 +248,9 @@
         max-width: 70%
         margin: auto
         z-index: 3
+        @include media(768)
+            max-width: 90%
+            bottom: 27%
         .primary-btn
             width: fit-content
             position: absolute
@@ -201,6 +258,8 @@
             bottom: -36%
             transform: translateX(-50%)
             z-index: 2
+            @include media(540)
+                bottom: -20%
 
     .why-dps-slide
         position: relative
@@ -211,14 +270,12 @@
         align-items: center
         justify-content: center
         text-align: center
-        @include media(1200)
-            height: 580px
-        @include media(991)
-            height: 520px
+        @include media(1024)
+            height: 230px
         @include media(768)
-            height: 480px
+            height: 200px
         @include media(540)
-            height: 440px
+            height: 170px
     .why-dps-content
         position: relative
         z-index: 2
@@ -230,6 +287,12 @@
         text-align: center
         @include media(768)
             padding: 0 20px
+            gap: 10px
+        @include  media(540)
+            max-width: 100%
+            padding: 0
+            gap: 0
+
 
     .why-dps-subtitle
         color: #FFFFFF
@@ -257,6 +320,7 @@
             margin-bottom: 14px
         @include media(540)
             font-size: 34px
+            line-height: 1
 
     .why-dps-desc
         color: $white
@@ -268,8 +332,10 @@
         @include media(768)
             font-size: 15px
             margin-bottom: 24px
+            max-width: 70%
         @include media(540)
-            font-size: 14px
+            font-size: 12px
+            line-height: 1.4
 
     .why-dps-nav-btn
         position: absolute
@@ -292,14 +358,24 @@
         @include media(768)
             width: 42px
             height: 42px
+        @include media(540)
+            width: 32px
+            height: 32px
+            svg
+                width: 20px
+                height: 20px
         &.prev
             left: 35px
             @include media(768)
                 left: 15px
+            @include media(540)
+                left: 0
         &.next
             right: 35px
             @include media(768)
                 right: 15px
+            @include media(540)
+                right: 0
         &:hover
             background: rgba(255, 255, 255, 0.95)
             border-color: #FFFFFF
@@ -317,6 +393,8 @@
         justify-content: center
         gap: 6px
         width: 100%
+        @include media(540)
+            bottom: -90px !important
         .swiper-pagination-bullet
             width: 8px
             height: 8px
@@ -328,7 +406,6 @@
             cursor: pointer
             display: inline-block
             position: relative
-
             &.swiper-pagination-bullet-active
                 width: 30px
                 height: 30px
@@ -349,6 +426,8 @@
     padding: 50px 0
     background: #FEFBEF
     position: relative
+    @include media(540)
+        padding: 50px 0 40px 0  
     &::before
         content: ""
         position: absolute
@@ -360,24 +439,52 @@
         transform: translateX(-50%)
         background: url(/assets/images/home/aroma-pathway-bg.png) no-repeat center center / cover
         z-index: 0
+        @include media(1024)
+            max-width: 650px
+            min-height: 334px
+        @include media(540)
+            max-width: 290px
+            min-height: 125px
     .heading
         max-width: 300px
         margin: auto
         h2
             line-height: 1
+    @keyframes aarohanRotate
+        0%
+            transform: rotate(0deg)
+        100%
+            transform: rotate(360deg)
     figure
         margin: 50px auto 0
-        width: 460px
+        max-width: 460px
         line-height: 0
         position: relative
         z-index: 1
-        img
+        @include media(1024)
+            max-width: 350px
+        @include media(540)
+            margin: 30px auto 0
+            max-width: 70%
+        .wrapper
             height: 100%
             width: 100%
             object-fit: contain
+            animation: aarohanRotate 18s linear infinite
+            cursor: grab
+        .child
+            position: absolute
+            width: 83%
+            height: 83%
+            top: 50%
+            left: 50%
+            transform: translate(-50%,-50%)
+            object-fit: contain
 
 .people-make-difference
-    padding: 70px 0 0 0 
+    padding: 70px 0 0 0
+    @include media(540)
+        padding: 50px 0 0 0 
     .heading
         h2
             max-width: 560px
@@ -385,6 +492,8 @@
             line-height: 1.15
         p
             max-width: 100%
+            @include media(540)
+                max-width: 270px
     figure.people-hero-image
         width: 100%
         max-width: 540px
@@ -394,7 +503,7 @@
             height: auto
             width: 100%
             object-fit: contain
-    .primary-btn
+    .green-btn
         background: #163F1B
         width: fit-content
         position: absolute
@@ -495,6 +604,9 @@
             transition: all 0.3s ease
             outline: none
             color: #163F1B
+            @include media(540)
+                width: 30px
+                height: 30px
             svg
                 display: block
                 transition: stroke 0.25s ease
@@ -581,8 +693,18 @@
             &.active-in
                 h3
                     left: 50%
+                    @include media(1024)
+                        left: 40%
+                    @include media(768)
+                        left: 50%
+                        top: 45%
                 img
                     top: 60%
+                    @include media(1024)
+                        left: 40%
+                    @include media(768)
+                        left: 50%
+                        top: 45%
                 .content-wrapper
                     .content
                         transform: translateY(0%)
@@ -607,6 +729,10 @@
                 left: 150%
                 transform: translate(-50%,-50%)
                 transition: 1s ease-in-out
+                @include media(768)
+                    font-size: 14vw
+                @include media(540)
+                    font-size: 15vw
             img
                 position: absolute
                 width: 100%
@@ -619,6 +745,10 @@
                 transform: translate(-50%,-50%)
                 object-fit: contain
                 transition: 1s ease-in-out
+                @include media(768)
+                    max-width: 90vw
+                    max-height: 50vh
+                    left: 50%
             &.col2
                 h3
                     color: #FCB615
@@ -639,10 +769,22 @@
                 transform: translate(-50%,-50%)
                 pointer-events: auto
                 overflow: hidden
+                @include media(1024)
+                    top: unset
+                    left: 50%
+                    overflow: hidden
+                    transform: translateX(-50%)
+                    bottom: 10%
+                @include media(540)
+                    max-width: 100%
+                    bottom: 13%
                 .content
                     width: 100%
                     transform: translateY(135%)
                     transition: 1s ease-in-out
+                    @include media(540)
+                        max-width: 89%
+                        margin: auto
                     ul
                         display: grid
                         grid-template-columns: repeat(2,1fr)
@@ -654,6 +796,8 @@
                             margin-bottom: 0px
                             position: relative
                             padding-left: 30px
+                            @include media(540)
+                                font-size: 14px
                             &::before
                                 content: ""
                                 position: absolute
@@ -667,24 +811,26 @@
                     .btn
                         width: fit-content
                         margin-top: 20px
+                        @include media(768)
+                            margin: 20px auto 0
 
-    @media (max-width: 1200px)
-        .col-wrapper
-            .col
-                h3
-                    font-size: 100px
-                img
-                    max-width: 80vw
-                    max-height: 60vh
-    @media (max-width: 768px)
-        .col-wrapper
-            .col
-                h3
-                    font-size: 52px
-                img
-                    max-width: 90vw
-                    max-height: 50vh
-                    left: 50%
+    // @media (max-width: 1200px)
+    //     .col-wrapper
+    //         .col
+    //             h3
+    //                 font-size: 100px
+    //             img
+    //                 max-width: 80vw
+    //                 max-height: 60vh
+    // @media (max-width: 768px)
+    //     .col-wrapper
+    //         .col
+    //             h3
+    //                 font-size: 52px
+    //             img
+    //                 max-width: 90vw
+    //                 max-height: 50vh
+    //                 left: 50%
 
 
 
@@ -723,6 +869,8 @@
     .primary-btn
         width: fit-content
         margin: 40px auto 0
+        @include media(540)
+            margin: 20px auto 0
     .flip-card
         background-color: transparent 
         width: 100%

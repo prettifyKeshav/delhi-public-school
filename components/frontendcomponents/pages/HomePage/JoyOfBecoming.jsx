@@ -106,7 +106,7 @@ const JoyOfBecoming = () => {
                             },
                             1024: {
                                 slidesPerView: 3,
-                                spaceBetween: 28,
+                                spaceBetween: 20,
                             },
                         }}
                     >

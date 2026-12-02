@@ -4,6 +4,7 @@ import "@/uploads/styles/header/header.css";
 import CustomButton from "../atoms/CustomButton";
 import VideoPop from "./Modal/VideoPop";
 import Overlay from "../atoms/Overlay";
+import FooterStrip from "../atoms/FooterStrip";
 
 const Footer = () => {
     return (
@@ -222,23 +223,24 @@ const Footer = () => {
                     <div className="flex-box">
                         <p>© DPS SPR. All rights reserved.</p>
 
-                        <span>Made by passion</span>
+                        <span>Made by passion
 
-                        <Link
-                            href="https://www.prettifycreative.com/"
-                            className="prettify"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <figure>
-                                <Image
-                                    src="/assets/icon/prettify-light.svg"
-                                    width={57}
-                                    height={21}
-                                    alt="Prettify Creative"
-                                />
-                            </figure>
-                        </Link>
+                            <Link
+                                href="https://www.prettifycreative.com/"
+                                className="prettify"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                <figure>
+                                    <Image
+                                        src="/assets/icon/prettify-light.svg"
+                                        width={57}
+                                        height={21}
+                                        alt="Prettify Creative"
+                                    />
+                                </figure>
+                            </Link>
+                        </span>
                     </div>
 
                     <ul>
@@ -260,6 +262,7 @@ const Footer = () => {
             </footer>
             <Overlay />
             <VideoPop />
+            <FooterStrip />
         </>
     );
 };

@@ -47,6 +47,10 @@ const LearningJourney = () => {
 
             const setWrapperFlexActive = (isFlexActive) => {
                 if (!wrapper) return;
+                if (window.innerWidth <= 1024) {
+                    wrapper.classList.remove("flex-active");
+                    return;
+                }
                 if (isFlexActive) {
                     wrapper.classList.add("flex-active");
                 } else {

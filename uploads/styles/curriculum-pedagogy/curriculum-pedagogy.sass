@@ -79,7 +79,6 @@
         align-items: flex-start
         justify-content: center
         gap: 0
-
         .hand-item
             width: clamp(65px, 7vw, 100px)
             height: clamp(115px, 12vw, 175px)
@@ -157,35 +156,6 @@
             transform: translateY(-50%) rotate(180deg)
             writing-mode: vertical-rl
 
-@media (max-width: 991px)
-    .curriculum-pedagogy-banner
-        min-height: 540px
-        .banner-center-heading h1
-            font-size: clamp(28px, 4vw, 42px)
-@media (max-width: 767px)
-    .curriculum-pedagogy-banner
-        min-height: 480px
-        .banner-center-heading h1
-            font-size: clamp(24px, 5.5vw, 34px)
-        .dimension-top .hand-item,
-        .dimension-bottom .hand-item
-            width: clamp(48px, 12vw, 68px)
-            height: clamp(80px, 18vw, 115px)
-        .dimension-top .top-name-wrap
-            bottom: clamp(20px, 3.5vh, 32px)
-        .dimension-bottom .bottom-name-wrap
-            top: clamp(20px, 3.5vh, 32px)
-        .dimension-left .hand-item,
-        .dimension-right .hand-item
-            width: clamp(80px, 18vw, 115px)
-            height: clamp(48px, 12vw, 68px)
-            img
-                width: clamp(48px, 12vw, 68px)
-                height: clamp(80px, 18vw, 115px)
-        .dimension-left .left-name-wrap
-            right: clamp(18px, 3.5vw, 28px)
-        .dimension-right .right-name-wrap
-            left: clamp(18px, 3.5vw, 28px)
 
 .curriculum-listing-container
     position: relative
@@ -370,6 +340,7 @@
                     font-size:  16px
                     color: $white
                     margin-bottom: 40px
+                    max-width: 400px
                     color: #FFFFFFCC
         .btn-flex
             display: flex

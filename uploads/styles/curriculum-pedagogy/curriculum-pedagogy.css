@@ -187,49 +187,6 @@
   writing-mode: vertical-rl;
 }
 
-@media (max-width: 991px) {
-  .curriculum-pedagogy-banner {
-    min-height: 540px;
-  }
-  .curriculum-pedagogy-banner .banner-center-heading h1 {
-    font-size: clamp(28px, 4vw, 42px);
-  }
-}
-@media (max-width: 767px) {
-  .curriculum-pedagogy-banner {
-    min-height: 480px;
-  }
-  .curriculum-pedagogy-banner .banner-center-heading h1 {
-    font-size: clamp(24px, 5.5vw, 34px);
-  }
-  .curriculum-pedagogy-banner .dimension-top .hand-item,
-  .curriculum-pedagogy-banner .dimension-bottom .hand-item {
-    width: clamp(48px, 12vw, 68px);
-    height: clamp(80px, 18vw, 115px);
-  }
-  .curriculum-pedagogy-banner .dimension-top .top-name-wrap {
-    bottom: clamp(20px, 3.5vh, 32px);
-  }
-  .curriculum-pedagogy-banner .dimension-bottom .bottom-name-wrap {
-    top: clamp(20px, 3.5vh, 32px);
-  }
-  .curriculum-pedagogy-banner .dimension-left .hand-item,
-  .curriculum-pedagogy-banner .dimension-right .hand-item {
-    width: clamp(80px, 18vw, 115px);
-    height: clamp(48px, 12vw, 68px);
-  }
-  .curriculum-pedagogy-banner .dimension-left .hand-item img,
-  .curriculum-pedagogy-banner .dimension-right .hand-item img {
-    width: clamp(48px, 12vw, 68px);
-    height: clamp(80px, 18vw, 115px);
-  }
-  .curriculum-pedagogy-banner .dimension-left .left-name-wrap {
-    right: clamp(18px, 3.5vw, 28px);
-  }
-  .curriculum-pedagogy-banner .dimension-right .right-name-wrap {
-    left: clamp(18px, 3.5vw, 28px);
-  }
-}
 .curriculum-listing-container {
   position: relative;
   width: 100%;
@@ -426,6 +383,7 @@
   font-size: 16px;
   color: var(--white);
   margin-bottom: 40px;
+  max-width: 400px;
   color: rgba(255, 255, 255, 0.8);
 }
 .listing-wrapper .flex-box .btn-flex {
