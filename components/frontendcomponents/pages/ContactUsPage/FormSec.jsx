@@ -32,8 +32,8 @@ const FormSec = () => {
     return (
         <>
             <section>
-                <div className="container">
-                    <div className="form-sec">
+                <div className="form-sec">
+                    <div className="container">
                         <div className="heading">
                             <h2>Your Next Chapter Starts Here</h2>
                         </div>

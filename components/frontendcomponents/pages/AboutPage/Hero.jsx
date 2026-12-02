@@ -16,7 +16,7 @@ const Hero = () => {
         <>
             <section>
                 <div className="about-banner">
-                    <div className="container">
+                    <div className="container-fluid">
                         <div className="flex-box">
                             <figcaption>
                                 <h1>

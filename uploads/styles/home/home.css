@@ -1023,10 +1023,10 @@
   transform: translateX(-50%);
 }
 .learning-journey-sec .flip-card .flip-card-back .white-btn:hover span {
-  color: var(--white);
+  color: var(--black);
 }
 .learning-journey-sec .flip-card .flip-card-back .white-btn:hover svg path {
-  fill: var(--white);
+  fill: var(--black);
 }
 .learning-journey-sec .flip-card .flip-card-back .white-btn span {
   color: var(--black);
