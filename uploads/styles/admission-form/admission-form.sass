@@ -4,24 +4,46 @@
     padding: 80px 0
     background: #BAB1CC
     margin-top: var(--headerheight)
+    @include media(540)
+        padding: 40px 0
     .flex-box
         display: flex
         justify-content: space-between
         gap: 100px
+        @include media(768)
+            flex-direction: column
+            gap: 30px
+            max-width: 90%
+            margin: auto
+        @include media(540)
+            gap: 10px
+            max-width: 100%
         .col
             position: sticky
             top: calc( var(--headerheight) + 30px  )
             height: fit-content
+            @include media(768)
+                position: unset
             h1
                 line-height: 1.1
                 font-size: 48px
                 font-weight: 800
                 color: white
                 margin-bottom: 20px
+                @include media(1024)
+                    font-size: 38px
+                @include media(768)
+                    font-size: 48px
+                @include media(540)
+                    font-size: 28px
             figure
                 width: 406px
-                height: 582px
+                height: fit-content
                 line-height: 0
+                @include media(1024)
+                    width: 255px
+                @include media(768)
+                    display: none
                 img
                     height: 100%
                     width: 100%
@@ -40,12 +62,19 @@
                 height: 145px
                 background: url("/assets/images/yellow-tap.png") no-repeat top left
                 background-size: contain
+                @include media(540)
+                    width: 55px
+                    height: 55px
+                    top: -13px
+                    left: -18px
             figcaption
                 background: white
                 border-radius: 10px
                 position: relative
                 overflow: hidden
                 padding: 40px 40px 60px 40px
+                @include media(540)
+                    padding: 40px 20px 60px
                 &::before
                     content: ""
                     position: absolute
@@ -73,6 +102,8 @@
                             --item: 2
                             --gaplr: 40px
                             --gaptb: 40px
+                            @include media(540)
+                                --item: 1
                     .submit-btn
                         button
                             margin: auto

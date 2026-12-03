@@ -156,7 +156,7 @@ const IdentifyCoachCompeteNurture = () => {
                         }}
                         breakpoints={{
                             0: {
-                                slidesPerView: 1.5,
+                                slidesPerView: 1.3,
                                 spaceBetween: 40,
                             },
                             540: {
@@ -169,6 +169,10 @@ const IdentifyCoachCompeteNurture = () => {
                             },
                             1100: {
                                 slidesPerView: 4.2,
+                                spaceBetween: 40,
+                            },
+                            1500: {
+                                slidesPerView: 5.7,
                                 spaceBetween: 40,
                             },
                         }}

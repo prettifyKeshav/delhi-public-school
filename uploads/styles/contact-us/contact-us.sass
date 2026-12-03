@@ -6,9 +6,20 @@
         padding-top: 40px
         justify-content: space-between
         align-items: center
+        @include media(768)
+            padding-top: 60px
+        @include media(540)
+            flex-direction: column
+            gap: 10px   
         figcaption
             height: fit-content
             margin: 0 0 110px 50px
+            @include media(768)
+                width: fit-content
+                margin: 0 0 35px 30px
+            @include media(540)
+                margin: 0
+                max-width: 85%
             h1
                 max-width: 408px
                 color: $secondary
@@ -16,8 +27,20 @@
                 font-weight: 800
                 font-size: 48px
                 margin-bottom: 20px
+                @include media(768)
+                    font-size: 38px
+                    line-height: 1.2
+                    max-width: 80%
+                @include media(540)
+                    font-size: 28px
+                    text-align: center
+                    margin: 0 auto 10px
             p
                 max-width: 456px
+                @include media(768)
+                    max-width: 360px
+                @include media(540)
+                    text-align: center
         figure
             flex: 0 1 50%
             line-height: 0
@@ -29,32 +52,38 @@
 .details-sec
     padding: 60px 0
     background: #436243
-
     .details-grid
         display: grid
         grid-template-columns: repeat(3, 1fr)
-
+        @include media(768)
+            grid-template-columns: repeat(1, 1fr)
+            gap: 40px
+            max-width: 41%
+            margin: auto
+        @include media(540)
+            max-width: 100%
     .detail-col
         padding: 10px 48px
         display: flex
         flex-direction: column
-
         &:first-child
             padding-left: 0
-
         &:last-child
             padding-right: 0
-
         &:not(:last-child)
             border-right: 1px solid rgba(255, 255, 255, 0.18)
-
+        @include media(768)
+            padding: 0
+            &:not(:last-child)
+                border-right: none
         h3
             color: #FFFFFF
             line-height: 1.2
             margin-bottom: 30px
             font-weight: 600
             font-size: 24px
-
+            @include media(540)
+                margin-bottom: 10px
     .contact-item
         display: flex
         align-items: center
@@ -114,173 +143,7 @@
 
             svg
                 transform: translateX(4px)
-
-// @media (max-width: 991px)
-//     .details-sec
-//         padding: 45px 0
-
-//         .detail-col
-//             padding: 10px 25px
-
-//             h3
-//                 font-size: 20px
-//                 margin-bottom: 22px
-
-//         .icon-wrap
-//             width: 42px
-//             height: 42px
-
-// @media (max-width: 767px)
-//     .details-sec
-//         padding: 40px 0
-
-//         .details-grid
-//             grid-template-columns: 1fr
-//             gap: 0
-
-//         .detail-col
-//             padding: 24px 0
-//             border-right: none !important
-
-//             &:first-child
-//                 padding-top: 0
-
-//             &:last-child
-//                 padding-bottom: 0
-
-//             &:not(:last-child)
-//                 border-bottom: 1px solid rgba(255, 255, 255, 0.18)
-
-//             h3
-//                 margin-bottom: 18px
-
-//         .action-link
-//             margin-top: 20px
-
-
-//     .details-grid
-//         display: grid
-//         grid-template-columns: repeat(3, 1fr)
-
-//     .detail-col
-//         padding: 10px 48px
-//         display: flex
-//         flex-direction: column
-
-//         &:first-child
-//             padding-left: 0
-
-//         &:last-child
-//             padding-right: 0
-
-//         &:not(:last-child)
-//             border-right: 1px solid rgba(255, 255, 255, 0.18)
-
-//         h3
-//             color: #FFFFFF
-//             font-size: 24px
-//             font-weight: 700
-//             line-height: 1.2
-//             margin-bottom: 30px
-
-//     .contact-item
-//         display: flex
-//         align-items: center
-//         gap: 16px
-
-//     .icon-wrap
-//         width: 48px
-//         height: 48px
-//         border-radius: 50%
-//         border: 1px solid rgba(255, 255, 255, 0.45)
-//         display: grid
-//         place-items: center
-//         flex-shrink: 0
-//         transition: border-color 0.25s ease, background 0.25s ease
-
-//     .text-wrap
-//         p, a
-//             color: #D6E0D5
-//             font-size: 15px
-//             line-height: 1.5
-//             margin: 0
-//             text-decoration: none
-//             display: block
-//             transition: color 0.25s ease
-//         a:hover
-//             color: #FFFFFF
-        
-
-//     .action-link
-//         display: inline-flex
-//         align-items: center
-//         margin-top: 28px
-//         text-decoration: none
-//         width: fit-content
-//         .link-content
-//             display: inline-flex
-//             align-items: center
-//             gap: 10px
-//             padding-bottom: 9px
-//             border-bottom: 1px solid rgba(255, 255, 255, 0.5)
-//             color: #FFFFFF
-//             font-size: 15px
-//             font-weight: 500
-//             line-height: 1
-//             transition: border-color 0.25s ease
-
-//         svg
-//             transition: transform 0.25s ease
-
-//         &:hover
-//             .link-content
-//                 border-color: #FFFFFF
-
-//             svg
-//                 transform: translateX(4px)
-
-// @media (max-width: 991px)
-//     .details-sec
-//         padding: 45px 0
-
-//         .detail-col
-//             padding: 10px 25px
-
-//             h3
-//                 font-size: 20px
-//                 margin-bottom: 22px
-
-//         .icon-wrap
-//             width: 42px
-//             height: 42px
-
-// @media (max-width: 767px)
-//     .details-sec
-//         padding: 40px 0
-
-//         .details-grid
-//             grid-template-columns: 1fr
-//             gap: 0
-
-//         .detail-col
-//             padding: 24px 0
-//             border-right: none !important
-
-//             &:first-child
-//                 padding-top: 0
-
-//             &:last-child
-//                 padding-bottom: 0
-
-//             &:not(:last-child)
-//                 border-bottom: 1px solid rgba(255, 255, 255, 0.18)
-
-//             h3
-//                 margin-bottom: 18px
-
-//         .action-link
-//             margin-top: 20px
-
+                
 .form-sec
     padding: 60px 0 0 0
     position: relative
@@ -302,29 +165,46 @@
             max-width: 449px
             margin: auto
             line-height: 1
+            @include media(540)
+                max-width: 249px
     .flex-box
         display: flex
+        @include media(768)
+            flex-direction: column
         .colA
             flex: 0 1 calc(50% - 10px)
             .book-wrapper
                 position: relative
                 z-index: 2
+                @include media(768)
+                    height: 460px
+                @include media(540)
+                    height: 560px
                 img
                     height: 100%
                     width: 100%
                     object-fit: contain
                     box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px
                     border-radius: 20px
+                    background: white
+                    @include media(540)
+                        object-fit: cover
                 .form-wrapper
                     position: absolute
                     top: 50%
                     left: 50%
                     transform: translate(-50%,-50%)
                     width: 90%
+                    @include media(768)
+                        top: 55%
+                    @include media(540)
+                        top: 53%
                     .form
                         --item: 2
                         --gaplr: 35px
                         --gaptb: 34px
+                        @include media(540)
+                            --item: 1
                     .submit-btn
                         text-align: center
                         button
@@ -339,6 +219,9 @@
                 width: 329px
                 height: auto
                 margin: auto 
+                @include media(540)
+                    width: 200px
+                    margin-top: 20px
                 img
                     width: 100%
                     height: 100%

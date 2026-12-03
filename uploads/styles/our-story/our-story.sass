@@ -1,5 +1,6 @@
 @import "../_var"
 
+
 // 1. JourneyQuestion
 .journey-question-sec
     padding: 80px 0 0
@@ -17,22 +18,46 @@
         @include media(991)
             grid-template-columns: 1fr
             gap: 32px
+        @include media(768)
+            gap: 0
+
 
     .question-left
         padding-bottom: 60px
         @include media(991)
             padding-bottom: 0
+        @include media(768)
+            margin-bottom: 40px
         .heading
             text-align: left
+            @include media(768)
+                text-align: center
             h2
                 color: $secondary
                 line-height: 1
                 margin: 0 0 24px
+                @include media(1024)
+                    font-size: 38px
+                @include media(768)
+                    max-width: 370px
+                    margin: 0 auto 15px
+                    line-height: 1.1
+                @include media(540)
+                    max-width: 222px
+                    font-size: 26px
+                    margin-bottom: 10px
             p
                 font-weight: 500
                 font-size: 16px
                 line-height: 1.4
                 margin: 0
+                @include media(768)
+                    max-width: 370px
+                    margin: 0 auto 0
+                @include media(540)
+                    font-size: 14px
+                    line-height: 1.3
+                    max-width: 327px
 
     .question-center
         display: flex
@@ -41,7 +66,10 @@
         figure
             margin: 0
             line-height: 0
+            // width: 100%
             max-width: 340px
+            @include media(1024)
+                width: 190px
             img
                 width: 100%
                 height: auto
@@ -51,18 +79,25 @@
         padding-bottom: 60px
         @include media(991)
             padding-bottom: 40px
+        @include media(768)
+            text-align: center
         .quote-mark
             display: block
             font-size: 172px
             line-height: 0.2
             color: $secondary
             font-family: Georgia, serif
+            @include media(768)
+                margin-right: 170px
+                line-height: 0.1
         h4
             color: #000000B2
             font-size: 20px
             font-weight: 700
             margin: 0 0 12px
             padding-left: 30px
+            @include media(768)
+                padding-left: 0
         .quote-lead
             padding-left: 30px
             color: #000000B2
@@ -71,6 +106,9 @@
             margin: 0 0 18px
             max-width: 386px
             font-weight: 400
+            @include media(768)
+                padding-left: 0
+                margin: 0 auto 5px
         .quote-sub
             padding-left: 30px
             color: #000000B2
@@ -79,6 +117,10 @@
             line-height: 1.55
             margin: 0
             max-width: 386px
+            @include media(768)
+                padding-left: 0
+                margin: 0 auto
+                
 
 // 2. WhyWeStarted
 .why-started-sec
@@ -90,6 +132,10 @@
     .heading
         text-align: center
         margin-bottom: 50px
+        @include media(768)
+            margin-bottom: 30px
+        @include media(540)
+            margin-bottom: 20px
         .eyebrow
             display: block
             color: #000000B2
@@ -102,33 +148,49 @@
             color: $secondary
             line-height: 1.1
             margin: 0
+            @include media(1024)
+                font-size: 38px
+            @include media(540)
+                max-width: 100%
+                font-size: 26px
+                margin-bottom: 10px
 
     .started-grid
         display: grid
         grid-template-columns: 0.95fr 1.05fr
         gap: 60px
         align-items: center
+        @include media(1024)
+            grid-template-columns: .95fr 0.95fr
         @include media(991)
             grid-template-columns: 1fr
             gap: 36px
-
+        @include media(991)
+            gap: 0
     .started-visual
         display: flex
         justify-content: center
         align-items: flex-end
+        @include media(768)
+            order: 3
         figure
             margin: 0
             line-height: 0
             max-width: 420px
+            @include media(1024)
+                width: 100%
+                max-width: 100%
             img
                 width: 100%
                 height: auto
                 display: block
 
     .started-content
-        padding-bottom: 70px
+        padding-bottom: 40px
         @include media(991)
             padding-bottom: 50px
+        @include media(768)
+            padding-bottom: 20px
         .intro-text
             color: #000000B2
             font-size: 16px
@@ -136,11 +198,20 @@
             margin: 0 0 28px
             font-weight: 500
             max-width: 440px
-
+            @include media(768)
+                max-width: 440px
+                margin: 0 auto 28px
+                text-align: center
+            @include media(540)
+                font-size: 14px
+                line-height: 1.3
     .started-list
         display: flex
         flex-direction: column
         gap: 18px
+        @include media(768)
+            max-width: 440px
+            margin: auto 
 
     .started-item
         display: flex
@@ -156,6 +227,9 @@
             align-items: center
             justify-content: center
             flex-shrink: 0
+            @include media(540)
+                width: 40px
+                height: 40px
         p
             color: #333333
             font-size: 15px
@@ -187,20 +261,32 @@
         align-items: center
         position: relative
         z-index: 1
+        max-width: 1130px
+        margin: auto
         @include media(991)
             grid-template-columns: 1fr
             gap: 40px
-
+        @include media(540)
+            
     .timeless-left
         h2
             color: $secondary
             line-height: 1
             margin: 0 0 36px
-
+            @include media(1024)
+                font-size: 38px
+            @include media(768)
+                text-align: center
+            @include media(540)
+                font-size: 26px
+                margin-bottom: 10px
     .timeless-timeline
         position: relative
         padding: 12px 0
-
+        max-width: 400px
+        margin: 0
+        @include media(768)
+            margin: auto
         .timeless-line
             position: absolute
             left: 10px
@@ -235,7 +321,9 @@
 
     .timeless-right
         display: flex
-        justify-content: center
+        justify-content: end
+        @include media(768)
+            justify-content: center
         figure
             margin: 0
             line-height: 0
@@ -270,10 +358,14 @@
         @include media(991)
             border-right: none
             border-bottom: 1px solid rgba(43, 110, 51, 0.14)
+        @include media(768)
+            order: 2
         figure
             margin: 0
             line-height: 0
             max-width: 100%
+            @include media(1024)
+                width: 100%
             img
                 width: 100%
                 height: auto
@@ -286,6 +378,7 @@
         padding: 60px 50px
         @include media(768)
             padding: 40px 24px
+            order: 1
 
     .realisation-content
         max-width: 471px
@@ -295,9 +388,20 @@
             font-weight: 400
             line-height: 1.2
             margin: 0 0 24px
+            @include media(1024)
+                font-size: 24px
+            @include media(768)
+                text-align: center
+                margin-bottom: 10px
         h3
             color: $secondary
             font-size: 32px
             font-weight: 700
             line-height: 1.2
             margin: 0
+            @include media(1024)
+                font-size: 24px
+            @include media(768)
+                text-align: center
+            @include media(540)
+                font-size: 23px

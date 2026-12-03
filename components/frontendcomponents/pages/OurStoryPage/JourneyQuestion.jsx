@@ -9,13 +9,11 @@ const JourneyQuestion = () => {
                     <div className="question-left">
                         <div className="heading">
                             <h2>
-                                A Question that <br />
-                                Started Our <br />
-                                Journey
+                                A Question that Started Journey
                             </h2>
                             <p>
-                                Every school begins with a building. <br />
-                                Some begin with a curriculum. <br />
+                                Every school begins with a building.
+                                Some begin with a curriculum.
                                 A few begin with a question.
                             </p>
                         </div>

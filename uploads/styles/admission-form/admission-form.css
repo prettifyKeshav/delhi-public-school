@@ -16,16 +16,40 @@
   background: #BAB1CC;
   margin-top: var(--headerheight);
 }
+@media only screen and (max-width: 540px) {
+  .admission-form {
+    padding: 40px 0;
+  }
+}
 .admission-form .flex-box {
   display: flex;
   justify-content: space-between;
   gap: 100px;
+}
+@media only screen and (max-width: 768px) {
+  .admission-form .flex-box {
+    flex-direction: column;
+    gap: 30px;
+    max-width: 90%;
+    margin: auto;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .admission-form .flex-box {
+    gap: 10px;
+    max-width: 100%;
+  }
 }
 .admission-form .flex-box .col {
   position: sticky;
   top: calc(var(--headerheight) + 30px);
   height: -moz-fit-content;
   height: fit-content;
+}
+@media only screen and (max-width: 768px) {
+  .admission-form .flex-box .col {
+    position: unset;
+  }
 }
 .admission-form .flex-box .col h1 {
   line-height: 1.1;
@@ -34,10 +58,36 @@
   color: white;
   margin-bottom: 20px;
 }
+@media only screen and (max-width: 1024px) {
+  .admission-form .flex-box .col h1 {
+    font-size: 38px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .admission-form .flex-box .col h1 {
+    font-size: 48px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .admission-form .flex-box .col h1 {
+    font-size: 28px;
+  }
+}
 .admission-form .flex-box .col figure {
   width: 406px;
-  height: 582px;
+  height: -moz-fit-content;
+  height: fit-content;
   line-height: 0;
+}
+@media only screen and (max-width: 1024px) {
+  .admission-form .flex-box .col figure {
+    width: 255px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .admission-form .flex-box .col figure {
+    display: none;
+  }
 }
 .admission-form .flex-box .col figure img {
   height: 100%;
@@ -60,12 +110,25 @@
   background: url("/assets/images/yellow-tap.png") no-repeat top left;
   background-size: contain;
 }
+@media only screen and (max-width: 540px) {
+  .admission-form .flex-box .col2::before {
+    width: 55px;
+    height: 55px;
+    top: -13px;
+    left: -18px;
+  }
+}
 .admission-form .flex-box .col2 figcaption {
   background: white;
   border-radius: 10px;
   position: relative;
   overflow: hidden;
   padding: 40px 40px 60px 40px;
+}
+@media only screen and (max-width: 540px) {
+  .admission-form .flex-box .col2 figcaption {
+    padding: 40px 20px 60px;
+  }
 }
 .admission-form .flex-box .col2 figcaption::before {
   content: "";
@@ -96,6 +159,11 @@
   --item: 2;
   --gaplr: 40px;
   --gaptb: 40px;
+}
+@media only screen and (max-width: 540px) {
+  .admission-form .flex-box .col2 figcaption .form-wrapper .column-group .form {
+    --item: 1;
+  }
 }
 .admission-form .flex-box .col2 figcaption .form-wrapper .submit-btn button {
   margin: auto;

@@ -19,10 +19,34 @@
   justify-content: space-between;
   align-items: center;
 }
+@media only screen and (max-width: 768px) {
+  .contact-banner .flex-box {
+    padding-top: 60px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-banner .flex-box {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
 .contact-banner .flex-box figcaption {
   height: -moz-fit-content;
   height: fit-content;
   margin: 0 0 110px 50px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-banner .flex-box figcaption {
+    width: -moz-fit-content;
+    width: fit-content;
+    margin: 0 0 35px 30px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-banner .flex-box figcaption {
+    margin: 0;
+    max-width: 85%;
+  }
 }
 .contact-banner .flex-box figcaption h1 {
   max-width: 408px;
@@ -32,8 +56,32 @@
   font-size: 48px;
   margin-bottom: 20px;
 }
+@media only screen and (max-width: 768px) {
+  .contact-banner .flex-box figcaption h1 {
+    font-size: 38px;
+    line-height: 1.2;
+    max-width: 80%;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-banner .flex-box figcaption h1 {
+    font-size: 28px;
+    text-align: center;
+    margin: 0 auto 10px;
+  }
+}
 .contact-banner .flex-box figcaption p {
   max-width: 456px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-banner .flex-box figcaption p {
+    max-width: 360px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-banner .flex-box figcaption p {
+    text-align: center;
+  }
 }
 .contact-banner .flex-box figure {
   flex: 0 1 50%;
@@ -54,6 +102,19 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
 }
+@media only screen and (max-width: 768px) {
+  .details-sec .details-grid {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 40px;
+    max-width: 41%;
+    margin: auto;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .details-sec .details-grid {
+    max-width: 100%;
+  }
+}
 .details-sec .detail-col {
   padding: 10px 48px;
   display: flex;
@@ -68,12 +129,25 @@
 .details-sec .detail-col:not(:last-child) {
   border-right: 1px solid rgba(255, 255, 255, 0.18);
 }
+@media only screen and (max-width: 768px) {
+  .details-sec .detail-col {
+    padding: 0;
+  }
+  .details-sec .detail-col:not(:last-child) {
+    border-right: none;
+  }
+}
 .details-sec .detail-col h3 {
   color: #FFFFFF;
   line-height: 1.2;
   margin-bottom: 30px;
   font-weight: 600;
   font-size: 24px;
+}
+@media only screen and (max-width: 540px) {
+  .details-sec .detail-col h3 {
+    margin-bottom: 10px;
+  }
 }
 .details-sec .contact-item {
   display: flex;
@@ -161,8 +235,18 @@
   margin: auto;
   line-height: 1;
 }
+@media only screen and (max-width: 540px) {
+  .form-sec .heading h2 {
+    max-width: 249px;
+  }
+}
 .form-sec .flex-box {
   display: flex;
+}
+@media only screen and (max-width: 768px) {
+  .form-sec .flex-box {
+    flex-direction: column;
+  }
 }
 .form-sec .flex-box .colA {
   flex: 0 1 calc(50% - 10px);
@@ -171,6 +255,16 @@
   position: relative;
   z-index: 2;
 }
+@media only screen and (max-width: 768px) {
+  .form-sec .flex-box .colA .book-wrapper {
+    height: 460px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .form-sec .flex-box .colA .book-wrapper {
+    height: 560px;
+  }
+}
 .form-sec .flex-box .colA .book-wrapper img {
   height: 100%;
   width: 100%;
@@ -178,6 +272,13 @@
      object-fit: contain;
   box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
   border-radius: 20px;
+  background: white;
+}
+@media only screen and (max-width: 540px) {
+  .form-sec .flex-box .colA .book-wrapper img {
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
 }
 .form-sec .flex-box .colA .book-wrapper .form-wrapper {
   position: absolute;
@@ -186,10 +287,25 @@
   transform: translate(-50%, -50%);
   width: 90%;
 }
+@media only screen and (max-width: 768px) {
+  .form-sec .flex-box .colA .book-wrapper .form-wrapper {
+    top: 55%;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .form-sec .flex-box .colA .book-wrapper .form-wrapper {
+    top: 53%;
+  }
+}
 .form-sec .flex-box .colA .book-wrapper .form-wrapper .form {
   --item: 2;
   --gaplr: 35px;
   --gaptb: 34px;
+}
+@media only screen and (max-width: 540px) {
+  .form-sec .flex-box .colA .book-wrapper .form-wrapper .form {
+    --item: 1;
+  }
 }
 .form-sec .flex-box .colA .book-wrapper .form-wrapper .submit-btn {
   text-align: center;
@@ -206,6 +322,12 @@
   width: 329px;
   height: auto;
   margin: auto;
+}
+@media only screen and (max-width: 540px) {
+  .form-sec .flex-box .colB figure {
+    width: 200px;
+    margin-top: 20px;
+  }
 }
 .form-sec .flex-box .colB figure img {
   width: 100%;

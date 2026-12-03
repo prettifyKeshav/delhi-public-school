@@ -24,8 +24,9 @@ html
     --breadcrumbheight: 44px
     @include media(768)
         --headerfixed: 50px
+        --headerheight: 88.52px
     @include media(540)
-        --headerheight: 89px
+        --headerheight: 69.67px
     // New Variable define=================
     --primary: #F25C21
     --secondary: #2B6E33
@@ -112,6 +113,10 @@ small
             font-size: 14px
             line-height: 1.3
 
+p
+    @include media(540)
+        font-size: 14px !important
+        line-height: 1.3
 
 // .svg
 //     path

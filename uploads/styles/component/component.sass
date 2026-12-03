@@ -9,8 +9,23 @@
     display: flex
     align-items: center
     overflow: hidden
+    @include media(1024)
+        height: calc(80vh - var(--headerheight))
+    @include media(768)
+        height: calc(50vh - var(--headerheight))
     .container-fluid
         margin: 0
+        @include media(1024)
+            padding: 3rem
+        @include media(768)
+            margin: auto
+            text-align: center
+            width: 100%
+            position: absolute
+            bottom: 0
+            left: 50%
+            transform: translateX(-50%)
+            z-index: 2
     .common-hero-bg
         position: absolute
         inset: 0
@@ -35,6 +50,8 @@
         pointer-events: none
         // background: linear-gradient(90deg, rgba(0, 0, 0, 0.7) 11.76%, rgba(0, 0, 0, 0) 48.24%)
         background: linear-gradient(90deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 53.63%)
+        @include media(768)
+            background: linear-gradient(360deg, #000000b3 0%, #0000 83.63%)
 
     .common-hero-content
         position: relative
@@ -42,6 +59,9 @@
         width: 100%
         max-width: 580px
         text-align: left
+        @include media(768)
+            text-align: center
+            margin: auto
         h1
             color: $white
             font-weight: 800
@@ -54,7 +74,10 @@
             line-height: 1.6
             margin: 0
             max-width: 401px
-
+            @include media(768)
+                margin: auto
+            @include media(540)
+                line-height: 1.5
         .common-hero-btn
             margin-top: clamp(24px, 3.5vh, 36px)
             display: flex

@@ -6,6 +6,8 @@
     position: relative
     overflow: hidden
     background: #E8F3FC
+    @include media(540)
+        height: calc(70vh - var(--headerheight))
     &::before
         content: ""
         position: absolute
@@ -26,12 +28,17 @@
         z-index: 2
         pointer-events: none
         max-width: 400px
+        @include media(1024)
+            max-width: 530px
         h1
             color: $secondary
             font-weight: 800
             line-height: 1
             margin: 0
             letter-spacing: -0.5px
+            @include media(1024)
+                font-size: 22px
+                max-width: 180px
     .dimension-group
         position: absolute
         z-index: 3
@@ -57,6 +64,8 @@
         user-select: none
         white-space: nowrap
         transition: color 0.3s ease
+        @include media(540)
+            font-size: 18px
 
     .hand-item
         display: flex
@@ -170,6 +179,11 @@
     align-items: center
     justify-content: center
     flex-direction: column
+    overflow: hidden
+    @include media(540)
+        height: calc( 95vh - (var(--headerheight) + var(--footerstrip) ) )
+    @include media(360)
+        height: calc( 100vh - (var(--headerheight) + var(--footerstrip) ) )
     &::before
         content: ""
         position: absolute
@@ -185,6 +199,9 @@
             figure
                 width: 387px
                 height: 318px
+                @include media(540)
+                    width: 60%
+                    height: 100%
                 &::before,
                 .img-box
                     -webkit-mask-image: url('/assets/images/curriculum-pedagogy/vector/1.png')
@@ -195,6 +212,9 @@
             figure
                 width: 316px
                 height: 355px
+                @include media(540)
+                    width: 60%
+                    height: 100%
                 &::before,
                 .img-box
                     -webkit-mask-image: url('/assets/images/curriculum-pedagogy/vector/2.png')
@@ -205,6 +225,9 @@
             figure
                 width: 359px
                 height: 359px
+                @include media(540)
+                    width: 60%
+                    height: 100%
                 &::before,
                 .img-box
                     -webkit-mask-image: url('/assets/images/curriculum-pedagogy/vector/3.png')
@@ -220,21 +243,24 @@
             figure
                 width: 312px
                 height: 339px
+                @include media(540)
+                    width: 60%
+                    height: 100%
                 &::before,
                 .img-box
                     -webkit-mask-image: url('/assets/images/curriculum-pedagogy/vector/4.png')
                     mask-image: url('/assets/images/curriculum-pedagogy/vector/4.png')
             figcaption
                 .heading
-                    text-align: left
                     h2
                         color: #163F1B
                     p
-                        font-weight: 500
-                        font-size:  16px
                         color: $white
                         margin-bottom: 40px
                         color: #000000CC
+                        @include media(540)
+                            width: 100%
+                            max-width: 75%
             .slider-box
                 .slide-content
                     h3
@@ -245,9 +271,13 @@
     &:nth-child(odd)
         .flex-box
             flex-direction: row
+            @include media(768)
+                flex-direction: column-reverse
     &:nth-child(even)
         .flex-box
             flex-direction: row-reverse
+            @include media(768)
+                flex-direction: column-reverse
         
     .bottom-title
         text-align: center
@@ -261,6 +291,8 @@
             font-size: 160px
             color: #FFFFFF1A
             line-height: 0.7
+            @include media(540)
+                font-size: 90px
     .flex-box
         display: flex
         align-items: center
@@ -268,6 +300,12 @@
         gap: 120px
         position: relative
         z-index: 1
+        @include media(768)
+            gap: 60px
+        @include media(540)
+            gap: 30px
+        @include media(360)
+            gap: 10px
         .slider-box
             position: relative
             max-width: 440px
@@ -333,6 +371,8 @@
         figcaption
             .heading
                 text-align: left
+                @include media(768)
+                    text-align: center
                 h2
                     color: $white
                 p
@@ -342,22 +382,36 @@
                     margin-bottom: 40px
                     max-width: 400px
                     color: #FFFFFFCC
+                    @include media(540)
+                        width: 100%
+                        max-width: 75%
         .btn-flex
             display: flex
             align-items: center
             gap: 15px
-        
+            @include media(768)
+                justify-content: center
+            .btn
+                @include media(540)
+                    padding: 8px 16px
         
 // ============================= Detail Sass =============================
 .aarohan-secA
     padding: 60px 0 0 0
+    @include media(540)
+
     .heading
         max-width: 623px
         margin: 0 auto 50px 
         h2
             line-height: 1
+            @include media(768)
+                max-width: 500px
+                margin: 0 auto 20px
         p
             max-width: 571px
+            @include media(540)
+                max-width: 80%
     figure
         line-height: 0
         margin: auto
@@ -437,7 +491,7 @@
             @include media(768)
                 width: 140px
             @include media(540)
-                width: 40px
+                width: 15px
 
             .timeline-dot
                 width: 26px
@@ -446,7 +500,9 @@
                 border-radius: 50%
                 display: block
                 z-index: 3
-
+                @include media(540)
+                    width: 15px
+                    height: 15px
         .col-content
             flex-direction: column
             justify-content: center
@@ -523,24 +579,36 @@
                     font-size: 13px
                     line-height: 1.45
                 @include media(540)
-                    font-size: 12px
+                    font-size: 12px !important
 
 
 .aarohan-secC
     padding: 60px 0 0 0
     .heading
         max-width: 773px
-        margin: 0 auto 50px 
+        margin: 0 auto 50px
+        @include media(768)
+            max-width: 553px
+            margin: 0 auto 40px
+        @include media(540)
+            max-width: 368px
         h2
             line-height: 1
     .flex-box
         display: flex
         justify-content: center
         align-items: center
+        @include media(768)
+            flex-direction: column-reverse
+            gap: 30px
     figure
         line-height: 0
         width: 728px
         height: 481px
+        @include media(768)
+            width: 100%
+            height: 100%
+
         img
             height: 100%
             width: 100%
@@ -553,6 +621,8 @@
         position: relative
         box-shadow: 9px 6px 0px 0px #F3BC44
         background: white
+        @include media(768)
+            padding: 30px
         &::before
             content: ""
             border-bottom: 30px solid #e19f10
@@ -565,6 +635,13 @@
             left: -7px
             transform: translate(-50%) rotate(-90deg)
             z-index: -1
+            @include media(768)
+                top: unset
+                bottom: -30px
+                left: 32%
+                transform: translate(-50%) rotate(179deg)
+                border-bottom: 30px solid #F3BC44
+                
         h3
             font-weight: 500
             font-size: 20px
@@ -579,6 +656,8 @@
     position: relative
     padding: 100px 0
     overflow: hidden
+    @include media(540)
+        padding: 50px 0 
     &::before
         content: ""
         position: absolute
@@ -609,10 +688,18 @@
         justify-content: center
         align-items: center
         gap: 110px
+        @include media(768)
+            flex-direction: column
+            gap: 60px
         &:not(:last-child)
             margin-bottom: 120px
+        @include media(540)
+            &:not(:last-child)
+                margin-bottom: 90px
         &:nth-child(even)
             flex-direction: row-reverse
+            @include media(768)
+                flex-direction: column
             figure
                 transform: rotate(10deg)
                 &::before
@@ -624,6 +711,9 @@
                     transform: rotate(-90deg)
         figcaption
             width: fit-content
+            @include media(768)
+                text-align: center
+                width: 100%
             h3
                 font-weight: 800
                 font-size: 48px
@@ -631,8 +721,18 @@
                 line-height: 1
                 margin-bottom: 15px
                 max-width: 438px
+                @include media(768)
+                    font-size: 38px
+                    max-width: 100%
+                @include media(540)
+                    font-size: 24px
             p
                 max-width: 430px
+                @include media(768)
+                    margin: auto
+                @include media(540)
+                    max-width: 80%
+                    line-height: 1.3
 
         figure
             width: 401px
@@ -645,6 +745,9 @@
             position: relative
             z-index: 1
             transform: rotate(-10deg)
+            @include media(540)
+                width: 80%
+                height: fit-content
             &::before
                 content: ""
                 position: absolute
@@ -719,12 +822,17 @@
         position: relative
         width: 100%
         padding: 50px 0 0 0
+        @include media(540)
+            padding: 20px 0 0 0
         .swiper
             overflow: hidden
             padding: 4px 0
+            .swiper-wrapper
+                align-items: stretch !important
             .swiper-slide
                 opacity: 40%
                 transition: 0.5s ease
+                height: auto !important
                 &.swiper-slide-active
                     opacity: 1
     .joy-card
@@ -734,7 +842,8 @@
         transition: transform 0.4s ease, box-shadow 0.4s ease
         background: #F5F5F5
         border-radius: 10px
-        padding: 70px 0 
+        padding: 70px 20px
+        height: 100%
         figure
             width: 60px
             height: 60px
@@ -843,30 +952,53 @@
         background: url("/assets/images/about/patter-bg.png") no-repeat center center
         background-size: cover
         z-index: 0
+    .container
+        position: relative
+        z-index: 1
     .flex-box
         display: flex
         align-items: center
         justify-content: center
         gap: 150px
+        @include media(768)
+            flex-direction: column-reverse
+            gap: 30px
         figure
             line-height: 0
             width: 411px
-
+            img
+                height: 100%
+                width: 100%
+                object-fit:  contain
+            @include media(768)
+                width: 30%
+            @include media(540)
+                width: 70%
         figcaption
             .heading
                 text-align: left
+                @include media(768)
+                    text-align: center
                 h2
                     max-width: 450px
                     line-height: 1
                     margin-bottom: 15px
+                    @include media(768)
+                        margin: 0 auto 20px
                 p
                     max-width: 450px
+                    @include media(768)
+                        max-width: 90%
 
 .space-fail
     padding: 70px 0 
+    @include media(768)
+        padding: 70px 0 0 0
     .heading
         text-align: center
         margin-bottom: 50px
+        @include media(768)
+            margin-bottom: 20px
         h2
             color: $secondary
 
@@ -877,14 +1009,16 @@
         gap: 90px
         @include media(1024)
             gap: 50px
-        @include media(900)
-            flex-direction: column
+        @include media(768)
+            flex-direction: column-reverse
             gap: 40px
 
         figure
             margin: 0
             flex-shrink: 0
+            width: 100%
             max-width: 420px
+            line-height: 0
             img
                 width: 100%
                 height: auto
@@ -895,13 +1029,22 @@
             max-width: 500px
             border-left: 2px solid #A68A71
             height: 400px
-            padding: 40px 0 
+            padding: 40px 0
+            @include media(768)
+                padding: 20px 0 40px 0
+                max-width: 92%
+            @include media(540)
+                max-width: 300px
             .accordian-wrapper
                 border: none
                 padding-left: 60px
                 position: relative
                 &:not(:last-child)
                     margin-bottom: 30px
+                @include media(768)
+                    padding-left: 45px
+                @include media(540)
+                    padding-left: 30px
                 &::before
                     content: ""
                     position: absolute
@@ -973,7 +1116,8 @@
     @include media(991)
         min-height: auto
         padding: 70px 0 0
-
+    @include media(540)
+        padding: 50px 0 0
     .bg-orange
         position: absolute
         top: 0
@@ -982,9 +1126,8 @@
         height: 94%
         pointer-events: none
         z-index: 0
-        @include media(991)
-            width: 100%
-            height: 68%
+        @include media(768)
+            display: none
         img
             width: 100%
             height: 100%
@@ -1021,12 +1164,24 @@
             margin-bottom: 16px
             max-width: 360px
             text-align: left
+            @include media(768)
+                max-width: 100%
             h2
                 color: $white
                 font-size: clamp(32px, 3.6vw, 48px)
                 font-weight: 700
                 line-height: 1
                 margin: 0
+                @include media(768)
+                    color: $secondary
+                    font-size: 38px
+                    margin-bottom: 15px
+                    font-weight: 800
+                    line-height: 1.1
+                    text-align: center
+                @include media(540)
+                    font-size: 26px
+                    margin-bottom: 10px
         .desc-row
             display: flex
             align-items: flex-start
@@ -1038,6 +1193,8 @@
                 flex-shrink: 0
                 width: 67px
                 height: 76px
+                @include media(768)
+                    display: none
                 img
                     width: 100%
                     height: 100%
@@ -1051,7 +1208,15 @@
                 margin: 0
                 max-width: 422px
                 margin-top: 30px
-
+                @include media(768)
+                    margin-top: 0
+                    color: #000000b2
+                    margin: auto
+                    text-align: center
+                    font-size: 16px
+                    margin-bottom: 0
+                @include media(540)
+                    max-width: 311px
 
     .visual-col
         position: absolute
@@ -1075,6 +1240,8 @@
             width: 177px
             height: 177px
             pointer-events: none
+            @include media(768)
+                left: -150%
             @include media(540)
                 width: 90px
                 height: 90px
@@ -1114,9 +1281,8 @@
         .girl-ladder
             margin: 0
             line-height: 0
+            width: 100%
             max-width: 400px
-            width: 272px
-            height: 504px
             line-height: 0
             @include media(768)
                 max-width: 320px
@@ -1133,6 +1299,8 @@
     background: #E6D9CF
     .heading
         margin-bottom: 30px
+        @include media(768)
+            margin-bottom: 0
     .opportunities-swiper-wrapper
         position: relative
         .journey-swiper-controls
@@ -1295,18 +1463,11 @@
 // ============================= Parakram Sass =============================
 
 .strength-action-sec
-    padding: 30px 0 20px 0  
+    padding: 30px 0 20px 0
     position: relative
+    @include media(768)
+        padding: 30px 0 0 0
     &::before
-        content: ""
-        position: absolute
-        inset: 0
-        width: 100%
-        height: 100%
-        background: url("/assets/images/about/patter-bg.png") no-repeat center center
-        background-size: cover
-        z-index: 0
-    &::after
         content: ""
         position: absolute
         inset: 0
@@ -1319,29 +1480,58 @@
         display: flex
         justify-content: space-between
         align-items: center
+        position: relative
+        z-index: 1
+        @include media(1024)
+            gap: 30px
+        @include media(768)
+            flex-direction: column
+            gap: 15px
         .heading
             h2
                 white-space: nowrap
+                @include media(1024)
+                    font-size: 38px
+                @include media(768)
+                    margin-bottom: 0
+                @include media(504)
+                    font-size: 26px
         figure
             flex: 1
             width: 473px
             height: 509px
+            line-height: 0
+            @include media(1024)
+                height: fit-content
+            @include media(768)
+                order: 3
+                width: 290px 
             img
                 height: 100%
                 width: 100%
                 object-fit: contain
         figcaption
             flex: 1
+            @include media(768)
+                text-align: center
             p
                 max-width: 338px
                 font-size: 16px
                 font-weight: 500
+                @include media(768)
+                    max-width: 478px
+                @include media(504)
+                    font-size: 14px
+                    max-width: 90%
+                    line-height: 1.3
+                    margin: auto
 
 
 .sporting-disciplines
     padding: 50px 0 
     background: #F2F5E7
     position: relative
+    overflow: hidden
     &::before
         content: ""
         position: absolute
@@ -1366,7 +1556,6 @@
         margin-bottom: 50px
         @include media(768)
             margin-bottom: 35px
-
     .disciplines-slider-wrap
         position: relative
         max-width: 780px
@@ -1374,7 +1563,7 @@
         display: flex
         align-items: center
         justify-content: center
-
+        z-index: 1
     .cards-swiper
         width: 380px
         overflow: visible
@@ -1397,8 +1586,8 @@
                 overflow: hidden
                 box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08)
                 @include media(540)
-                    width: 280px
-                    height: 280px
+                    width: 80%
+                    height: 230px
                 img
                     width: 100%
                     height: 100%
@@ -1437,6 +1626,11 @@
         line-height: 1
         cursor: pointer
         transition: all 0.2s ease
+        @include media(540)
+            top: unset
+            bottom: -6%
+            width: 30px
+            height: 30px
         &:hover
             background: #1E5C26
             color: $white
@@ -1469,11 +1663,19 @@
             max-width: 574px
             line-height: 1
             margin: 0 auto
-
+            @include media(504)
+                font-size: 26px
+                margin-bottom: 10px
     .curved-carousel-container
         width: 100%
         margin: 0 auto
-
+        .heading
+            @include media(768)
+                max-width: 400px
+                margin: 0 auto 30px
+            @include media(540)
+                max-width: 245px
+                margin: 0 auto 20px
     .curved-carousel
         position: relative
         width: 100%
@@ -1487,6 +1689,7 @@
     .curved-card
         border-radius: 20px
         padding: 36px 26px 30px
+        height: 360px
         min-height: 360px
         display: flex
         flex-direction: column
@@ -1511,11 +1714,13 @@
                 font-size: clamp(18px, 1.6vw, 22px)
                 font-weight: 700
                 margin: 0 0 12px
+                line-height: 1.1
             p
                 color: rgba(255, 255, 255, 0.9)
-                font-size: clamp(13px, 1.1vw, 15px)
-                line-height: 1.5
+                line-height: 1.3
                 margin: 0
+                font-weight: normal
+                font-size: 14px
 
         .curved-card-icon
             width: 130px
@@ -1535,7 +1740,7 @@
         max-width: 340px
         margin: -50px auto 0
         position: relative
-        z-index: 10
+        z-index: 1
         padding: 0 20px
 
         .curved-prev,
