@@ -64,10 +64,7 @@ const CurrentOpenings = () => {
             <div className="container">
                 <div className="openings-grid">
                     <div className="heading">
-                        <h2>
-                            Current <br />
-                            Openings
-                        </h2>
+                        <h2>Current Openings</h2>
                     </div>
 
                     <div className="openings-list">

@@ -19,6 +19,11 @@
 .faq-sec .heading {
   margin-bottom: 70px;
 }
+@media only screen and (max-width: 1024px) {
+  .faq-sec .heading {
+    margin-bottom: 40px;
+  }
+}
 .faq-sec .heading h1 {
   max-width: 535px;
   margin: auto;
@@ -27,10 +32,27 @@
   font-weight: 800;
   color: var(--secondary);
 }
+@media only screen and (max-width: 1024px) {
+  .faq-sec .heading h1 {
+    line-height: 1.2;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .faq-sec .heading h1 {
+    font-size: 28px;
+  }
+}
 .faq-sec .flex-box {
   display: flex;
   justify-content: space-between;
   gap: 40px;
+}
+@media only screen and (max-width: 1024px) {
+  .faq-sec .flex-box {
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 10px;
+  }
 }
 .faq-sec .flex-box figcaption {
   flex: 1;
@@ -90,6 +112,11 @@
   color: var(--black);
   padding: 24px 24px 10px 24px;
 }
+@media only screen and (max-width: 540px) {
+  .faq-sec .flex-box figcaption .accordian-wrapper.open .title h4 {
+    padding: 24px 45px 10px 24px;
+  }
+}
 .faq-sec .flex-box figcaption .accordian-wrapper .title {
   display: flex;
   justify-content: space-between;
@@ -106,7 +133,10 @@
 }
 @media only screen and (max-width: 540px) {
   .faq-sec .flex-box figcaption .accordian-wrapper .title h4 {
-    max-width: 95%;
+    max-width: 100%;
+    font-size: 14px;
+    line-height: 1.4;
+    padding: 24px 45px 24px 24px;
   }
 }
 .faq-sec .flex-box figcaption .accordian-wrapper .description p {
@@ -127,6 +157,14 @@
   line-height: 0;
   position: sticky;
   top: calc(var(--headerheight) + 30px);
+}
+@media only screen and (max-width: 1024px) {
+  .faq-sec .flex-box figure {
+    position: unset;
+    height: -moz-fit-content;
+    height: fit-content;
+    width: 270px;
+  }
 }
 .faq-sec .flex-box figure img {
   height: 100%;

@@ -10,6 +10,8 @@
         top: 0 
         left: 5%
         background: #C9C9C9
+        @include media(1024)
+            left: 3%
     &::after
         content: ""
         position: absolute
@@ -18,6 +20,8 @@
         top: 0 
         right: 5%
         background: #C9C9C9
+        @include media(1024)
+            right: 3%
     .flex-box
         display: flex
         justify-content: center
@@ -25,9 +29,16 @@
         gap: 110px
         padding: 60px 0
         border-bottom: 1px solid #C9C9C9
+        @include media(1024)
+            gap: 40px
+            padding: 40px 0
+        @include media(768)
+            flex-direction: column
         &:nth-child(even)
             flex-direction: row-reverse
             background: #FEFBEF
+            @include media(768)
+                flex-direction: column
             figure
                 &::before
                     top: -12%
@@ -37,6 +48,8 @@
                     height: 148px
         figcaption
             width: fit-content
+            @include media(768)
+                text-align: center
             h3
                 color: $secondary
                 line-height: 1.1
@@ -44,6 +57,13 @@
                 max-width: 395px
                 font-weight: 700
                 font-size: 32px
+                @include media(768)
+                    margin: 0 auto 15px 
+                    max-width: 95%
+                @include media(540)
+                    font-size: 20px
+                    max-width: 220px
+                    margin: 0 auto 10px
             p
                 max-width: 475px
                 font-weight: 500
@@ -54,10 +74,20 @@
                 -webkit-box-orient: vertical
                 overflow: hidden
                 text-overflow: ellipsis
+                @include media(540)
+                    font-size: 12px !important
+                    font-weight: normal
+                    line-height: 1.4
+                    max-width: 85%
+                    margin: auto
             .btn
                 justify-self: start
                 padding: 0
                 margin-top: 30px
+                @include media(768)
+                    margin: 30px auto 0
+                @include media(540)
+                    margin: 10px auto 0
                 span 
                     color: $secondary
                 svg
@@ -71,6 +101,11 @@
             position: relative
             z-index: 1
             line-height: 0
+            @include media(1024)
+                width: 350px
+                height: fit-content
+            @include media(768)
+                width: 80%
             img
                 height: 100%
                 width: 100%
@@ -85,6 +120,12 @@
         align-items: center
         gap: 110px
         padding: 60px 0
+        @include media(768)
+            flex-direction: column
+            gap: 30px
+            padding: 60px 0 0 0
+        @include media(540)
+            padding: 50px 0 0
         &:nth-child(even)
             flex-direction: row-reverse
             background: #FEFBEF
@@ -95,8 +136,14 @@
                     left: -12%
                     width: 160px
                     height: 148px
+                img
+                    height: 100%
+                    width: 100%
+                    object-fit: contain
         figcaption
             width: fit-content
+            @include media(768)
+                text-align: center
             h3
                 color: $secondary
                 line-height: 1
@@ -104,10 +151,22 @@
                 max-width: 395px
                 font-weight: 700
                 font-size: 32px
+                @include media(768)
+                    margin: 0 auto 15px
+                    max-width: 100%
+                @include media(540)
+                    max-width: 230px
+                    font-size: 24px
+                    line-height: 1.2
             p
                 max-width: 475px
                 font-weight: 500
                 font-size: 16px
+                @include media(540)
+                    font-size: 12px !important
+                    font-weight: normal
+                    max-width: 90%
+                    margin: auto
         figure
             width: 462px
             height: 331px
@@ -116,6 +175,13 @@
             position: relative
             z-index: 1
             line-height: 0
+            img
+                height: 100%
+                width: 100%
+                object-fit: contain
+            @include media(540)
+                width: 100%
+                height: fit-content
             img
                 height: 100%
                 width: 100%

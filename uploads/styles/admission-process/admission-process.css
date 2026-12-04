@@ -116,27 +116,83 @@
 }
 .admission-registration-guidelines .flex-box {
   display: flex;
-  justify-content: space-between;
-  gap: 100px;
+  justify-content: center;
+  gap: 140px;
 }
-.admission-registration-guidelines .flex-box h2 {
+@media only screen and (max-width: 1024px) {
+  .admission-registration-guidelines .flex-box {
+    gap: 0;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .admission-registration-guidelines .flex-box {
+    flex-direction: column;
+  }
+}
+.admission-registration-guidelines .flex-box .col {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+@media only screen and (max-width: 768px) {
+  .admission-registration-guidelines .flex-box .col {
+    justify-content: center;
+  }
+}
+.admission-registration-guidelines .flex-box .col h2 {
   max-width: 422px;
   text-align: left;
 }
-.admission-registration-guidelines .flex-box figure {
+@media only screen and (max-width: 768px) {
+  .admission-registration-guidelines .flex-box .col h2 {
+    text-align: center;
+    margin: auto;
+  }
+}
+.admission-registration-guidelines .flex-box .col figure {
   line-height: 0;
+  max-width: 487px;
+}
+@media only screen and (max-width: 1024px) {
+  .admission-registration-guidelines .flex-box .col figure {
+    max-width: 437px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .admission-registration-guidelines .flex-box .col figure {
+    margin: auto;
+  }
+}
+.admission-registration-guidelines .flex-box .col figure img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
 }
 .admission-registration-guidelines .flex-box .col2 {
-  flex: 1;
+  width: -moz-fit-content;
+  width: fit-content;
 }
 .admission-registration-guidelines .flex-box .col2 .timeline-steps {
   border-left: 2px solid #2B6E33;
   padding: 20px 0 100px 50px;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+@media only screen and (max-width: 768px) {
+  .admission-registration-guidelines .flex-box .col2 .timeline-steps {
+    padding: 20px 0 30px 17px;
+  }
 }
 .admission-registration-guidelines .flex-box .col2 .timeline-steps li {
   margin-bottom: 20px;
   max-width: 520px;
   position: relative;
+}
+@media only screen and (max-width: 768px) {
+  .admission-registration-guidelines .flex-box .col2 .timeline-steps li {
+    max-width: 100%;
+  }
 }
 .admission-registration-guidelines .flex-box .col2 .timeline-steps li::before {
   content: "";
@@ -147,6 +203,11 @@
   width: 22px;
   border: 2px solid #2B6E33;
   left: -12%;
+}
+@media only screen and (max-width: 768px) {
+  .admission-registration-guidelines .flex-box .col2 .timeline-steps li::before {
+    left: -9.4%;
+  }
 }
 
 .important-documents {
@@ -209,7 +270,7 @@
 
 .age-criteria {
   background: #F3F5E8;
-  padding: 70px;
+  padding: 70px 0;
   position: relative;
 }
 .age-criteria::before {

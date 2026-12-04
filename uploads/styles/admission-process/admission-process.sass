@@ -81,22 +81,49 @@
     background: #E6D9CF
     .flex-box
         display: flex
-        justify-content: space-between
-        gap: 100px
-        h2
-            max-width: 422px
-            text-align: left
-        figure
-            line-height: 0
+        justify-content: center
+        gap: 140px
+        @include media(1024)
+            gap: 0
+        @include media(768)
+            flex-direction: column
+        .col
+            display: flex
+            flex-direction: column
+            justify-content: space-between
+            @include media(768)
+                justify-content: center
+            h2
+                max-width: 422px
+                text-align: left
+                @include media(768)
+                    text-align: center
+                    margin: auto
+            figure
+                line-height: 0
+                max-width: 487px
+                @include media(1024)
+                    max-width: 437px
+                @include media(768)
+                    margin: auto
+                img
+                    height: 100%
+                    width: 100%
+                    object-fit: contain
         .col2
-            flex: 1
+            width: fit-content
             .timeline-steps
                 border-left: 2px solid #2B6E33
                 padding: 20px 0 100px 50px
+                width: fit-content
+                @include media(768)
+                    padding: 20px 0 30px 17px
                 li
                     margin-bottom: 20px
                     max-width: 520px
                     position: relative
+                    @include media(768)
+                        max-width: 100%
                     &::before
                         content: ""
                         position: absolute
@@ -106,6 +133,8 @@
                         width: 22px
                         border: 2px solid #2B6E33
                         left: -12%
+                        @include media(768)
+                            left: -9.4%
 
 .important-documents
     padding: 70px 0
@@ -156,8 +185,10 @@
 
 .age-criteria
     background: #F3F5E8
-    padding: 70px
+    padding: 70px 0
     position: relative
+    @include media(540)
+
     &::before
         content: ""
         position: absolute

@@ -24,12 +24,14 @@
         position: relative
         z-index: 0
         pointer-events: none
+        @include media(540)
+            margin-bottom: 40px
         h1
             font-weight: 800
             font-size: clamp(58px, 13.5vw, 180px)
             text-align: center
             line-height: 0.9
-            color: $secondary
+            color: #2B6E3333
             margin: 0
     .information-popup
         background: #F4F6E8
@@ -85,6 +87,17 @@
                     height: 360px
                 @include media(540)
                     height: 300px
+                    &::after
+                        content: ""
+                        pointer-events: none
+                        z-index: 1
+                        background: linear-gradient(to top, #000000b8 0%, #00000059 55%, #0000 100%)
+                        height: 76%
+                        transition: all .7s
+                        position: absolute
+                        bottom: 0
+                        left: 0
+                        right: 0
                 img
                     width: auto
                     max-width: 100%
@@ -207,7 +220,7 @@
             width: 100%
             position: fixed
             overflow-y: auto
-
+            z-index: 9
         &.open
             opacity: 1
             pointer-events: auto
@@ -225,10 +238,10 @@
             padding: 60px 70px
             transform: translateX(100%)
             transition: transform 0.6s ease
-            @include media(991)
-                padding: 50px 40px
+            @include media(1024)
+                padding: 60px 50px 60px 40px
             @include media(768)
-                padding: 40px 24px
+                padding: 80px 30px 60px 30px
 
         .popup-close-btn
             position: absolute
@@ -248,22 +261,48 @@
 
         .popup-content
             max-width: 480px
+            @include media(768)
+                max-width: 100%
             h2
                 font-weight: 700
                 font-size: 32px
                 color: $secondary
                 margin: 0 0 8px
+                @include media(540)
+                    font-size: 20px
+                    margin: 0 0 5px
             h4
                 color: #444444
                 font-weight: 600
                 font-size: 20px
                 margin: 0 0 28px
+                @include media(540)
+                    font-size: 18px
             p
                 color: #000000B2
                 font-weight: 500
                 font-size: 16px
                 line-height: 1.65
                 margin: 0 0 100px
+                padding-right: 30px
+                max-height: 220px
+                overflow-y: auto
+                @include media(540)
+                    max-height: 400px
+                    padding: 0
+                    font-weight: normal
+                    line-height: 1.5
+                    margin: 0 0 40px
+                &::-webkit-scrollbar
+                    width: 5px
+                &::-webkit-scrollbar-track
+                    background: #f5f5f5
+                    border-radius: 10px
+                &::-webkit-scrollbar-thumb
+                    background: #c5c5c5
+                    border-radius: 10px
+                    &:hover
+                        background: #999999
             .linkedin-link
                 display: inline-flex
                 align-items: center

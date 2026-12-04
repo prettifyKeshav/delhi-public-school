@@ -6,6 +6,8 @@
 .join-our-team
     padding: 50px 0
     position: relative
+    @include media(1024)
+        padding: 48px 0
     &::before
         content: ""
         position: absolute
@@ -20,10 +22,19 @@
         align-items: center
         justify-content: center
         gap: 150px
+        @include media(1024)
+            gap: 40px
+        @include media(768)
+            flex-direction: column
+            gap: 28px
+            text-align: center
         figure
             line-height: 0
             width: 470px
             height: 478px
+            @include media(540)
+                width: 100%
+                height: fit-content
             img
                 height: 100%
                 width: 100%
@@ -32,23 +43,32 @@
             width: fit-content
             .heading
                 text-align: left
+                @include media(768)
+                    text-align: center
                 h2
                     max-width: 481px
                     line-height: 1
                     margin-bottom: 15px
+                    @include media(768)
+                        max-width: 100%
                 p
                     max-width: 480px
                     margin: 0
                     &:not(:last-child)
                         margin-bottom: 20px
+                    @include media(768)
+                        max-width: 100%
 
 .dps-spr
     padding: 60px 0
     background: #E6D9CF
-
+    @include media(540)
+        padding: 40px 0 30px 0 
     .heading
         text-align: center
         margin-bottom: 45px
+        @include media(540)
+            margin-bottom: 25px
         h2
             color: #1E5C26
             color: $secondary
@@ -148,22 +168,35 @@
         margin-bottom: 70px
         @include media(768)
             flex-direction: column
-            align-items: flex-start
+            align-items: center
             padding: 26px 24px
             margin-bottom: 45px
         .banner-text
             max-width: 600px
+            @include media(768)
+                margin: auto
             h3
                 color: #ffffff
                 font-size: 20px
                 font-weight: 700
                 margin: 0 0 8px
+                @include media(768)
+                    text-align: center
+                    margin: 0 auto 10px
             p
                 color: rgba(255, 255, 255, 0.85)
                 font-size: 14px
                 line-height: 1.5
                 margin: 0
+                @include media(768)
+                    max-width: 70%
+                    margin: auto 
+                    text-align: center
+                @include media(540)
+                    max-width: 100%
         .btn
+            @include media(540)
+                margin: auto
             span
                 font-weight: 600
                 font-size: 16px
@@ -180,8 +213,13 @@
         @include media(900)
             grid-template-columns: 1fr
             gap: 32px
+        @include media(540)
+            gap: 0
     .heading
         text-align: left
+        @include media(768)
+            text-align: center
+            margin: auto
         h2
             color: #1E5C26
             max-width: 429px
@@ -220,19 +258,38 @@
                 line-height: 1.55
                 margin: 0
                 max-width: 412px
+                @include media(768)
+                    max-width: 100%
+                @include media(540)
+                    font-size: 14px
 
 .weare-interested
     background: #FEFBEF
     padding: 70px 0 
+    @include media(1024)
+        padding: 48px 0
+    @include media(768)
+        padding: 36px 0
+    @include media(540)
+        padding: 28px 0
     .flex-box
         display: flex
         justify-content: center
         align-items: center
         gap: 60px
+        @include media(1024)
+            gap: 40px
+        @include media(768)
+            flex-direction: column
+            gap: 24px
         figure
             width: 596px
             height: 386px
             line-height: 0
+            @include media(768)
+                width: 100%
+                max-width: 420px
+                height: auto
             img
                 height: 100%
                 width: 100%
@@ -247,9 +304,18 @@
                 padding-left: 20px
                 border-left: 1px solid #2B6E33
                 max-width: 471px
+                @include media(768)
+                    font-size: 24px
+                    padding-left: 0
+                    border-left: none
+                    text-align: center
+                @include media(540)
+                    font-size: 20px
             .btn
                 margin: 30px 0 0 0
                 width: fit-content
+                @include media(768)
+                    margin: 30px auto 0 
 
 .current-openings
     padding: 70px 0 90px
@@ -269,6 +335,9 @@
         text-align: left
         position: sticky
         top: calc( var(--headerheight) + 20px  )
+        @include media(768)
+            position: unset
+            text-align: center
     .openings-list
         display: flex
         flex-direction: column
@@ -312,6 +381,9 @@
             align-items: center
             gap: 18px
             flex-shrink: 0
+            @include media(540)
+                width: 100%
+                justify-content: space-between
             .chevron-icon
                 color: $secondary
                 display: inline-flex
@@ -382,6 +454,9 @@
         margin: 0 auto
         .form
             --item: 2
+            @include media(540)
+                --item: 1
+                --gaptb: 35px
         .file-group
             position: relative
             .file-input-hidden
@@ -408,3 +483,4 @@
             display: flex
             justify-content: center
             margin-top: 20px
+

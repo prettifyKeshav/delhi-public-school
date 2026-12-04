@@ -19,14 +19,29 @@
   padding: 50px 0 80px 0;
   max-width: 1180px;
 }
+@media only screen and (max-width: 1024px) {
+  .fee-structure .container {
+    max-width: 90%;
+  }
+}
 .fee-structure .container .heading {
   margin-bottom: 70px;
+}
+@media only screen and (max-width: 1024px) {
+  .fee-structure .container .heading {
+    margin-bottom: 50px;
+  }
 }
 .fee-structure .container .heading h2 {
   margin-bottom: 5px;
 }
 .fee-structure .container .table-wrapper {
   padding-left: 40px;
+}
+@media only screen and (max-width: 540px) {
+  .fee-structure .container .table-wrapper {
+    padding-left: 20px;
+  }
 }
 .fee-structure .container .table-wrapper .head {
   position: relative;
@@ -41,6 +56,16 @@
   background: #F18021;
   border-radius: 50%;
   z-index: 1;
+}
+@media only screen and (max-width: 1024px) {
+  .fee-structure .container .table-wrapper .head::before {
+    left: -49.6px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .fee-structure .container .table-wrapper .head::before {
+    left: -28.6px;
+  }
 }
 .fee-structure .container .table-wrapper .head h4 {
   font-weight: 700;

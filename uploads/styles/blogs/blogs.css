@@ -68,6 +68,7 @@
   flex-direction: column;
   box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.2392156863);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
+  height: 100%;
 }
 .blog-card:hover img {
   scale: 1.1;
@@ -107,6 +108,11 @@
   line-height: 1.35;
   margin: 0 0 10px;
 }
+@media only screen and (max-width: 540px) {
+  .blog-card .blog-card-body h3 {
+    font-size: 18px;
+  }
+}
 .blog-card .blog-card-body p {
   color: rgba(0, 0, 0, 0.6980392157);
   font-size: 16px;
@@ -136,6 +142,18 @@
   height: 100vh;
   position: relative;
   overflow: hidden;
+  line-height: 0;
+}
+@media only screen and (max-width: 1024px) {
+  .blog-detail-banner {
+    height: 70vh;
+    padding: 0;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .blog-detail-banner {
+    height: 50vh;
+  }
 }
 .blog-detail-banner::before {
   content: "";
@@ -164,6 +182,13 @@
   color: white;
   font-weight: 600;
   font-size: 32px;
+}
+@media only screen and (max-width: 540px) {
+  .blog-detail-banner .banner-wrapper h1 {
+    font-size: 24px;
+    max-width: 80%;
+    line-height: 1.3;
+  }
 }
 .blog-detail-banner .banner-wrapper p {
   font-weight: 500;
@@ -302,6 +327,11 @@
 .more-blogs {
   padding: 40px 0 80px;
   background: #ffffff;
+}
+@media only screen and (max-width: 540px) {
+  .more-blogs {
+    padding: 0 0 40px;
+  }
 }
 .more-blogs .heading {
   text-align: center;

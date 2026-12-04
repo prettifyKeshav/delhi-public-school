@@ -149,6 +149,11 @@
 .admission-form .flex-box .col2 figcaption .form-wrapper .column-group:not(:last-child) {
   margin-bottom: 60px;
 }
+@media only screen and (max-width: 540px) {
+  .admission-form .flex-box .col2 figcaption .form-wrapper .column-group:not(:last-child) {
+    margin-bottom: 40px;
+  }
+}
 .admission-form .flex-box .col2 figcaption .form-wrapper .column-group h4 {
   font-weight: 700;
   font-size: 16px;
@@ -163,6 +168,12 @@
 @media only screen and (max-width: 540px) {
   .admission-form .flex-box .col2 figcaption .form-wrapper .column-group .form {
     --item: 1;
+    --gaptb: 20px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .admission-form .flex-box .col2 figcaption .form-wrapper .column-group .form textarea {
+    padding: 20px 0 0 0;
   }
 }
 .admission-form .flex-box .col2 figcaption .form-wrapper .submit-btn button {

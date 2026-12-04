@@ -93,17 +93,23 @@
                     .column-group
                         &:not(:last-child)
                             margin-bottom: 60px
+                            @include media(540)
+                                margin-bottom: 40px
                         h4
                             font-weight: 700
                             font-size: 16px
                             color: $secondary
-                            margin-bottom: 20px
+                            margin-bottom: 20px 
                         .form
                             --item: 2
                             --gaplr: 40px
                             --gaptb: 40px
                             @include media(540)
                                 --item: 1
+                                --gaptb: 20px
+                            textarea
+                                @include media(540)
+                                    padding: 20px 0 0 0
                     .submit-btn
                         button
                             margin: auto

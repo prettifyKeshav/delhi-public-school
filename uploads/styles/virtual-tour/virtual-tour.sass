@@ -10,6 +10,7 @@
             margin: auto
             position: relative
             padding: 20px 0 30px 0 
+            width: 100%
             @include media(540)
                 max-width: 100%
                 padding: 20px 0 15px
@@ -24,7 +25,10 @@
                 left: 50%
                 z-index: 1
                 transform: translateX(-50%)
+                @include media(540)
+                    bottom: 0px
             .swiper-wrapper
+                width: 100%
                 .swiper-slide
                     text-align: center
                     position: relative

@@ -102,6 +102,11 @@
   letter-spacing: -0.5px;
   margin-bottom: 10px;
 }
+@media only screen and (max-width: 540px) {
+  .common-hero-section .common-hero-content h1 {
+    line-height: 1;
+  }
+}
 .common-hero-section .common-hero-content p {
   color: rgba(255, 255, 255, 0.92);
   font-weight: 400;

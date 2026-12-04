@@ -24,6 +24,7 @@
   margin: auto;
   position: relative;
   padding: 20px 0 30px 0;
+  width: 100%;
 }
 @media only screen and (max-width: 540px) {
   .gallery-section .tab-nav .swiper {
@@ -42,6 +43,14 @@
   left: 50%;
   z-index: 1;
   transform: translateX(-50%);
+}
+@media only screen and (max-width: 540px) {
+  .gallery-section .tab-nav .swiper::before {
+    bottom: 0px;
+  }
+}
+.gallery-section .tab-nav .swiper .swiper-wrapper {
+  width: 100%;
 }
 .gallery-section .tab-nav .swiper .swiper-wrapper .swiper-slide {
   text-align: center;

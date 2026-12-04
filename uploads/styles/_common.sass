@@ -875,8 +875,10 @@ button
         @include media(675)
             --padding: 12px
             font-size: 14px
-// .swiper-slide
-//     height: auto
+.swiper-wrapper
+    align-items: stretch !important
+.swiper-slide
+    height: auto !important
 
 .swiper-nav
     line-height: 0
@@ -1752,3 +1754,10 @@ textarea:-webkit-autofill:active
 
 .display-none-sec
     display: none
+
+body:has(.overlay.is-open),
+body:has(.hamburger-pop.is-open),
+body:has(.video-pop.is-open),
+body:has(.safety-popup.is-open)
+    overflow: hidden
+    transition: 0.6s ease
